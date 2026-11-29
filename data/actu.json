@@ -1,16 +1,71 @@
 {
-  "generated_at": "2026-11-28T21:58:52+00:00",
+  "generated_at": "2026-11-29T04:57:46+00:00",
   "articles": [
     {
       "tag": "Politique",
       "color": "#8C1327",
       "source": "franceinfo – Politique",
-      "date": "28 Nov 2026",
-      "date_iso": "2026-11-28T21:56:15+00:00",
+      "date": "29 Nov 2026",
+      "date_iso": "2026-11-29T04:53:20+00:00",
       "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
       "dek": "\"Ne vous présentez jamais comme des victimes\", a lancé la candidate du RN, samedi, devant environ 600 militants et responsables locaux de son mouvement de jeunesse rassemblés dans l'est parisien.",
       "avis": null,
       "lien": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "29 Nov 2026",
+      "date_iso": "2026-11-29T04:45:09+00:00",
+      "titre": "Comment les mots de l’extrême droite ont contaminé peu à peu le reste de l’échiquier politique",
+      "dek": "« Français de papier », « anti-France », « submersion migratoire »… Des notions historiquement xénophobes sont de plus en plus régulièrement reprises par des figures politiques qui disent combattre l’extrême droite.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/11/29/comment-les-mots-de-l-extreme-droite-ont-contamine-peu-a-peu-le-reste-de-l-echiquier-politique_6816229_4355770.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "29 Nov 2026",
+      "date_iso": "2026-11-29T04:30:16+00:00",
+      "titre": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
+      "dek": "Pour le candidat à la présidentielle de La France insoumise, la Chine occupe une place de choix dans sa « diplomatie des non-alignés ». Le mouvement a multiplié les signaux à l’égard de ce potentiel allié alors que Jean-Luc Mélenchon vante « une relation très profitable entre les…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "29 Nov 2026",
+      "date_iso": "2026-11-29T04:30:09+00:00",
+      "titre": "Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »",
+      "dek": "Marine Le Pen n’a pas fondamentalement bouleversé le parti hérité de son père, que ce soit sur l’antisémitisme, ou l’inventivité financière, n’opérant ni introspection sur les fondamentaux culturels du parti, ni contrition, ni virage symbolique.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Nov 2026",
+      "date_iso": "2026-11-28T23:59:57+00:00",
+      "titre": "Budget 2027 : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
+      "dek": "Remaniant la copie du gouvernement, les sénateurs se sont notamment opposés à l’une des mesures les plus décriées par les élus locaux : la réduction de près de 2,1 milliards d’euros du fonds de compensation pour la TVA, principal soutien de l’Etat à l’investissement des collectiv…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "28 Nov 2026",
+      "date_iso": "2026-11-28T22:12:37+00:00",
+      "titre": "\"Si dénoncer des discriminations, c'est politique, oui nous sommes politiques\", répond la présidente du Planning familial à Marine Le Pen",
+      "dek": "\"On sait très bien qu'il y a des mesures conservatrices ou d'extrême droite qui attaquent le droit des femmes, attaquent le droit à l'avortement\", justifie Sarah Durocher, samedi sur franceinfo.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html#xtor=RSS-3-%5Bpolitique%5D"
     },
     {
       "tag": "Politique",
@@ -495,61 +550,6 @@
       "dek": "ENQUÊTE - Alors que des hauts fonctionnaires sont accusés d’être des «taupes» du RN, la potentielle victoire de Marine Le Pen à l’élection présidentielle pousse la haute fonction publique à s’interroger sur les ressources du parti lepéniste pour faire appliquer ses décisions.",
       "avis": null,
       "lien": "https://www.lefigaro.fr/elections/presidentielles/la-haute-fonction-publique-est-totalement-resignee-comment-l-appareil-d-etat-anticipe-une-election-de-marine-le-pen-en-2027-20261128"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "28 Nov 2026",
-      "date_iso": "2026-11-28T08:00:11+00:00",
-      "titre": "« Après avoir appris à mieux gérer nos déchets, veillons à rallonger la durée de vie de nos biens »",
-      "dek": "Réparation, reconditionnement et location ont fait leurs preuves, mais ces activités marginales dans notre économie doivent devenir une industrie, affirment, dans une tribune au « Monde », Grégory Blanc, sénateur (Place publique) de Maine-et-Loire, et Alain Di Crescenzo, présiden…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/11/28/apres-avoir-appris-a-mieux-gerer-nos-dechets-veillons-a-rallonger-la-duree-de-vie-de-nos-biens_6816086_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "28 Nov 2026",
-      "date_iso": "2026-11-28T07:57:33+00:00",
-      "titre": "Tout est politique, même nos coupes de cheveux ?",
-      "dek": "Vous avez prévu de vous faire une frange cet hiver ? Attention, avant de prendre rendez-vous chez le coiffeur, il va peut-être falloir vérifier vos convictions politiques. Sur les réseaux sociaux, on parle désormais de \"franges de gauche\", de \"franges de droite\" et même de \"frang…",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/tout-est-politique-meme-nos-coupes-de-cheveux_8281871.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "28 Nov 2026",
-      "date_iso": "2026-11-28T07:47:25+00:00",
-      "titre": "Roland Lescure voit un \"avertissement\" dans la décision de S&P et maintient l'objectif d'un déficit public à 5% en 2027",
-      "dek": "L'agence de notation a maintenu vendredi la note de la France à A+, mais a abaissé la perspective de stable à négative, la menaçant donc d'une dégradation, en raison des difficultés du pays à réduire son déficit.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/roland-lescure-voit-un-avertissement-dans-la-decision-de-s-p-et-maintient-l-objectif-d-un-deficit-public-a-5-en-2027_8304339.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "28 Nov 2026",
-      "date_iso": "2026-11-28T07:30:57+00:00",
-      "titre": "Bruno Le Maire : \"On aurait dû accélérer, on a fait machine arrière\"",
-      "dek": "L'ancien ministre de l'Économie (2017-2024) d'Emmanuel Macron souhaite revenir dans le débat public pour soutenir des propositions pour la France. Jusqu'ici \"pas candidat\", Bruno Le Maire, invité du 7.40 de franceinfo, se dit inquiet de la situation économique du pays.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/bruno-le-maire-on-aurait-du-accelerer-on-a-fait-machine-arriere_8304327.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "28 Nov 2026",
-      "date_iso": "2026-11-28T06:44:00+00:00",
-      "titre": "Retraite par capitalisation : derrière les promesses présidentielles, des rendements pas garantis et un problème de financement",
-      "dek": "Promue notamment par Marine Le Pen, l’idée d’instaurer une part obligatoire de capitalisation dans le système de retraites français se heurte à des obstacles qui atténuent grandement les ambitions affichées.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/economie/social/retraite-par-capitalisation-derriere-les-promesses-presidentielles-des-rendements-pas-garantis-et-un-probleme-de-financement-20261128_SUG54RR4VRCZFPITIPR7HD3THU/"
     }
   ]
 }
