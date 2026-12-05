@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-04T22:16:07+00:00",
+  "generated_at": "2026-12-05T05:35:00+00:00",
   "articles": [
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T05:30:00+00:00",
+      "titre": "Stop à l’étranglement des collectivités",
+      "dek": "Encore une fois, le gouvernement s’apprête à faire payer la facture aux collectivités territoriales à peine refermées les portes du Salon des maires. Dans le projet de loi de finances pour 2027, l’exécutif demandait initialement plus de 5 milliards d’euros de « nouvel effort » au…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/budget/stop-a-letranglement-des-collectivites"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T05:08:56+00:00",
+      "titre": "Droit de vote à 16 ans : la réforme est-elle possible avant l’élection présidentielle ?",
+      "dek": "Revendication phare du mouvement lycéen, l’abaissement de l’âge du droit de vote de 18 à 16 ans divise les représentants politiques. Sur le plan juridique, sa mise en œuvre s’annonce complexe, d’autant plus avant le scrutin de 2027.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/droit-de-vote-a-16-ans-la-reforme-est-elle-possible-avant-l-election-presidentielle_6818515_4355770.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T05:00:51+00:00",
+      "titre": "Deux meetings, deux dynamiques : le match à distance entre Jean-Luc Mélenchon et Raphaël Glucksmann",
+      "dek": "Entre Le Havre, Paris et Avion, Jean-Luc Mélenchon, Raphaël Glucksmann, et Fabien Roussel s’affrontent à distance. Si La France insoumise affiche une forme d’assurance, le candidat du Parti socialiste et de Place publique cherche à franchir un cap pour s’imposer comme le troisièm…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T03:26:48+00:00",
+      "titre": "Julie Martinez, élue d’opposition socialiste à Clichy-la-Garenne, hospitalisée après une agression devant son domicile",
+      "dek": "Cette agression de la candidate aux municipales de 2026 survient alors qu’une procédure judiciaire est en cours pour des soupçons de fraude électorale impliquant notamment un adjoint au maire Rémi Muzeau.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/05/julie-martinez-elue-d-opposition-socialiste-a-clichy-la-garenne-hospitalisee-apres-une-agression-devant-son-domicile_6818464_3224.html"
+    },
     {
       "tag": "Politique",
       "color": "#8C1327",
@@ -63,7 +107,7 @@
       "date": "04 Dec 2026",
       "date_iso": "2026-12-04T20:16:11+00:00",
       "titre": "Hommage national aux victimes de l'attentat raciste de Trappes : le maire Ali Rabeh déplore la présence d'élus du RN",
-      "dek": "Un hommage national a été rendu ce vendredi 4 décembre dans la cour des Invalides aux victimes de l'attentat raciste de Trappes, dont Pengo Bossio Wangi, tué par l'assaillant.",
+      "dek": "Un hommage national a été rendu ce vendredi 4 décembre dans la cour des Invalides aux victimes de l'attentat raciste de Trappes, dont Pengo Bossio Wangi, tué par l'assaillant.",
       "avis": null,
       "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-maire-ali-rabeh-deplore-la-presence-d-elus-du-rn_8315364.html#xtor=RSS-3-%5Bpolitique%5D"
     },
@@ -242,6 +286,17 @@
       "dek": "Marine Le Pen, Bruno Retailleau, Gabriel Attal, Edouard Philippe et Raphaël Glucksmann ont débattu d’intelligence artificielle sur BFM-TV, vendredi 4 décembre, à l’occasion du rendez-vous Adopt AI, au Grand Palais, à Paris.",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "04 Dec 2026",
+      "date_iso": "2026-12-04T18:00:03+00:00",
+      "titre": "Tensions entre LFI et les préfets après les menaces d’un député de « faire le ménage dans le corps préfectoral »",
+      "dek": "Des membres de la préfectorale sont sortis de leur traditionnelle réserve pour dénoncer des propos de l’élu « insoumis » de Seine-Saint-Denis Thomas Portes contre le préfet des Hauts-de-Seine, Alexandre Brugère. En cause : l’interdiction d’une conférence de son collègue à l’Assem…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html"
     },
     {
       "tag": "Politique",
@@ -495,61 +550,6 @@
       "dek": "Les autorités attendent entre 2 000 et 3 000 personnes parmi les opposants, samedi 5 décembre, tandis que les organisateurs du banquet, partenaires du milliardaire d’extrême droite Pierre-Edouard Stérin, attendent autant de convives.",
       "avis": null,
       "lien": "https://www.liberation.fr/politique/canon-francais-samedi-a-vannes-le-prefet-annonce-un-dispositif-de-securite-extremement-important-20261204_Y3SWEB63JVBDBI3DK4I5762GPY/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T09:00:05+00:00",
-      "titre": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
-      "dek": "La candidate du Rassemblement national prône en cas de victoire une sortie du commandement militaire intégré de l’Alliance atlantique, alors que son rival de La France insoumise se fixe toujours pour objectif une sortie « par étapes » de l’OTAN.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T08:40:51+00:00",
-      "titre": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
-      "dek": "\"Je pense que le premier vote crée une habitude, un engagement et il doit être un véritable apprentissage civique\", plaide le candidat à la présidentielle, vendredi sur ICI Isère.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T08:23:52+00:00",
-      "titre": "Hommage aux victimes de l'attentat raciste dans les Yvelines, polémique sur la présence du RN... Le \"8h30 franceinfo\" d'Ali Rabeh",
-      "dek": "Ali Rabeh, maire Génération.s de Trappes est l'invité du \"8h30 franceinfo\" le 4 décembre 2026.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/hommage-aux-victimes-de-l-attentat-raciste-dans-les-yvelines-polemique-sur-la-presence-du-rn-le-8h30-franceinfo-d-ali-rabeh_8290985.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T08:12:50+00:00",
-      "titre": "Le Premier ministre fera \"des annonces importantes concernant les lycéens et les étudiants\" lors d'une conférence de presse lundi 7 décembre",
-      "dek": "La veille, les sénateurs socialistes ont invité Sébastien Lecornu à soutenir certaines propositions budgétaires pour la jeunesse, mobilisée depuis plus de deux mois.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T08:10:19+00:00",
-      "titre": "\"On n'invite pas les bourreaux\" : le maire de Trappes dénonce la présence annoncée du RN à l'hommage national aux victimes de l'attentat raciste des Yvelines",
-      "dek": "\"On n'invite pas ceux qui ont été les complices idéologiques du terroriste\", fustige Ali Rabeh, vendredi sur franceinfo. L'élu \"regrette\" que l'hommage national aux victimes ne soit pas présidé par Emmanuel Macron.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/on-n-invite-pas-les-bourreaux-le-maire-de-trappes-denonce-la-presence-annoncee-du-rn-a-l-hommage-national-aux-victimes-de-l-attentat-raciste-des-yvelines_8313879.html#xtor=RSS-3-%5Bpolitique%5D"
     }
   ]
 }
