@@ -1,6 +1,83 @@
 {
-  "generated_at": "2026-12-05T18:33:46+00:00",
+  "generated_at": "2026-12-06T01:23:53+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "06 Dec 2026",
+      "date_iso": "2026-12-06T01:21:25+00:00",
+      "titre": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
+      "dek": "\"Pourquoi serait-il plus redoutable que Jean-Luc Mélenchon ?\", a aussi interrogé la candidate du RN, donnée au second tour avec le candidat insoumis pour le moment.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T23:25:01+00:00",
+      "titre": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
+      "dek": "La candidate du Rassemblement national, en tête des sondages pour le premier tour, a affirmé sur LCI, samedi soir, qu’elle effectuait sa quatrième et dernière campagne présidentielle. Elle doit tenir un discours à Rome, dimanche, et rencontrer Giorgia Meloni, après plusieurs anné…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T22:41:52+00:00",
+      "titre": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+      "dek": "Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé, pour la première fois, à élargir sa base électorale.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T22:10:11+00:00",
+      "titre": "À Vannes, le contre-Canon français goûte aux gaz lacrymogènes",
+      "dek": "Un millier de manifestants se sont réunis dans la préfecture du Morbihan, samedi 5 décembre, contre le Canon français, banquet cofinancé par le milliardaire d’extrême droite Pierre-Édouard Stérin. Leur contre-rassemblement, qui se voulait festif, a été rythmé par les charges poli…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/france/051226/vannes-le-contre-canon-francais-goute-aux-gaz-lacrymogenes"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T20:52:30+00:00",
+      "titre": "Au Havre, Jean-Luc Mélenchon veut installer le match avec l’ultralibéralisme de Lisnard et Le Pen",
+      "dek": "En meeting dans la ville d’Édouard Philippe, Jean-Luc Mélenchon a insisté sur l’enjeu historique du scrutin présidentiel à venir. Le candidat insoumis veut s’imposer comme le seul recours à un second tour qui opposerait deux «fanatiques du marché» et «négationnistes écologiques».",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/politique/051226/au-havre-jean-luc-melenchon-veut-installer-le-match-avec-l-ultraliberalisme-de-lisnard-et-le-pen"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T19:14:20+00:00",
+      "titre": "Vote de confiance obligatoire, proportionnelle intégrale, suppression du 49.3... Yaël Braun-Pivet présente un projet de réforme institutionnelle pour un \"big bang démocratique\"",
+      "dek": "\"Ce sont les leçons que je tire d'une décennie passée à l'Assemblée\", explique auprès du quotidien \"Ouest-France\" la présidente de l'Assemblée nationale, qui veut \"améliorer la pratique d'un pouvoir à bout de souffle\".",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vote-de-confiance-obligatoire-proportionnelle-integrale-suppression-du-49-3-yael-braun-pivet-presente-un-projet-de-reforme-institutionnelle-pour-un-big-bang-democratique_8316486.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T18:51:40+00:00",
+      "titre": "Conspué et visé par des projectiles, Eric Zemmour écourte sa visite à Amiens",
+      "dek": "En déplacement au marché de Noël d'Amiens samedi, le candidat Reconquête à la présidentielle, Eric Zemmour, a dû écourter sa visite, ciblé par des slogans hostiles et des jets d'oeufs. Protégé par les parapluies de son service d'ordre, il s'est réfugié dans la cathédrale. \"Trois …",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/elections/conspue-et-vise-par-des-projectiles-eric-zemmour-ecourte-sa-visite-a-amiens_8316483.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
     {
       "tag": "Politique",
       "color": "#8C1327",
@@ -33,6 +110,17 @@
       "dek": "Le quadruple candidat à la présidentielle a décrit, lors d’un meeting devant plusieurs milliers de personnes, Marine Le Pen et David Lisnard comme des figures du « fanatisme du marché » et du « négationnisme écologique ».",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "05 Dec 2026",
+      "date_iso": "2026-12-05T18:09:28+00:00",
+      "titre": "Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»",
+      "dek": "Alors que son meeting dans la cité portuaire ce samedi 5 décembre avait initialement pour objectif d’étriller son maire Edouard Philippe, le leader insoumis a finalement concentré ses attaques sur l’édile de Cannes.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/"
     },
     {
       "tag": "Politique",
@@ -96,7 +184,7 @@
       "date": "05 Dec 2026",
       "date_iso": "2026-12-05T17:09:37+00:00",
       "titre": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
-      "dek": "Le candidat d’extrême droite a été pris à partie par plusieurs dizaines de manifestants, ce samedi 5 décembre, à proximité du célèbre édifice religieux.",
+      "dek": "Le candidat à la présidentielle d’extrême droite a été pris à partie par plusieurs dizaines de manifestants, ce samedi 5 décembre, à proximité du célèbre édifice religieux.",
       "avis": null,
       "lien": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/"
     },
@@ -462,94 +550,6 @@
       "dek": "Le diplomate français a été convoqué après la diffusion d'un prétendu échange entre le président français Emmanuel Macron et le Premier ministre britannique, Andy Burnham, qualifié de \"faux\" par Paris et Londres.",
       "avis": null,
       "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T19:41:18+00:00",
-      "titre": "Chahuté en Guadeloupe, Jordan Bardella dénonce un «guet-apens» et des «manquements» de l’Etat",
-      "dek": "Le dirigeant d’extrême droite devait être interviewé jeudi lors du JT de Guadeloupe la Première. Des gendarmes, arrivés tardivement selon lui, ont dû faire usage de gaz lacrymogènes pour disperser des militants.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/bardella-nest-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele-20261204_344B5EHZEVHYVC2K7GGPFP5QAI/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T19:30:21+00:00",
-      "titre": "Le militant suédois Andreas Malm arrêté et expulsé de France, LFI dénonce un \"scandale politique\"",
-      "dek": "Andreas Malm, maître de conférences et militant écologiste et pro-palestinien, a été expulsé par les autorités françaises vers la Suède vendredi 4 décembre. La veille, le Suédois de 49 ans avait été arrêté à Paris, où il séjournait pour donner une série de conférences.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/la-france-insoumise/le-militant-suedois-andreas-malm-arrete-et-expulse-de-france-lfi-denonce-un-scandale-politique_8315337.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T19:24:52+00:00",
-      "titre": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe",
-      "dek": "L'eurodéputée, porte-parole de la campagne d'Édouard Philippe, dénonce ce vendredi 4 décembre dans le \"Duel\" d'\"Avant le 20 Heures\" la \"haine qui tue\" et regrette \"un climat\" politique qui incite à la division. \"Le tueur de Trappes se revendiquait comme un soutien du RN et j'ai e…",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T19:10:24+00:00",
-      "titre": "Présidentielle 2027 : Edouard Philippe doit « sortir ses tripes » dans sa campagne, exhorte Gérald Darmanin",
-      "dek": "Edouard Philippe « doit trouver une communion avec le peuple français », a affirmé le ministre de la justice, Gérald Darmanin, auprès du quotidien « Le Figaro ». Il attend de son « ami » qu’il s’empare davantage des « thèmes de la droite sociale ».",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-edouard-philippe-doit-sortir-ses-tripes-dans-sa-campagne-exhorte-gerald-darmanin_6818299_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T19:05:04+00:00",
-      "titre": "Meeting de La Villette : Raphaël Glucksmann joue déjà gros",
-      "dek": "Le candidat du Parti socialiste organise son premier grand rassemblement, ce dimanche, dans le nord de Paris. Une étape importante qui livrera plusieurs enseignements sur sa campagne.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/idees-et-debats/editorial/meeting-de-la-villette-raphael-glucksmann-joue-deja-gros-20261204_DPMTBJP6CFBGHIFDN5BTG2MGTU/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T19:00:08+00:00",
-      "titre": "Le Canon français se heurte aux régionalismes assumés en organisant ses banquets au Pays basque et en Bretagne",
-      "dek": "Perturbé à Biarritz, contesté à Vannes, le banquet du Canon français est décrit comme un cheval de Troie de l’extrême droite. Appartenant à la galaxie du milliardaire réactionnaire Pierre-Edouard Stérin, cette entreprise organise des fêtes vantant l’art de vivre et la gastronomie…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/04/au-pays-basque-et-en-bretagne-le-canon-francais-se-heurte-aux-regionalismes-assumes_6818298_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T19:00:02+00:00",
-      "titre": "Et si on votait dès 16 ans ?",
-      "dek": "À quel âge devrait-on pouvoir glisser son premier bulletin dans l’urne ? Plusieurs candidats proposent de voter dès 16 ans.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/et-si-on-votait-des-16-ans_8314962.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Droite",
-      "color": "#3A5A8C",
-      "source": "Le Figaro – Politique",
-      "date": "04 Dec 2026",
-      "date_iso": "2026-12-04T19:00:00+00:00",
-      "titre": "Macron s’inquiète de voir les Français réaliser «le rêve de Poutine» en 2027... Les indiscrets du Figaro",
-      "dek": "CONFIDENTIELS - Chaque semaine, la rédaction emmène ses lecteurs dans les coulisses de la vie politique.",
-      "avis": null,
-      "lien": "https://www.lefigaro.fr/politique/macron-s-inquiete-de-voir-les-francais-realiser-le-reve-de-poutine-en-2027-les-indiscrets-du-figaro-20261204"
     }
   ]
 }
