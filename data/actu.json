@@ -1,6 +1,138 @@
 {
-  "generated_at": "2026-12-17T19:29:09+00:00",
+  "generated_at": "2026-12-17T23:17:26+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T22:54:40+00:00",
+      "titre": "Le documentariste Serge Moati est mort à 80 ans",
+      "dek": "Serge Moati est décédé à 80 ans. Grande figure du journalisme politique, il avait notamment animé \"Ripostes\" sur France 5 et signé de nombreux documentaires sur les coulisses de la vie politique française. Retour sur sa carrière.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/culture/tv/le-documentariste-serge-moati-est-mort-a-80-ans_8334162.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T21:56:24+00:00",
+      "titre": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
+      "dek": "Invitée sur le plateau de franceinfo ce jeudi 17 décembre, la journaliste et essayiste Natacha Polony, candidate à la présidentielle, a expliqué pourquoi elle voulait supprimer le bac. Elle souhaite remplacer ce diplôme par des certifications par matières. La candidate était inte…",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T21:22:12+00:00",
+      "titre": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+      "dek": "La candidate à la présidentielle a affirmé jeudi soir avoir réuni à ce stade \"320 parrainages\" sur les 500 nécessaires pour pouvoir se présenter à l'élection présidentielle.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T21:04:18+00:00",
+      "titre": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
+      "dek": "Le mouvement des «purgés» de LFI en 2024 a voté à 67 % en faveur d’un soutien au leader insoumis. Les ex-députés avaient essayé fin novembre de proposer une coalition avec leur ancien parti, sans succès.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T20:52:39+00:00",
+      "titre": "Malgré une décision de justice défavorable, le maire RN de Vierzon maintient sa crèche de Noël",
+      "dek": "Le tribunal administratif d’Orléans a jugé illégale ce jeudi 17 décembre l’installation dans la mairie de la commune du Cher et «enjoint» le maire à la retirer avant 12 heures vendredi, sous peine de devoir payer une «astreinte de 100 euros par jour de retard».",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/malgre-une-decision-de-justice-defavorable-le-maire-rn-de-vierzon-maintient-sa-creche-de-noel-20261217_YLXHG3WZWNDJZO2POJSLINDD34/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T20:34:24+00:00",
+      "titre": "Qu'est-ce que \"le répertoire de l'influence étrangère\", cette liste qui vaut à la Russe Xenia Fedorova d'être visée par une enquête pour ne pas s'y être inscrite ?",
+      "dek": "Créé en 2024, il ne compte que 15 noms pour l'instant. Publié sur Internet, il peut être consulté par tout le monde et rassemble des personnes ou des entreprises qui essaient d'influencer la vie publique en France dans l'intérêt d'un pays ou d'une entreprise étrangère.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/monde/russie/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-cette-liste-qui-vaut-a-la-russe-xenia-fedorova-d-etre-visee-par-une-enquete-pour-ne-pas-s-y-etre-inscrite_8334042.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T20:01:33+00:00",
+      "titre": "Hackear la tecnología: liberar la información del dominio de la IA",
+      "dek": "En sintonía con la movilización de la juventud, 'Mediapart' organizó el sábado 17 de octubre, en París, un coloquio internacional sobre lo que las 'big tech' le están haciendo al mundo, con el objetivo de informar, alertar y responder",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/171226/hackear-la-tecnologia-liberar-la-informacion-del-dominio-de-la-ia"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T19:55:32+00:00",
+      "titre": "Le porte-parole de David Lisnard a-t-il tenu des propos révisionnistes, comme l'affirme le parti Renaissance ?",
+      "dek": "Étienne Blanc, le porte-parole de David Lisnard, est accusé par Renaissance, le parti de Gabriel Attal, d'avoir tenu des propos révisionnistes.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T19:53:04+00:00",
+      "titre": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
+      "dek": "En déplacement en Moselle, jeudi 17 décembre, dans un lieu hautement symbolique pour la gauche, le candidat du Parti socialiste et de Place publique a réaffirmé sa volonté de relancer l’industrie française. Avant de tenir, vendredi, une conférence de presse commune avec Bernard C…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T19:42:01+00:00",
+      "titre": "EN DIRECT, présidentielle 2027 : le point sur l’actualité politique en fin de journée",
+      "dek": "Jeudi soir, Jean-Luc Mélenchon tiendra un meeting à la Guadeloupe, à partir de 19 heures (heure locale, minuit à Paris), dans le cadre de son déplacement de campagne dans les Antilles.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T19:33:31+00:00",
+      "titre": "Dans « Valeurs actuelles » et « l’Express », David Lisnard navigue entre extrême droite et droite extrême",
+      "dek": "Le nouveau chouchou des sondages et de la droite a donné deux longues interviews à Valeurs actuelles et à l’Express ce 16 décembre dans lesquelles il concentre ses outrances contre la France insoumise tout en faisant de grands appels à l’extrême droite.",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/david-lisnard/dans-valeurs-actuelles-et-lexpress-david-lisnard-navigue-entre-extreme-droite-et-droite-extreme"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T19:27:51+00:00",
+      "titre": "Olivier Becht, candidat à la présidentielle, appelle à de \"ne jamais laisser s'éteindre la flamme du combat contre l'antisémitisme\"",
+      "dek": "Alexis Corbière, député Écologiste et Social de Seine-Saint-Denis, et Olivier Becht, député apparenté EPR du Haut-Rhin et candidat \"sans étiquette\" à l’élection présidentielle, sont les invités du \"Duel\" d’\"Avant le 20 Heures\", jeudi 17 décembre. Ils réagissent notamment à la pré…",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/olivier-becht-candidat-a-la-presidentielle-appelle-a-de-ne-jamais-laisser-s-eteindre-la-flamme-du-combat-contre-l-antisemitisme_8334066.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
     {
       "tag": "Gauche",
       "color": "#1F5C4A",
@@ -55,17 +187,6 @@
       "dek": "Dans un arrêt de 210 pages, la cour d’appel de Paris a aussi assuré, jeudi, que le parti centriste, présidé par l’ancien premier ministre d’Emmanuel Macron, n’avait pas mis en place un « système » de détournement de fonds.",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/article/2026/12/17/proces-en-appel-des-assistants-parlementaires-europeens-du-modem-francois-bayrou-relaxe-en-l-absence-de-preuve-suffisante_6822614_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T19:09:33+00:00",
-      "titre": "Olivier Becht, candidat à la présidentielle, appelle à de \"ne jamais laisser s'éteindre la flamme du combat contre l'antisémitisme\"",
-      "dek": "Alexis Corbière, député Écologiste et Social de Seine-Saint-Denis, et Olivier Becht, député apparenté EPR du Haut-Rhin et candidat \"sans étiquette\" à l’élection présidentielle, sont les invités du \"Duel\" d’\"Avant le 20 Heures\", jeudi 17 décembre. Ils réagissent notamment à la pré…",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/olivier-becht-candidat-a-la-presidentielle-appelle-a-de-ne-jamais-laisser-s-eteindre-la-flamme-du-combat-contre-l-antisemitisme_8334066.html#xtor=RSS-3-%5Bpolitique%5D"
     },
     {
       "tag": "Gauche",
@@ -429,127 +550,6 @@
       "dek": "En tournée en Guadeloupe, le leader insoumis a regretté dans la nuit de mercredi à jeudi la décision de la Cour de cassation visant son adversaire d’extrême droite, affirmant que l’élection ne devait «pas être prise en charge par la justice».",
       "avis": null,
       "lien": "https://www.liberation.fr/politique/elections/quon-regle-nos-problemes-par-des-bulletins-de-vote-demande-melenchon-apres-lechec-de-le-pen-devant-la-cour-de-cassation-20261217_JR3S55B7WNAQ7KC6NQNW5BDTYQ/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Politis",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T10:49:51+00:00",
-      "titre": "Guadeloupe, Martinique : les crises passent, le système demeure",
-      "dek": "Aux Antilles, les dernières mobilisations contre la vie chère n’ont pas réussi à fédérer massivement. Pourquoi cette situation apparaît-elle comme une fatalité impossible à transformer ?",
-      "avis": null,
-      "lien": "https://www.politis.fr/api/proxy/?articleID=537715"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T10:00:01+00:00",
-      "titre": "Présidentielle 2027 : « La Constitution est le pacte fondamental qui unit le peuple par-delà les oppositions politiques »",
-      "dek": "A propos de l’éventuel contournement du Conseil constitutionnel qu’envisage Marine Le Pen au sujet d’un référendum sur l’immigration, le juriste Samy Benzina rappelle, dans une tribune au « Monde », que « derrière l’exigence du respect des décisions du juge constitutionnel se tro…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-est-le-pacte-fondamental-qui-unit-le-peuple-par-dela-les-oppositions-politiques_6822526_3232.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Politis",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T10:00:00+00:00",
-      "titre": "« Queen Kelly » : cruelle splendeur",
-      "dek": "Carlotta propose une superbe édition en Blu-ray de Queen Kelly, le dernier film muet réalisé par Erich von Stroheim.",
-      "avis": null,
-      "lien": "https://www.politis.fr/api/proxy/?articleID=538982"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T09:47:09+00:00",
-      "titre": "Les réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ? Le nouveau projet de loi présenté en Conseil des ministres ce jeudi",
-      "dek": "Les réseaux sociaux vont-ils être interdits aux moins de 15 ans dès le mois d'avril 2027 ? Le gouvernement le souhaite : le projet de loi sera débattu à l'Assemblée nationale à la mi-janvier.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/les-reseaux-sociaux-interdits-aux-moins-de-15-ans-des-avril-2027-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres-ce-jeudi_8333223.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T09:35:02+00:00",
-      "titre": "Hommage national à Ginette Kolinka : \" Je ne suis pas sûr que LFI ait tellement plus sa place\" que le RN, estime Jean-François Copé",
-      "dek": "Le maire de Meaux et ancien ministre LR estime qu'\"un hommage commande d'inviter toutes les forces politiques\", mais qu'il relève de leur \"responsabilité d'entendre le message des familles\", concernant le refus de la présence du RN par les proches de la rescapée de la Shoah. Et d…",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-jeudi-17-decembre-2026_8302278.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T09:21:49+00:00",
-      "titre": "REPORTAGE. \"Un discours très difficile à transformer en vote\" : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
-      "dek": "Le candidat Horizons mise sur le décalage avec David Lisnard, et écarte les positions radicales et les grands meetings.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T09:15:00+00:00",
-      "titre": "Hollande, Bertrand et les autres : qui seront les prochains candidats à la présidentielle ? On en discute en direct dans «Chez Pol, l’émission»",
-      "dek": "Le casting pour l’élection présidentielle n’affiche pas encore complet. Certains se préparent, plus ou moins dans l’ombre, et attendent leur moment. Viendront-ils ? On en parle avec nos journalistes Rachel Garrat-Valcarcel et Lilian Alemagna, à partir de 10h30 sur Twitch et YouTu…",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/hollande-bertrand-et-les-autres-qui-seront-les-prochains-candidats-a-la-presidentielle-on-en-discute-en-direct-dans-chez-pol-lemission-20261217_QVX3SO6BL5D3BNV27ZQY2MR5TY/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T09:14:50+00:00",
-      "titre": "EN DIRECT, présidentielle 2027  : les dernières informations et nos réponses à vos questions",
-      "dek": "La Cour de cassation a refusé, mercredi, de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité soumises par la défense.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T09:00:02+00:00",
-      "titre": "Logement à Lyon : Grégory Doucet veut augmenter au maximum la taxe sur les biens vacants pour répondre à la crise",
-      "dek": "Le maire souhaite faire adopter jusqu’à 60 % de hausse au conseil municipal du jeudi 17 décembre. L’élu écologiste tente d’afficher son volontarisme malgré les dissensions avec la métropole dirigée par Les Républicains.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/17/a-lyon-le-maire-veut-augmenter-au-maximum-la-taxe-sur-les-logements-vacants_6822518_3224.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T08:56:18+00:00",
-      "titre": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
-      "dek": "De retour de La Réunion, Marine Le Pen ne s'est pas encore exprimée après la décision de la Cour de cassation mercredi. L'institution a rejeté les questions prioritaires de constitutionnalité dans l'affaire des assistants du Front national. La candidate sera donc fixée sur son so…",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Droite",
-      "color": "#3A5A8C",
-      "source": "Le Figaro – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T08:55:37+00:00",
-      "titre": "Malgré l’opposition de la famille, pourquoi le RN peut-il assister à l’hommage national à Ginette Kolinka ?",
-      "dek": "DÉCRYPTAGE - Traditionnellement, le président de la République n’a pas à faire le tri des élus invités et le cadre juridique reste souple, mais les familles jouent un rôle prégnant dans l’organisation des hommages pensés comme ceux de la nation tout entière.",
-      "avis": null,
-      "lien": "https://www.lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216"
     }
   ]
 }
