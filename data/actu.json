@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:17:26+00:00",
+  "generated_at": "2026-12-18T03:32:58+00:00",
   "articles": [
     {
       "tag": "Politique",
@@ -33,6 +33,17 @@
       "dek": "La candidate à la présidentielle a affirmé jeudi soir avoir réuni à ce stade \"320 parrainages\" sur les 500 nécessaires pour pouvoir se présenter à l'élection présidentielle.",
       "avis": null,
       "lien": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "17 Dec 2026",
+      "date_iso": "2026-12-17T21:04:18+00:00",
+      "titre": "Présidentielle 2027 : les anciens insoumis de l’Après appellent à voter Mélenchon",
+      "dek": "Le mouvement des «purgés» de LFI en 2024 a voté à 67 % en faveur d’un soutien au leader insoumis. Les ex-députés avaient essayé fin novembre de proposer une coalition avec leur ancien parti, sans succès.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/"
     },
     {
       "tag": "Politique",
@@ -182,7 +193,7 @@
       "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T19:11:08+00:00",
+      "date_iso": "2026-12-17T19:11:06+00:00",
       "titre": "Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »",
       "dek": "Dans un arrêt de 210 pages, la cour d’appel de Paris a aussi assuré, jeudi, que le parti centriste, présidé par l’ancien premier ministre d’Emmanuel Macron, n’avait pas mis en place un « système » de détournement de fonds.",
       "avis": null,
@@ -539,17 +550,6 @@
       "dek": "Le projet de loi sur la protection des enfants a été définitivement validé ce jeudi 17 décembre au Sénat.",
       "avis": null,
       "lien": "https://www.liberation.fr/societe/police-justice/le-parlement-adopte-limprescriptibilite-des-crimes-sexuels-commis-sur-des-mineurs-20261217_W6MFBMCCUJDV3E2ZBQ43BMDAYI/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "17 Dec 2026",
-      "date_iso": "2026-12-17T10:54:12+00:00",
-      "titre": "«Qu’on règle nos problèmes par des bulletins de vote», demande Mélenchon après l’échec de Le Pen devant la Cour de cassation",
-      "dek": "En tournée en Guadeloupe, le leader insoumis a regretté dans la nuit de mercredi à jeudi la décision de la Cour de cassation visant son adversaire d’extrême droite, affirmant que l’élection ne devait «pas être prise en charge par la justice».",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/quon-regle-nos-problemes-par-des-bulletins-de-vote-demande-melenchon-apres-lechec-de-le-pen-devant-la-cour-de-cassation-20261217_JR3S55B7WNAQ7KC6NQNW5BDTYQ/"
     }
   ]
 }
