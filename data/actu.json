@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-19T18:58:48+00:00",
+  "generated_at": "2026-12-19T22:41:46+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "19 Dec 2026",
+      "date_iso": "2026-12-19T19:42:52+00:00",
+      "titre": "Les images de « l’acte X » des mobilisations contre la vie chère à travers la France",
+      "dek": "Samedi 19 décembre, une dixième journée de mobilisation était organisée à travers le pays, sous forte présence policière.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/videos/video/2026/12/19/les-images-de-l-acte-x-des-mobilisations-contre-la-vie-chere-a-travers-la-france_6823445_1669088.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "19 Dec 2026",
+      "date_iso": "2026-12-19T19:27:39+00:00",
+      "titre": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
+      "dek": "Le candidat à la présidentielle n'a pas apprécié que l'ancien Premier ministre l'accuse d'ouvrir \"la porte à une entente avec l'extrême droite\".",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "19 Dec 2026",
+      "date_iso": "2026-12-19T19:16:42+00:00",
+      "titre": "EN DIRECT, mobilisations du 19 décembre : Laurent Nunez estime que les forces de sécurité ont « rempli » leur mission, et maintient la vigilance « toute la soirée et la nuit »",
+      "dek": "Cela a été « extrêmement compliqué » mais « on a évité les débordements, les pillages, les exactions », s’est félicité le ministre de l’intérieur, lors d’une conférence de presse en début de soirée. Au total, 662 interpellations ont eu lieu dans toute la France, a-t-il précisé.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-laurent-nunez-estime-que-les-forces-de-securite-ont-rempli-leur-mission-et-maintient-la-vigilance-toute-la-soiree-et-la-nuit_6823412_823448.html"
+    },
     {
       "tag": "Gauche",
       "color": "#1F5C4A",
@@ -517,39 +550,6 @@
       "dek": "Institué en 2021, le Pass Sport est une aide financière à la prise de licence pour les enfants de 6 à 17 ans. Après l’adoption du nouveau budget par le Parlement, il doit être transféré en 2027 vers les Caisses d’allocations familiales.",
       "avis": null,
       "lien": "https://www.lemonde.fr/sport/article/2026/12/19/budget-2027-le-mouvement-sportif-francais-s-inquiete-du-sort-reserve-au-pass-sport_6823052_3242.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "19 Dec 2026",
-      "date_iso": "2026-12-19T01:30:06+00:00",
-      "titre": "Présidentielle 2027 : la candidature de David Lisnard rebat les cartes dans la fonction publique",
-      "dek": "D’après l’analyse menée par Luc Rouban, chercheur au Cevipof, sur la base de la dernière enquête électorale réalisée pour « Le Monde » par Ipsos BVA-CESI Ecole d’ingénieurs, le candidat libéral « pourrait devenir un concurrent sérieux » du Rassemblement national chez les fonction…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-la-candidature-de-david-lisnard-rebat-les-cartes-dans-la-fonction-publique_6823051_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "18 Dec 2026",
-      "date_iso": "2026-12-18T23:48:55+00:00",
-      "titre": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
-      "dek": "Dans un programme baptisé « Devine qui vient dîner », le journaliste propose à des particuliers de recevoir chez eux un candidat à la présidentielle dont ils ignorent l’identité jusqu’au dernier moment, à l’instar de Valéry Giscard d’Estaing, qui s’invitait chez les Français.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "18 Dec 2026",
-      "date_iso": "2026-12-18T23:04:54+00:00",
-      "titre": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
-      "dek": "Les budgets de l'Etat et de la Sécurité sociale pour 2027, adoptés vendredi soir, comportent près de 60 milliards d'euros d'économies pour ramener le déficit à 5% en 2027.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Bpolitique%5D"
     }
   ]
 }
