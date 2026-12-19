@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-18T23:16:24+00:00",
+  "generated_at": "2026-12-19T03:28:33+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "19 Dec 2026",
+      "date_iso": "2026-12-19T03:00:11+00:00",
+      "titre": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable",
+      "dek": "Les positions du candidat Nouvelle Energie sur les questions européennes et internationales sont floues et changeantes. Par exemple, s’il se veut « intransigeant sur le soutien à l’Ukraine », l’ultralibéral veille aussi à ménager la part des électeurs de droite davantage prorusse…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-david-lisnard-une-vision-du-monde-a-geometrie-variable_6823150_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "19 Dec 2026",
+      "date_iso": "2026-12-19T01:32:41+00:00",
+      "titre": "Budget 2027 : le mouvement sportif français s’inquiète du sort réservé au Pass Sport",
+      "dek": "Institué en 2021, le Pass Sport est une aide financière à la prise de licence pour les enfants de 6 à 17 ans. Après l’adoption du nouveau budget par le Parlement, il doit être transféré en 2027 vers les Caisses d’allocations familiales.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/19/budget-2027-le-mouvement-sportif-francais-s-inquiete-du-sort-reserve-au-pass-sport_6823052_3242.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "19 Dec 2026",
+      "date_iso": "2026-12-19T01:30:09+00:00",
+      "titre": "Présidentielle 2027 : la candidature de David Lisnard rebat les cartes dans la fonction publique",
+      "dek": "D’après l’analyse menée par Luc Rouban, chercheur au Cevipof, sur la base de la dernière enquête électorale réalisée pour « Le Monde » par Ipsos BVA-CESI Ecole d’ingénieurs, le candidat libéral « pourrait devenir un concurrent sérieux » du Rassemblement national chez les fonction…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-la-candidature-de-david-lisnard-rebat-les-cartes-dans-la-fonction-publique_6823051_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "18 Dec 2026",
+      "date_iso": "2026-12-18T23:48:55+00:00",
+      "titre": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
+      "dek": "Dans un programme baptisé « Devine qui vient dîner », le journaliste propose à des particuliers de recevoir chez eux un candidat à la présidentielle dont ils ignorent l’identité jusqu’au dernier moment, à l’instar de Valéry Giscard d’Estaing, qui s’invitait chez les Français.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html"
+    },
     {
       "tag": "Politique",
       "color": "#8C1327",
@@ -506,50 +550,6 @@
       "dek": "Indiscrétions piquantes, maladresses vaches ou douces confessions : chaque jour, retrouvez les brèves qui auscultent le monde politique.",
       "avis": null,
       "lien": "https://www.liberation.fr/politique/presidentielle-retailleau-desormais-pret-a-renoncer-a-sa-candidature-20261218_CU6YC7Y6NFALPEXZP5D3DYBSKY/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "18 Dec 2026",
-      "date_iso": "2026-12-18T10:38:25+00:00",
-      "titre": "EN DIRECT – Hommage à Ginette Kolinka : «Nous nous sommes sentis particulièrement à notre place», assure le député RN Sébastien Chenu",
-      "dek": "La présence des représentants du parti d’extrême droite contre les volontés de la rescapée des camps et de ses proches à la cérémonie jeudi 17 décembre avait suscité la polémique. Un de ses petits-fils ne s’était pas rendu aux Invalides.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "18 Dec 2026",
-      "date_iso": "2026-12-18T10:38:15+00:00",
-      "titre": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
-      "dek": "L'adolescent, qui s'est fait connaître durant l'été pour avoir arrosé des passants pendant les canicules à Paris, affirme avoir obtenu un rendez-vous à l'Elysée en vue d'un stage dans ses cuisines.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "18 Dec 2026",
-      "date_iso": "2026-12-18T09:52:39+00:00",
-      "titre": "Atterrissage du traîneau, tintement des clochettes : des maires prennent des arrêtés autorisant le passage du Père Noël",
-      "dek": "A Champigné, dans le Maine-et-Loire, la vitesse des rennes sera cependant limitée à 300 km/h.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/atterrissage-du-traineau-tintement-des-clochettes-des-maires-prennent-des-arretes-autorisant-le-passage-du-pere-noel-20261218_KFUA35KAHJGVZMA2IBKA2HKQYY/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Politis",
-      "date": "18 Dec 2026",
-      "date_iso": "2026-12-18T09:49:03+00:00",
-      "titre": "Centre spatial guyanais : un rééquilibrage nécessaire",
-      "dek": "En installant une base de lancement à Kourou et à Sinnamary en 1968, le gouvernement gaulliste a forcé le destin de la Guyane. Pour les élus, il est temps que la population bénéficie pleinement des retombées du port spatial de l’Europe.",
-      "avis": null,
-      "lien": "https://www.politis.fr/api/proxy/?articleID=538938"
     }
   ]
 }
