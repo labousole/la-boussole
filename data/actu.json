@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-20T18:59:26+00:00",
+  "generated_at": "2026-12-20T22:59:22+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "20 Dec 2026",
+      "date_iso": "2026-12-20T21:05:18+00:00",
+      "titre": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
+      "dek": "Alors que la mission de la Force intérimaire des Nations unies au Liban (Finul), s’apprête à réduire sa présence au Liban, Paris défend un maintien temporaire des Casques bleus dans une région sous haute tension.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "20 Dec 2026",
+      "date_iso": "2026-12-20T19:30:31+00:00",
+      "titre": "Débats politiques à Noël : pas de cadeaux au réveillon ?",
+      "dek": "La perspective d’élections cruciales et très polarisées risque fort de placer les agapes familiales sous tension. L’occasion aussi, peut-être, d’apprendre à s’écouter.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/editorial/debats-politiques-a-noel-pas-de-cadeaux-au-reveillon-20261220_RLBHNNIKJNHS3LKWKGAUHUUOTU/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "20 Dec 2026",
+      "date_iso": "2026-12-20T19:24:29+00:00",
+      "titre": "Projet d'attaque terroriste : \"Certains jeunes n'ont plus besoin de justification idéologique pour recourir à la violence\", explique une psychologue",
+      "dek": "Deux jeunes, dont un mineur, ont été mis en examen pour un projet d'attentat visant \"des personnalités de La France insoumise et de tout autre bord politique\", a annoncé le ministre de l'Intérieur.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attaque-terroriste-certains-jeunes-n-ont-plus-besoin-de-justification-ideologique-pour-recourir-a-la-violence-explique-une-psychologue_8337843.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
     {
       "tag": "Gauche",
       "color": "#1F5C4A",
@@ -517,39 +550,6 @@
       "dek": "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel  entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de David Lisnard.",
       "avis": null,
       "lien": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "20 Dec 2026",
-      "date_iso": "2026-12-20T05:00:11+00:00",
-      "titre": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
-      "dek": "Dans une tribune au « Monde », l’écrivain demande aux membres de sa génération de se ranger du côté des jeunes qui manifestent et qui devront vivre dans le monde plus chaotique que leur laissent les plus âgés.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "20 Dec 2026",
-      "date_iso": "2026-12-20T04:30:07+00:00",
-      "titre": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
-      "dek": "Sans être encore officiellement candidat, l’ex-président socialiste intensifie sa campagne, et continue de défendre l’idée qu’il faut cibler les 30 % à 35 % d’électeurs situés au centre. Très apprécié de nombreux élus dans cette partie de l’échiquier politique, il est vu par cert…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "19 Dec 2026",
-      "date_iso": "2026-12-19T23:30:56+00:00",
-      "titre": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
-      "dek": "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html"
     }
   ]
 }
