@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-19T22:41:46+00:00",
+  "generated_at": "2026-12-20T03:09:09+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "19 Dec 2026",
+      "date_iso": "2026-12-19T23:30:56+00:00",
+      "titre": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
+      "dek": "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "19 Dec 2026",
+      "date_iso": "2026-12-19T23:25:51+00:00",
+      "titre": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
+      "dek": "Alors que les autorités avaient alerté sur le risque d’un nouveau 17 octobre, la journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, l’injonction à une manifestation statique cour de Vincennes a découragé une partie d…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
@@ -528,28 +550,6 @@
       "dek": "Les dernières motions de censure déposées sur le projet de loi de finances et le projet de loi de financement de la Sécurité sociale ont été rejetées vendredi soir. L’Assemblée nationale a ainsi adopté définitivement les textes budgétaires pour 2027 avant les fêtes de fin d’année…",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "19 Dec 2026",
-      "date_iso": "2026-12-19T03:00:11+00:00",
-      "titre": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable",
-      "dek": "Les positions du candidat Nouvelle Energie sur les questions européennes et internationales sont floues et changeantes. Par exemple, s’il se veut « intransigeant sur le soutien à l’Ukraine », l’ultralibéral veille aussi à ménager la part des électeurs de droite davantage prorusse…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-david-lisnard-une-vision-du-monde-a-geometrie-variable_6823150_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "19 Dec 2026",
-      "date_iso": "2026-12-19T01:32:41+00:00",
-      "titre": "Budget 2027 : le mouvement sportif français s’inquiète du sort réservé au Pass Sport",
-      "dek": "Institué en 2021, le Pass Sport est une aide financière à la prise de licence pour les enfants de 6 à 17 ans. Après l’adoption du nouveau budget par le Parlement, il doit être transféré en 2027 vers les Caisses d’allocations familiales.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/19/budget-2027-le-mouvement-sportif-francais-s-inquiete-du-sort-reserve-au-pass-sport_6823052_3242.html"
     }
   ]
 }
