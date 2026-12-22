@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-21T22:19:39+00:00",
+  "generated_at": "2026-12-22T05:04:45+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "22 Dec 2026",
+      "date_iso": "2026-12-22T05:00:12+00:00",
+      "titre": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+      "dek": "L’analyse des votes et des déclarations du Rassemblement national et de La France insoumise à l’Assemblée nationale et au Parlement européen depuis l’invasion de l’Ukraine ne peut que ravir le chef du Kremlin, observe l’ancien champion du monde d’échecs et opposant russe en exil,…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "22 Dec 2026",
+      "date_iso": "2026-12-22T05:00:07+00:00",
+      "titre": "LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027",
+      "dek": "Jean-Luc Mélenchon a haussé le ton lors de la mobilisation des lycéens, dénonçant par exemple la « sauvagerie policière », au risque de créer une rupture avec les troupes, syndicats en tête. Les « insoumis » veulent en finir avec le cycle de politique sécuritaire amorcé par Nicol…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "22 Dec 2026",
+      "date_iso": "2026-12-22T04:45:09+00:00",
+      "titre": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite",
+      "dek": "Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… ces communes dirigées par des maires RN sont secouées par des polémiques parfois violentes autour des fêtes de fin d’année. Les élus d’extrême droite, s’offusquant de comptines ou installant, illégalement pour certains, des cr…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "22 Dec 2026",
+      "date_iso": "2026-12-22T04:00:24+00:00",
+      "titre": "Grand âge : les départements bénéficiaires de trois réformes, dont l’une sur le financement des Ehpad",
+      "dek": "Le projet de loi de financement de la Sécurité sociale (PLFSS), adopté le 18 décembre, revoit les équilibres budgétaires, au bénéfice des départements et en partie aux dépens de la Sécurité sociale.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html"
+    },
     {
       "tag": "Politique",
       "color": "#8C1327",
@@ -30,7 +74,7 @@
       "date": "21 Dec 2026",
       "date_iso": "2026-12-21T19:47:14+00:00",
       "titre": "Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul",
-      "dek": "Le chef de l’Etat français appelle au respect de la souveraineté du territoire libanais, au départ des troupes israéliennes du sud du pays, et au désarmement du Hezbollah pour établir la paix.",
+      "dek": "En déplacement au pays du Cèdre, lundi, le président français a demandé que la souveraineté du territoire libanais soit respectée, insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah pour pouvoir établir la paix.",
       "avis": null,
       "lien": "https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html"
     },
@@ -50,7 +94,7 @@
       "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "21 Dec 2026",
-      "date_iso": "2026-12-21T19:00:16+00:00",
+      "date_iso": "2026-12-21T19:00:07+00:00",
       "titre": "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées",
       "dek": "La démocratisation de l’intelligence artificielle générative laissait craindre un flot de contenus trompeurs à même de déstabiliser les élections. Les précédents scrutins, en France et à l’étranger, montrent que cette menace est pour l’heure à relativiser et que d’autres usages s…",
       "avis": null,
@@ -506,50 +550,6 @@
       "dek": "Invitée des \"4 Vérités\" ce lundi 21 décembre, Manon Aubry souhaite accéder aux informations du dossier sur le projet d'attentat déjoué de deux adolescents, qui comptaient viser des cibles politiques, dont le siège de La France insoumise. Il faut \"que nous puissions prendre connai…",
       "avis": null,
       "lien": "https://www.franceinfo.fr/politique/projet-d-attentat-contre-des-cibles-politiques-je-demande-l-acces-au-dossier-judiciaire-reagit-l-eurodeputee-lfi-manon-aubry_8338278.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "21 Dec 2026",
-      "date_iso": "2026-12-21T08:02:48+00:00",
-      "titre": "EDITO. Le nouveau coup de pression de Marine Le Pen sur la justice",
-      "dek": "Après le rejet de ses questions prioritaires de constitutionnalité la semaine dernière, la candidate du RN veut maintenant que la Cour de cassation dévoile son jeu.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-nouveau-coup-de-pression-de-marine-le-pen-sur-la-justice_8314701.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "21 Dec 2026",
-      "date_iso": "2026-12-21T07:33:55+00:00",
-      "titre": "VIDEO. Projet d'attaque terroriste déjoué visant notamment LFI : le passage à l'acte n'était pas \"imminent\" mais \"était envisageable à relativement court terme\", dit le procureur national antiterroriste",
-      "dek": "Olivier Christen précise sur franceinfo lundi que le projet d'attaque terroriste déjoué visant LFI, et des personnalités d'autres bords politiques, était envisageable à court terme, avec des \"éléments de préparation qui pouvaient laisser penser\" à un \"passage à l'acte\".",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "21 Dec 2026",
-      "date_iso": "2026-12-21T07:17:31+00:00",
-      "titre": "Projet d'attaque terroriste déjoué visant notamment LFI : \"Il y a eu un manque dans cette affaire\", estime l'insoumis Eric Coquerel",
-      "dek": "Le député insoumis dit sur France Inter lundi \"avoir été prévenu par la presse\", du projet d'attaque terroriste déjoué ayant notamment visé la France insoumise.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-il-y-a-eu-un-manque-dans-cette-affaire-estime-l-insoumis-eric-coquerel_8338251.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "21 Dec 2026",
-      "date_iso": "2026-12-21T06:47:00+00:00",
-      "titre": "Repas de Noël : quatre outils des candidats à la présidentielle pour assaisonner le menu",
-      "dek": "Jeu de cartes, appli, IA, cahier : Mélenchon, Philippe, Attal et Glucksmann dégainent leur kit de persuasion spécial réveillon.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/repas-de-noel-quatre-outils-des-candidats-a-la-presidentielle-pour-assaisonner-le-menu-20261221_E2ICQEX4SRHLVOPIM7BWMO3U3U/"
     }
   ]
 }
