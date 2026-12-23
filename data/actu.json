@@ -1,6 +1,182 @@
 {
-  "generated_at": "2026-12-23T00:05:41+00:00",
+  "generated_at": "2026-12-23T11:57:33+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T11:45:02+00:00",
+      "titre": "Emmanuel Macron et les Français, dix ans d’incompréhension réciproque",
+      "dek": "« Macron, histoire d’une révolution manquée » (4/7). Plébiscité en 2017, le chef de l’Etat, qui prétendait nouer une relation directe avec le peuple, s’en est peu à peu détaché. Sa politique a déçu et son style « jupitérien » lui a valu la détestation des Français.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T11:37:11+00:00",
+      "titre": "L’ex-préfet Moutouh, soupçonné d’être la « taupe » du RN, signe un essai contre la « mainmise » du droit",
+      "dek": "Démis de ses fonctions fin novembre, l’ancien préfet agrégé de droit public publiera «&nbsp;Démocratie radicale&nbsp;» le 20&nbsp;janvier chez Fayard, maison d’édition dans le giron de Vincent Bolloré.",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/extreme-droite/lex-prefet-moutouh-soupconne-detre-la-taupe-du-rn-signe-un-essai-contre-la-mainmise-du-droit"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T11:33:05+00:00",
+      "titre": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+      "dek": "Malgré le soutien des Ecologistes à Jean-Luc Mélenchon, le candidat de Place publique a enregistré plusieurs soutiens de poids en décembre. Dès la rentrée, l'essayiste veut réduire l'écart face aux favoris des sondages, ce qu'il n'avait pas réussi à faire après la primaire.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T11:25:44+00:00",
+      "titre": "Pesticides: la FNSEA plus que jamais hostile à la prévention des pollutions",
+      "dek": "Le syndicat agricole a annoncé son opposition au décret d’application de la loi d’urgence agricole prévoyant des actions de protection des captages d’eau pollués.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/ecologie/231226/pesticides-la-fnsea-plus-que-jamais-hostile-la-prevention-des-pollutions"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T11:24:27+00:00",
+      "titre": "«Mediapart» répond à vos questions sur son année 2026",
+      "dek": "Lénaïg Bredoux, codirectrice éditoriale du journal, et Christophe Gueugneau, responsable du central d’édition, répondent à vos questions dans le cadre d’un chat, à partir de 13 heures.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/france/231226/mediapart-repond-vos-questions-sur-son-annee-2026"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T11:24:17+00:00",
+      "titre": "Présidentielle: le très net clivage gauche-droite sur les retraites",
+      "dek": "Capitalisation, abandon de la réforme Borne, allongement de la durée de cotisation, hausse ou baisse de l’âge légal… Les candidat·es à la présidentielle se positionnent sur les retraites avec une division flagrante entre la gauche d’un côté et la droite et l’extrême droite de l’a…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/231226/presidentielle-le-tres-net-clivage-gauche-droite-sur-les-retraites"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T11:20:31+00:00",
+      "titre": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
+      "dek": "L’ancienne ministre, soutien de Gabriel Attal, a souligné vendredi sur franceinfo les appels du pied du maire de Cannes à l’endroit de Sarah Knafo, vice-présidente de Reconquête.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T11:01:00+00:00",
+      "titre": "Pourquoi les baby-boomers fuient Jean-Luc Mélenchon ? – Avec Cluster 17",
+      "dek": "Pourquoi les baby-boomers votent-ils si peu pour Jean-Luc Mélenchon ? Alors que le leader de La France insoumise réunit tous les attributs générationnels du baby-boomer de gauche, il est crédité d'à peine 10 % des intentions de vote chez les seniors. Stéphane Fournier, directeur …",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/election-presidentielle/pourquoi-les-baby-boomers-fuient-jean-luc-melenchon-avec-cluster-17"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T10:46:12+00:00",
+      "titre": "ÉDITO. David Lisnard : le casting de ses soutiens",
+      "dek": "Entre piliers du macronisme, Sarah Knafo ou encore Patrick Sébastien... Le maire de Cannes et candidat à la présidentielle David Lisnard attire des profils pour le moins hétéroclites.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T09:54:39+00:00",
+      "titre": "Corruption en France : +81 % d’infractions et 120 milliards perdus dans le silence",
+      "dek": "Dans son livre « Droit de corrompre », la déléguée générale de l’association Anticor pointe l’explosion des atteintes à la probité depuis dix ans et fustige le manque de volonté politique pour les combattre. Face à ce fléau, elle appelle à une convergence des luttes écologistes, …",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/anticor/corruption-en-france-81-dinfractions-et-120-milliards-perdus-dans-le-silence"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T09:09:41+00:00",
+      "titre": "Budget, calendrier présidentiel, David Lisnard... Le \"8h30 franceinfo\" d''Agnès Pannier-Runacher",
+      "dek": "Agnès Pannier-Runacher, députée EPR du Pas-de-Calais, est l'invitée du \"8h30 franceinfo\", le 23 décembre 2026.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T08:25:15+00:00",
+      "titre": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
+      "dek": "Le candidat Horizons à l’élection présidentielle avait confié à ses équipes la gestion de la grève des fonctionnaires territoriaux, qui réclament une augmentation des salaires depuis plus d’un mois et ont cessé la collecte des ordures pendant dix jours. Il a finalement rencontré …",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T08:22:37+00:00",
+      "titre": "Budget 2027 : \"Il y a quand même 27 milliards d'impôts et de taxes\", regrette le sénateur Hervé Marseille",
+      "dek": "Invité des \"4 Vérités\" mercredi 23 décembre, Hervé Marseille, président du groupe Union centriste et indépendants au Sénat, est revenu sur le budget 2027 qui, selon lui, \"ne sera jamais appliqué\".",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/budget-2027-il-y-a-quand-meme-27-milliards-d-impots-et-de-taxes-regrette-le-senateur-herve-marseille_8341148.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T07:12:01+00:00",
+      "titre": "En Italie, l’opposition trouve un accord programmatique minimal",
+      "dek": "L’opposition à Giorgia Meloni s’est mise d’accord, au bout de longues et pénibles discussions, sur un programme minimum commun. La question de l’aide militaire à l’Ukraine est la plus délicate, et elle n’est pas réellement tranchée, mais le temps presse avant le scrutin de 2027.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/231226/en-italie-l-opposition-trouve-un-accord-programmatique-minimal"
+    },
+    {
+      "tag": "Droite",
+      "color": "#3A5A8C",
+      "source": "Le Figaro – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T07:00:00+00:00",
+      "titre": "Christophe Guilluy : « Macronie et mélenchonie, deux bourgeoisies voisines de palier »",
+      "dek": "GRAND ENTRETIEN DU FIGARO TV - Le théoricien de « La France périphérique » revient sur l’année écoulée qui aura, selon lui, démontré l’autonomisation des classes moyennes et populaires du récit imposé jusqu’alors par des « élites métropolitaines en pleine sécession ».",
+      "avis": null,
+      "lien": "https://www.lefigaro.fr/actualite-france/christophe-guilluy-macronie-et-melenchonie-deux-bourgeoisies-voisines-de-palier-20261223"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "23 Dec 2026",
+      "date_iso": "2026-12-23T06:52:40+00:00",
+      "titre": "EDITO. David Lisnard n'en finit pas d'engranger les soutiens pour la présidentielle",
+      "dek": "Entre piliers du macronisme, Sarah Knafo, Patrick Sébastien ou un magnat du porno... Le maire de Cannes attire des profils pour le moins hétéroclites.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-david-lisnard-n-en-finit-pas-d-engranger-les-soutiens-pour-la-presidentielle_8314695.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
     {
       "tag": "Politique",
       "color": "#8C1327",
@@ -33,6 +209,17 @@
       "dek": "Jarrod Agen, spécialiste des questions énergétiques, devra imposer sa marque à la communication présidentielle alors que la Maison Blanche renouvelle aussi son porte-parolat début janvier.",
       "avis": null,
       "lien": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "22 Dec 2026",
+      "date_iso": "2026-12-22T21:08:53+00:00",
+      "titre": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+      "dek": "Le militant de 23 ans, adjoint au maire de Marseille, a quitté Les Ecologistes pour rejoindre la campagne du candidat social-démocrate. Il devrait superviser un plan de lutte contre le narcotrafic, attendu en janvier 2027.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html"
     },
     {
       "tag": "Politique",
@@ -74,7 +261,7 @@
       "date": "22 Dec 2026",
       "date_iso": "2026-12-22T20:54:14+00:00",
       "titre": "«C’est ça, un pays des droits de l’homme?» Le procès de trois manifestants du 17 octobre se conclut par une relaxe générale",
-      "dek": "Rémi S., Théo S. et Abel S. ont passé un mois en détention provisoire pour de prétendus coups de pied à une moto de la BRAV-M. Au terme d'une procédure particulièrement confuse, le tribunal correctionnel de Paris les a relaxés.",
+      "dek": "Rémi S., Théo S. et Abel S. ont passé un mois en détention provisoire pour de prétendus coups de pied à une moto de la Brav-M. Au terme d'une procédure particulièrement confuse, le tribunal correctionnel de Paris les a relaxés.",
       "avis": null,
       "lien": "https://www.mediapart.fr/journal/france/221226/c-est-ca-un-pays-des-droits-de-l-homme-le-proces-de-trois-manifestants-du-17-octobre-se-conclut-par-une-re"
     },
@@ -94,7 +281,7 @@
       "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T20:36:18+00:00",
+      "date_iso": "2026-12-22T20:36:15+00:00",
       "titre": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
       "dek": "L’ancien ministre de l’économie, qui a renoncé à se présenter, estime que seul un projet « radical » peut l’emporter en 2027 et se félicite de la montée en puissance du maire de Cannes. Néanmoins, il formule un certain nombre de critiques quant à ses propositions.",
       "avis": null,
@@ -154,6 +341,17 @@
       "dek": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front national. Elle construit…",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "22 Dec 2026",
+      "date_iso": "2026-12-22T19:00:02+00:00",
+      "titre": "C'est Benjamin... à la fac de Nanterre pour partager un repas à 1 euro",
+      "dek": "C'est Benjamin, de franceinfo ! Notre reporter Benjamin Illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Direction la fac de Nanterre (Hauts-de-Seine) et le restaurant universitaire, avec des étudiants, pour échanger autour d'un repas à 1 euro.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/france/c-est-benjamin-a-la-fac-de-nanterre-pour-partager-un-repas-a-1-euro_8340464.html#xtor=RSS-3-%5Bpolitique%5D"
     },
     {
       "tag": "Politique",
@@ -352,204 +550,6 @@
       "dek": "Des documents internes au cabinet de conseil EY, dont «Mediapart» a pu prendre connaissance, révèlent les coulisses de la gestion de la Cité numérique du Havre, actuellement au cœur d’une enquête judiciaire.",
       "avis": null,
       "lien": "https://www.mediapart.fr/journal/france/221226/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-du-havre"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T14:38:09+00:00",
-      "titre": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
-      "dek": "L’ex-ministre de l’Economie d’Emmanuel Macron affirme partager «la philosophie globale» du maire de Cannes, tout en l’invitant à «recentrer» son projet. Façon de lui demander de concilier des aspirations trop disparates.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T13:52:31+00:00",
-      "titre": "« Qu’est-ce que tu fous là sale arabe ? » : un candidat RN aux municipales à Brest accusé d’avoir participé à une agression raciste",
-      "dek": "Selon des informations révélées par StreetPress le 21 décembre, un candidat RN aux municipales à Brest est accusé d’avoir participé à une agression raciste en avril dernier. La victime a eu la mâchoire fracturée, des hématomes et de multiples contusions et souffre maintenant d'un…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/brest/quest-ce-que-tu-fous-la-sale-arabe-un-candidat-rn-aux-municipales-a-brest-accuse-davoir-participe-a-une-agression-raciste"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T13:02:51+00:00",
-      "titre": "Abolition de l’esclavage: l’héritage usurpé de David Lisnard",
-      "dek": "Pour répondre à Jean-Luc Mélenchon, le candidat de Nouvelle Énergie affirme que «la pensée libérale a puissamment contribué au combat pour l’abolition de l’esclavage». Quelques libéraux ont bien défendu cette cause, mais l’histoire est moins flatteuse pour le courant dont il se r…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/221226/abolition-de-l-esclavage-l-heritage-usurpe-de-david-lisnard"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T13:00:07+00:00",
-      "titre": "Présidentielle 2027 : « Le tour de passe-passe de Marine Le Pen sur l’usage du référendum n’admet aucun échec : ni le non du peuple ni celui du juge »",
-      "dek": "La candidate du RN se réclame du général de Gaulle, mais elle omet la moitié de son héritage en oubliant que quand celui-ci sollicitait le peuple, il engageait sa responsabilité, estime le juriste Pierre Brunet, dans une tribune au « Monde ».",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/22/presidentielle-2027-le-tour-de-passe-passe-de-marine-le-pen-sur-l-usage-du-referendum-n-admet-aucun-echec-ni-le-non-du-peuple-ni-celui-du-juge_6824507_3232.html"
-    },
-    {
-      "tag": "Droite",
-      "color": "#3A5A8C",
-      "source": "Le Figaro – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T13:00:00+00:00",
-      "titre": "« Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »",
-      "dek": "DÉCRYPTAGE - Près de dix ans après son alliance victorieuse avec Emmanuel Macron, le président du MoDem se voit toujours en « faiseur de roi » de la présidentielle malgré sa perte d’influence.",
-      "avis": null,
-      "lien": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T12:45:08+00:00",
-      "titre": "En Nouvelle-Calédonie, le président du gouvernement Milakulo Tukumuli réussit son premier pari en faisant adopter les réformes sociales",
-      "dek": "Moins de cinq mois après son élection à la tête du gouvernement calédonien, le président de l’Eveil océanien est parvenu à faire adopter plusieurs réformes longtemps repoussées. Le prochain chantier fiscal s’annonce plus délicat avec ses alliés non-indépendantistes.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/22/en-nouvelle-caledonie-le-president-du-gouvernement-milakulo-tukumuli-reussit-son-premier-pari-en-faisant-adopter-les-reformes-sociales_6824505_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T12:06:54+00:00",
-      "titre": "ÉDITO. Emmanuel Macron a-t-il fait ses adieux aux armées ?",
-      "dek": "Le président de la République est au Liban où il a dîné lundi soir avec les Casques bleus français de la Finul, la Force intérimaire des Nations unies au Liban. L'occasion pour Emmanuel Macron d'esquisser son bilan à la tête des Armées.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/edito-emmanuel-macron-a-t-il-fait-ses-adieux-aux-armees_8340005.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T12:00:03+00:00",
-      "titre": "Budget 2027 : « Un timide retour à la raison s’est emparé de la représentation politique quatre mois avant l’élection présidentielle »",
-      "dek": "En ouvrant très tôt les discussions budgétaires et en optant pour un langage de vérité, le gouvernement est parvenu à faire adopter les textes budgétaires pour 2027 dans les temps, ce qui n’était pas arrivé depuis deux ans, explique dans sa chronique Françoise Fressoz, chroniqueu…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/22/budget-2027-un-timide-retour-a-la-raison-s-est-empare-de-la-representation-politique-quatre-mois-avant-l-election-presidentielle_6824501_3232.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T10:59:58+00:00",
-      "titre": "Juste Shani: «Les gens affichent clairement et librement leur racisme»",
-      "dek": "La rappeuse, qui affiche complet à La Cigale en avril, revient sur les discriminations qu’elle a subies et sur la nécessité de prendre position face à l’extrême droite, à l’approche de la présidentielle. Elle a choisi de réinterpréter «À chaque jour suffit sa peine», de Nessbeal.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/221226/juste-shani-les-gens-affichent-clairement-et-librement-leur-racisme"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T10:05:57+00:00",
-      "titre": "Au centre commercial, des jeunes font leur liste de Noël pour la présidentielle",
-      "dek": "Mehdi, Noha, Manel et Mamatall fréquentent le Carré Sénart en Seine-et-Marne, immense temple du shopping où l’on vient aussi tromper l’ennui. À l’approche des fêtes, ces jeunes du Mée-sur-Seine racontent leur débrouille et ce qu’ils attendent du futur président.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/france/221226/au-centre-commercial-des-jeunes-font-leur-liste-de-noel-pour-la-presidentielle"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T10:05:54+00:00",
-      "titre": "Amine Kessaci et Samia Lakehal quittent Les Ecologistes",
-      "dek": "Le militant anti-narcotrafic a confirmé ce mardi 22 décembre qu’il quittait les verts pour rejoindre Raphaël Glucksmann. Il est accompagné par la trésorière nationale du parti.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-20261221_YBYHEF6CMZG3VA76NUYWZXZ3AM/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T10:05:48+00:00",
-      "titre": "À Moissac, les processions catholiques se multiplient avec l’aval du maire RN",
-      "dek": "Élu depuis 2020, Romain Lopez favorise la recrudescence de cérémonies catholiques dans sa commune. Organisées par un curé amateur de processions, celles-ci bénéficient du soutien de la mairie Rassemblement national, aux limites de la laïcité.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/france/221226/moissac-les-processions-catholiques-se-multiplient-avec-l-aval-du-maire-rn"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T10:00:01+00:00",
-      "titre": "« L’extrême droite n’aura besoin ni d’une grande loi ni d’une majorité absolue pour mettre l’institution universitaire au pas »",
-      "dek": "Exsangues et dépendantes de financements révocables, les universités françaises sont très exposées aux ingérences politiques, observent, dans une tribune au « Monde », le député écologiste et social de Paris Pouria Amirshahi et l’universitaire Yoann Bazin, cofondateurs de l’assoc…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/22/l-extreme-droite-n-aura-besoin-ni-d-une-grande-loi-ni-d-une-majorite-absolue-pour-mettre-l-institution-universitaire-au-pas_6824487_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T09:51:12+00:00",
-      "titre": "Présidentielle : finalement pas candidat, Bruno Le Maire approuve «le diagnostic» de David Lisnard",
-      "dek": "L’ancien ministre de l’Economie, titulaire du poste de 2017 à 2024, avait un temps laissé planer le doute sur sa volonté de viser la présidence l’an prochain. Ce sera sans lui, mais peut-être pas sans l’entendre, a-t-il annoncé dans «le Figaro» et sur LCI ce mardi matin.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/presidentielle-finalement-pas-candidat-bruno-le-maire-approuve-le-diagnostic-de-david-lisnard-20261222_QCLA3OC4FJEX3JNBMDTH7ADWPI/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T09:20:16+00:00",
-      "titre": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
-      "dek": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rasse…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T09:17:24+00:00",
-      "titre": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
-      "dek": "L'ancien ministre de l'Economie n'a pas pour autant apporté son soutien au candidat de Nouvelle Energie et lui adresse quelques critiques, estimant notamment qu'il ne peut y avoir \"aucune ambiguïté par rapport à l'extrême droite\".",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T09:00:16+00:00",
-      "titre": "Narcotrafic, prix des carburants, dates de la présidentielle, David Lisnard... Le \"8h30 franceinfo\" de Mathieu Lefèvre",
-      "dek": "Mathieu Lefèvre, porte-parole du gouvernement et ministre délégué chargé de la Transition écologique, est l'invité du \"8h30 franceinfo\", le 22 décembre 2026.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/narcotrafic-prix-des-carburants-dates-de-la-presidentielle-david-lisnard-le-8h30-franceinfo-de-mathieu-lefevre_8314638.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "22 Dec 2026",
-      "date_iso": "2026-12-22T08:55:03+00:00",
-      "titre": "Présidentielle 2027 : après l’accord avec Mélenchon, Amine Kessaci quitte les Écologistes et rallie Glucksmann",
-      "dek": "En raison de l’accord avec LFI, le marseillais Amine Kessaci — connu nationalement pour son combat contre le narcotrafic auquel sa famille a payé un lourd tribut avec la mort de deux de ses frères — a quitté ses fonctions de porte-parole du parti de Marine Tondelier, lundi 21 déc…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-apres-laccord-avec-melenchon-amine-kessaci-quitte-le-porte-parolat-des-ecologistes-et-pourrait-rallier-glucksmann"
     }
   ]
 }
