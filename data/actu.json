@@ -1,6 +1,83 @@
 {
-  "generated_at": "2026-12-25T04:07:56+00:00",
+  "generated_at": "2026-12-25T11:53:44+00:00",
   "articles": [
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "25 Dec 2026",
+      "date_iso": "2026-12-25T11:27:51+00:00",
+      "titre": "50 ans après le coup d’État en Argentine, des scientifiques parviennent à identifier des disparus",
+      "dek": "Alors que le président d’extrême droite relativise les crimes de la dernière dictature militaire du pays, une équipe d’anthropologues continue inlassablement de rechercher les corps des disparus. Cette année, elle a fait une découverte majeure sur le site de La Perla, où «Mediapa…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/251226/50-ans-apres-le-coup-d-etat-en-argentine-des-scientifiques-parviennent-identifier-des-disparus"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "25 Dec 2026",
+      "date_iso": "2026-12-25T11:23:10+00:00",
+      "titre": "En RDC, au moins 115 morts après des pluies diluviennes à Kinshasa",
+      "dek": "Au moins 115 personnes sont mortes et 12 portées disparues après les pluies diluviennes qui ont frappé ces derniers jours Kinshasa, capitale de la République démocratique du Congo, à l’urbanisation anarchique et où les inondations sont souvent meurtrières.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/251226/en-rdc-au-moins-115-morts-apres-des-pluies-diluviennes-kinshasa"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "25 Dec 2026",
+      "date_iso": "2026-12-25T10:47:18+00:00",
+      "titre": "«Je n’ai pas à vous obéir comme ça» : à Saint-Denis, de vifs échanges entre Bally Bagayoko et des élues lors d’un conseil municipal",
+      "dek": "Le 17 décembre, l’édile à la tête d’une majorité LFI-PCF a notamment demandé à plusieurs reprises à l’élue Révolution permanente Elsa Marcel de couper son micro. «Je ne suis pas votre élève», a-t-elle rétorqué.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/je-nai-pas-a-vous-obeir-comme-ca-a-saint-denis-de-vifs-echanges-entre-bally-bagayoko-et-des-elues-lors-dun-conseil-municipal-20261225_IQLIEIOEYNGFNMKESXN4LEH47A/"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "25 Dec 2026",
+      "date_iso": "2026-12-25T09:00:00+00:00",
+      "titre": "Halal, crèches et boycott des parents : les meilleures polémiques de Noël",
+      "dek": "Dans sa chronique pour l'Huma, Yérim Sar décrypte l'actu à coup de plume. Cette semaine, il s'attaque à un rituel annuel de la droite et de l'extrême droite : la fabrication des polémiques de Noël. Guerre des crèches dans les mairies, panique morale autour du « grand remplacement…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/creches/halal-creches-et-boycott-des-parents-les-meilleures-polemiques-de-noel"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "25 Dec 2026",
+      "date_iso": "2026-12-25T08:43:52+00:00",
+      "titre": "Colère des maires : plusieurs élus refusent la prime versée par l’État",
+      "dek": "À Sainte-Savine (Aude) le maire Arnaud Magloire (SE) a décidé de refuser la prime de 500 euros allouée aux maires pour protester contre les coupes budgétaires imposées aux communes. Cette démarche est soutenue par de nombreux élus à travers la France.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "25 Dec 2026",
+      "date_iso": "2026-12-25T08:05:12+00:00",
+      "titre": "Dans les usines à animaux: «J’ai vu des conditions d’élevage abominables»",
+      "dek": "Des fermes-usines à l’abattoir, les salariés agricoles sont les témoins et les chevilles ouvrières, parfois malgré eux, de la violence systémique exercée sur les animaux détenus en cages.\" \"Des ouvriers témoignent d’un système brutal et régi par des cadences infernales.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/ecologie/251226/dans-les-usines-animaux-j-ai-vu-des-conditions-d-elevage-abominables"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "25 Dec 2026",
+      "date_iso": "2026-12-25T06:48:00+00:00",
+      "titre": "Football : comment l’extrême droite gagne du terrain dans les tribunes françaises",
+      "dek": "Le racisme, la xénophobie et la violence d’extrême droite sont de retour dans le football hexagonal.&nbsp;Des groupes de supporters historiquement liés aux idéologies extrémistes s’expriment de plus en plus librement tandis qu’une trentaine de petits groupes violents liés aux act…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/extreme-droite/football-comment-lextreme-droite-gagne-du-terrain-dans-les-tribunes-francaises"
+    },
     {
       "tag": "Politique",
       "color": "#8C1327",
@@ -473,83 +550,6 @@
       "dek": "Les dates de l'élection présidentielle 2 027 viennent d'être avancées d'une semaine par Emmanuel Macron, ce mercredi 23 décembre. Le scrutin aura lieu les 11 et 25 avril prochains, comme le demandaient plusieurs candidats qui souhaitaient éviter un second tour au lendemain des ma…",
       "avis": null,
       "lien": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "23 Dec 2026",
-      "date_iso": "2026-12-23T18:55:11+00:00",
-      "titre": "Hommage à Ginette Kolinka: la grande proximité du visiteur indélicat avec le RN",
-      "dek": "L’homme qui a participé à l’hommage à Ginette Kolinka aux Invalides, sans y être invité, est le président d’une association qui œuvre au rapprochement entre le Rassemblement national et la communauté juive. Ces dernières années, il est apparu de nombreuses fois en présence de cad…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/france/231226/hommage-ginette-kolinka-la-grande-proximite-du-visiteur-indelicat-avec-le-rn"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "23 Dec 2026",
-      "date_iso": "2026-12-23T18:48:03+00:00",
-      "titre": "Présidentielle 2027 : le dernier tripatouillage d’Emmanuel Macron",
-      "dek": "Le monde se divise en deux catégories : « les républicains » conséquents et les autres. Assurément, les macronistes ne font pas partie de la première.&#160;On avait l’habitude des bidouillages législatifs, des entourloupes ou des tentatives de charcutage électoral. Mais l’hypothè…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-le-dernier-tripatouillage-demmanuel-macron"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "23 Dec 2026",
-      "date_iso": "2026-12-23T18:39:00+00:00",
-      "titre": "Présidentielle 2027 : en pleine improvisation, Emmanuel Macron change les dates de l’élection à quatre mois du scrutin",
-      "dek": "À moins de quatre mois du scrutin, le gouvernement a décidé d’avancer les deux tours aux 11 et 25&nbsp;avril. Une décision prise sans consensus avec l’ensemble des forces politiques du pays, et qui bouleverse l’organisation de la campagne.",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/emmanuel-macron/presidentielle-2027-en-pleine-improvisation-emmanuel-macron-change-les-dates-de-lelection-a-quatre-mois-du-scrutin"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "23 Dec 2026",
-      "date_iso": "2026-12-23T18:29:55+00:00",
-      "titre": "« Ma fille envisage nos dîners comme un débat de l’entre-deux tours » : à l’approche de la présidentielle, des repas de Noël très politiques",
-      "dek": "Tandis que la campagne bat déjà son plein, les fêtes de fin d’année devraient prendre une teinte très politique dans les foyers. D’autant que plusieurs candidats encouragent leurs soutiens à profiter de ces retrouvailles pour convaincre leurs proches. Au risque de faire monter la…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/famille/ma-fille-envisage-nos-diners-comme-un-debat-de-lentre-deux-tours-a-lapproche-de-la-presidentielle-des-repas-de-noel-tres-politiques"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "23 Dec 2026",
-      "date_iso": "2026-12-23T18:06:39+00:00",
-      "titre": "Présidentielle 2027 : des militants de la Gauche républicaine et socialiste de Marseille lâchent Glucksmann pour Mélenchon",
-      "dek": "Alors que le dirigeant de la Gauche républicaine et socialiste (GRS), Emmanuel Maurel, est l’un des porte-parole de Raphaël Glucksmann, des militants du département ont annoncé leur ralliement à Jean-Luc Mélenchon.",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/emmanuel-maurel/presidentielle-2027-des-militants-de-la-gauche-republicaine-et-socialiste-de-marseille-lachent-glucksmann-pour-melenchon"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "23 Dec 2026",
-      "date_iso": "2026-12-23T18:00:04+00:00",
-      "titre": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
-      "dek": "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée. La CGT conserve la première place.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "23 Dec 2026",
-      "date_iso": "2026-12-23T17:35:55+00:00",
-      "titre": "«Propos stupide et sexiste» : un soutien de David Lisnard embarrasse l’équipe du candidat",
-      "dek": "Lors d’un débat sur la Sécurité sociale sur BFM TV, mardi 22 décembre, le conseiller en patrimoine Florian Dussoulier a fait polémique jugeant qu’il «n’est pas normal» d’être prêt à payer «un lissage brésilien» mais pas des soins médicaux. L’équipe de David Lisnard s’est désolida…",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/propos-stupide-et-sexiste-un-soutien-de-david-lisnard-embarrasse-lequipe-du-candidat-20261223_2PSHXUAUHJEEVKDLGU5PH4VXJQ/"
     }
   ]
 }
