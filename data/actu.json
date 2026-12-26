@@ -1,6 +1,138 @@
 {
-  "generated_at": "2026-12-26T04:06:06+00:00",
+  "generated_at": "2026-12-26T11:23:39+00:00",
   "articles": [
+    {
+      "tag": "Droite",
+      "color": "#3A5A8C",
+      "source": "Le Figaro – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T10:36:43+00:00",
+      "titre": "LFI run VS Lisnard run : qui gagne le match des joggings politiques du dimanche matin ?",
+      "dek": "REPORTAGE - Les partisans de Jean-Luc Mélenchon et de David Lisnard font campagne en baskets. Nous avons suivi les deux camps et avons tenté de les départager.",
+      "avis": null,
+      "lien": "https://www.lefigaro.fr/politique/lfi-run-vs-lisnard-run-qui-gagne-le-match-des-joggings-politiques-du-dimanche-matin-20261226"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T10:00:08+00:00",
+      "titre": "Après l’attentat de Trappes, le poison du racisme à Lisieux",
+      "dek": "L’agression de trois enfants noirs qui a eu lieu le 15 décembre dans une commune du Calvados est inquiétante. Ce racisme d’atmosphère devrait être dénoncé sans relâche. Il est pourtant entretenu par l’extrême droite au nom d’une lutte contre l’immigration agitée à tort et à trave…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/apres-l-attentat-de-trappes-le-poison-du-racisme-a-lisieux_6825487_3232.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T09:40:16+00:00",
+      "titre": "Kyiv frappée par des missiles russes dès la fin de la trêve de Noël",
+      "dek": "Une heure après l’expiration du cessez-le-feu, dans la nuit du 25 au 26 décembre, des missiles balistiques ont fait au moins un mort et 13 blessés, et privé d’eau une partie de la capitale ukrainienne. Moscou a refusé de prolonger la trêve négociée par Washington.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/261226/kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T09:00:12+00:00",
+      "titre": "« Qu’y a-t-il de plus sain que les controverses politiques de réveillon à l’heure des bulles algorithmiques ? »",
+      "dek": "Les discussions agitées et les débats enflammés lors des repas Noël et de la Saint-Sylvestre ne sont absolument pas une nouveauté, raconte Philippe Bernard, chroniqueur au « Monde ».",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/qu-y-a-t-il-de-plus-sain-que-les-controverses-politiques-de-reveillon-a-l-heure-des-bulles-algorithmiques_6825481_3232.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T09:00:02+00:00",
+      "titre": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+      "dek": "C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeurs.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T08:12:54+00:00",
+      "titre": "En Birmanie, l’empire des cyberarnaques prospère sur la misère humaine",
+      "dek": "Aux frontières du pays, une industrie criminelle s’est développée en pleine guerre civile. Dans des complexes clandestins, des dizaines de milliers d’hommes et de femmes, recrutés sous de fausses promesses, sont contraints d’escroquer des victimes en ligne. Une économie tentacula…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/261226/en-birmanie-l-empire-des-cyberarnaques-prospere-sur-la-misere-humaine"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T06:20:00+00:00",
+      "titre": "La gauche de la gauche, à laquelle je tiens, ne doit pas succomber tout entière au mélenchonisme, par Robert Hirsch",
+      "dek": "Dans une lettre ouverte à ses camarades de l’Après, Debout, Génération·s, NPA, PCF, l’historien estime que la gauche ne peut se réunir à nouveau qu’en rompant avec l’antisémitisme que produit Jean-Luc Mélenchon. Redevenir la défenseuse de toutes celles et tous ceux qui subissent …",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/tribunes/la-gauche-de-la-gauche-a-laquelle-je-tiens-ne-doit-pas-succomber-tout-entiere-au-melenchonisme-par-robert-hirsch-20261226_GFVPALNURJGLJAFZN6UGHKB3JE/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T06:20:00+00:00",
+      "titre": "Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite",
+      "dek": "Mettre un signe égal entre LFI et l’extrême droite comme l’a fait Raphaël Glucksmann le 6 décembre dernier à la Villette, c’est contribuer à saper le front républicain : c’est prendre le risque de fracturer davantage un camp déjà divisé et de préparer, au nom de la conquête du ce…",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/tribunes/nous-socialistes-naccepterons-jamais-que-la-gauche-radicale-soit-mise-sur-le-meme-plan-que-lextreme-droite-20261226_F2G4X7SDWVBIZDDIRYZGBMCOA4/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T06:00:36+00:00",
+      "titre": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "dek": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T05:30:00+00:00",
+      "titre": "Pourquoi Le Pen ne peut pas présider la République",
+      "dek": "Tout a été dit et écrit sur la profanation de l’hommage à Ginette Kolinka par la présence imposée du Rassemblement national. Le culot éhonté de la candidate du RN qui fait primer ses intérêts électoraux et la notabilisation de son parti en vue de la présidentielle sur le respect …",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/2e-guerre-mondiale/pourquoi-le-pen-ne-peut-pas-presider-la-republique"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T05:00:08+00:00",
+      "titre": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
+      "dek": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitionné dans l’enquête sur les fuites en provenance du ministère de l’intérieur.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T04:30:04+00:00",
+      "titre": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
+      "dek": "« Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses opérations de communica…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
@@ -418,138 +550,6 @@
       "dek": "Habitué des plateaux de CNews et d’Europe 1, le maire de droite Gilles Platret, candidat à la présidentielle, revendique un combat contre l’«islamisme» et le «wokisme». Ses adversaires l’accusent d’avoir fait de sa ville un «laboratoire de l’islamophobie». Le 17 décembre, il a en…",
       "avis": null,
       "lien": "https://www.mediapart.fr/journal/france/241226/chalon-sur-saone-la-popularite-tranquille-d-un-maire-en-campagne-contre-l-islam"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T12:05:55+00:00",
-      "titre": "\"Ce serait beaucoup mieux avec 50 000 euros de budget en plus pour la commune\" : des maires refusent la prime que leur verse l'État",
-      "dek": "Les maires viennent de recevoir une prime 554 euros brut versée par l'État, pour payer certaines missions régaliennes, notamment l'état-civil. Une générosité qui ne fait pas l'unanimité parmi les élus, au point que certains ont fait le choix d'y renoncer.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/ce-serait-beaucoup-mieux-avec-50-000-euros-de-budget-en-plus-pour-la-commune-des-maires-refusent-la-prime-que-leur-verse-l-etat_8342783.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T11:55:40+00:00",
-      "titre": "Mort de Clint Eastwood : Emmanuel Macron salue \"un cinéaste de légende\" à l'esprit \"farouchement libre\"",
-      "dek": "Pour le président de la République française, l'acteur disparu à l'âge de 96 ans a incarné \"une certaine idée de l'Amérique\".",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T11:23:29+00:00",
-      "titre": "ÉDITO. Dates de l'élection présidentielle : Emmanuel Macron avait-il vraiment le choix ?",
-      "dek": "Devant l'échec d'un consensus des forces politiques, Emmanuel Macron a tranché l'impossible équation du calendrier électoral. Il a choisi finalement d'avancer d'une semaine les dates de l'élection présidentielle.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/edito-dates-de-l-election-presidentielle-emmanuel-macron-avait-il-vraiment-le-choix_8342813.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T11:00:10+00:00",
-      "titre": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
-      "dek": "Quatre médecins, dont André Grimaldi et Mady Denantes, expliquent, dans une tribune au « Monde », pourquoi la proposition de David Lisnard, candidat (Nouvelle Energie) à la présidentielle, de mettre la « Sécu » en concurrence avec les assurances privées conduirait à la fin de son…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T10:45:07+00:00",
-      "titre": "Souveraineté économique de la France : le temps des arbitrages",
-      "dek": "La quête de coûts de production toujours plus bas recherchés à l’étranger n’a pas assez intégré le risque d’interruption ou d’instrumentalisation de nos approvisionnements par des puissances étrangères. Il ne faudrait pas négliger les investissements qui permettront d’éviter de n…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/24/souverainete-economique-de-la-france-le-temps-des-arbitrages_6825072_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T10:40:23+00:00",
-      "titre": "EN DIRECT – Présidentielle 2027 : Teddy Riner va tenir son premier meeting en Guadeloupe ce week-end",
-      "dek": "Le candidat, à la peine dans les intentions de vote, se rend sur son île natale après plusieurs semaines de campagne marquées par une apparente impréparation.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T10:24:59+00:00",
-      "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
-      "dek": "Le dernier Noël du double quinquennat d’Emmanuel Macron intervient dans un moment politique intense chez les catholiques. La liesse autour de la visite en France du pape Léon XIV en septembre a laissé place à un mouvement social et une campagne électorale qui divisent les famille…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T09:44:57+00:00",
-      "titre": "Les fêtes, une opportunité politique pour convaincre avec Justine Lossa et Camille Emilie",
-      "dek": "Comment aborder la politique lors des repas de famille à l'approche de l'élection présidentielle ? Faut-il éviter les sujets qui fâchent ou déployer des arguments concrets face à ses proches ? Dans cette émission, les créatrices de contenu Justine Lossa et Camille Emilie partagen…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/election-presidentielle/les-fetes-une-opportunite-politique-pour-convaincre-avec-justine-lossa-et-camille-emilie"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T09:30:01+00:00",
-      "titre": "En Suède, des centristes font de la résistance contre la décision de leur parti de collaborer avec l’extrême droite",
-      "dek": "Dix des vingt-cinq députés du Parti du centre, dont l’ancien responsable des questions économique, Martin Adahl, continuent de s’opposer à la participation de leur formation à un gouvernement minoritaire, dépendant des Démocrates de Suède.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/international/article/2026/12/24/en-suede-des-centristes-font-de-la-resistance-contre-la-decision-de-leur-parti-de-collaborer-avec-l-extreme-droite_6825061_3210.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T09:29:55+00:00",
-      "titre": "Un suspect interpellé pour la cyberattaque de la Commission de la carte de presse",
-      "dek": "Un homme de 19 ans a été arrêté à Tours mardi 22 décembre, au lendemain de la diffusion de données personnelles volées. Près de 157 000 comptes sont concernés, dont ceux de journalistes à la retraite. La Commission a porté plainte, RSF et le SNJ vont saisir la justice.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/france/241226/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T09:22:02+00:00",
-      "titre": "Le dernier Noël d'Emmanuel Macron au fort de Brégançon",
-      "dek": "Après dix ans à la tête de l'Etat, Emmanuel Macron passe son dernier réveillon dans la résidence des présidents, où il prépare aussi ses vœux.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/le-dernier-noel-d-emmanuel-macron-au-fort-de-bregancon_8342606.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T08:41:40+00:00",
-      "titre": "Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
-      "dek": "Invité des \"4 Vérités\" jeudi 24 décembre, Andréa Kotarac, porte-parole de la campagne de Marine Le Pen, est revenu sur la possibilité pour la candidate du RN de renoncer à son pourvoi en cassation à l'approche de l'élection présidentielle.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html#xtor=RSS-3-%5Bpolitique%5D"
     }
   ]
 }
