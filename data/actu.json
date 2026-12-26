@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-12-26T11:23:39+00:00",
+  "generated_at": "2026-12-26T19:14:28+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T18:00:01+00:00",
+      "titre": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+      "dek": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T17:17:57+00:00",
+      "titre": "La RN88, nouvelle route de discorde en Occitanie",
+      "dek": "Fin décembre s’achève la concertation préalable sur un projet de 2 × 2 voies dans le nord de l’Aveyron. Le département invoque son ancienneté et son supposé potentiel économique. Dénonçant son coût social et écologique, un collectif d’opposants prône le réaménagement de l’existan…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/ecologie/261226/la-rn88-nouvelle-route-de-discorde-en-occitanie"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T17:17:48+00:00",
+      "titre": "Après dix ans de macronisme, l’échec macroéconomique d’une politique néolibérale assumée",
+      "dek": "Arrivé au pouvoir en 2017 avec un plan précis pour l’économie française, Emmanuel Macron n’est pas parvenu à inverser l’affaiblissement de la croissance. Bien au contraire, il l’a davantage fragilisée en raison des coûts sociaux et budgétaires de sa politique.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/261226/apres-dix-ans-de-macronisme-l-echec-macroeconomique-d-une-politique-neoliberale-assumee"
+    },
+    {
+      "tag": "Droite",
+      "color": "#3A5A8C",
+      "source": "Le Figaro – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T13:14:36+00:00",
+      "titre": "Christophe Guilluy : « Macronie et mélenchonie, deux bourgeoisies voisines de palier »",
+      "dek": "GRAND ENTRETIEN DU FIGARO TV - Le théoricien de « La France périphérique » revient sur l’année écoulée qui aura, selon lui, démontré l’autonomisation des classes moyennes et populaires du récit imposé jusqu’alors par des « élites métropolitaines en pleine sécession ».",
+      "avis": null,
+      "lien": "https://www.lefigaro.fr/actualite-france/christophe-guilluy-macronie-et-melenchonie-deux-bourgeoisies-voisines-de-palier-20261223"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T13:01:31+00:00",
+      "titre": "Les luttes sociales et écologiques des ouvriers de la donnée",
+      "dek": "Comment se battre contre l’exploitation des travailleurs et des terres par les géants du numérique? Discussion entre des activistes kényan et chilien et le sociologue Antonio Casilli.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/261226/les-luttes-sociales-et-ecologiques-des-ouvriers-de-la-donnee"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "26 Dec 2026",
+      "date_iso": "2026-12-26T13:00:00+00:00",
+      "titre": "Réseaux sociaux et présidentielle 2027 : comment les algorithmes fabriquent l’élection",
+      "dek": "Du web collaboratif des débuts à la dictature actuelle des algorithmes de volume : comment les réseaux sociaux fragmentent-ils l'électorat ? Quels rôles jouent la « sociabilisation inversée » autour des repas de famille, les messageries cryptées ou encore les ingérences étrangère…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/election-presidentielle/reseaux-sociaux-et-presidentielle-2027-comment-les-algorithmes-fabriquent-lelection"
+    },
     {
       "tag": "Droite",
       "color": "#3A5A8C",
@@ -39,7 +105,7 @@
       "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T09:00:12+00:00",
+      "date_iso": "2026-12-26T09:00:10+00:00",
       "titre": "« Qu’y a-t-il de plus sain que les controverses politiques de réveillon à l’heure des bulles algorithmiques ? »",
       "dek": "Les discussions agitées et les débats enflammés lors des repas Noël et de la Saint-Sylvestre ne sont absolument pas une nouveauté, raconte Philippe Bernard, chroniqueur au « Monde ».",
       "avis": null,
@@ -484,72 +550,6 @@
       "dek": "Paris avait attribué à une unité relevant des gardiens de la révolution la responsabilité de la cyberattaque ayant ciblé, dans la nuit du 11 au 12 octobre, des contrôleurs de réfrigération de supermarchés.",
       "avis": null,
       "lien": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T13:56:48+00:00",
-      "titre": "« Racines judéo-chrétiennes » dans la Constitution : pourquoi Bruno Retailleau dégaine cette vieille rengaine de la droite à la veille de Noël",
-      "dek": "À la veille de Noël, le candidat des Républicains à la présidentielle de 2027 s’en prend à la « gauche woke ». Pour livrer son « combat culturel » sur les terres de l’extrême droite, il va jusqu’à faire de la laïcité un héritage du christianisme.",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/bruno-retailleau/racines-judeo-chretiennes-dans-la-constitution-pourquoi-bruno-retailleau-degaine-cette-vieille-rengaine-de-la-droite-a-la-veille-de-noel"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T13:51:27+00:00",
-      "titre": "Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d’avoir voulu percuter trois enfants noirs avec sa voiture",
-      "dek": "Un homme de 33 ans a été interpellé le 17 décembre dans la ville normande, soupçonné de gestes racistes et d’avoir menacé de renverser avec sa voiture trois enfants noirs d’une même famille le 15 décembre. Il sera jugé le 15 février 2027 pour « menaces de mort » et « injures raci…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T13:49:12+00:00",
-      "titre": "2027 : en pleine improvisation, Emmanuel Macron change les dates de l’élection",
-      "dek": "À moins de quatre mois du scrutin, le gouvernement a décidé d’avancer les deux tours aux 11 et 25 avril. Une décision prise sans consensus avec l’ensemble des forces politiques du pays, et qui bouleverse l’organisation de la campagne. Décryptage avec Aurélien Soucheyre et Diane B…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/1er-mai/2027-en-pleine-improvisation-emmanuel-macron-change-les-dates-de-lelection"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T13:00:17+00:00",
-      "titre": "Quinze sujets de dispute 100 % politique pour animer vos repas de fêtes : LFI et RN, bilan de Macron, vote à 16 ans, clim partout…",
-      "dek": "En pleine campagne présidentielle, les débats risquent plus que jamais de s’inviter à votre table de Noël. Autant prendre un peu d’avance : voici quelques controverses brûlantes de l’actualité à glisser entre le fromage et le dessert. Avec en supplément les principaux arguments à…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/quinze-sujets-de-dispute-100-politique-pour-animer-vos-repas-de-fetes-lfi-et-rn-bilan-de-macron-vote-a-16-ans-clim-partout_6825088_4355770.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T13:00:00+00:00",
-      "titre": "« Poutine contre Poutine » : Chloé Ridel (PS) charge Mélenchon et défend Glucksmann",
-      "dek": "Eurodéputée et figure de la nouvelle génération du Parti socialiste, Chloé Ridel est l'invitée de \"ÇA IRA !\" Ralliée à la campagne de Raphaël Glucksmann après avoir soutenu Olivier Faure lors de la primaire social-démocrate, elle revient sans détour sur les fractures de la gauche…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/election-presidentielle/poutine-contre-poutine-chloe-ridel-ps-charge-melenchon-et-defend-glucksmann"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T12:38:33+00:00",
-      "titre": "Chalon-sur-Saône: la popularité tranquille d’un maire en campagne contre l’islam",
-      "dek": "Habitué des plateaux de CNews et d’Europe 1, le maire de droite Gilles Platret, candidat à la présidentielle, revendique un combat contre l’«islamisme» et le «wokisme». Ses adversaires l’accusent d’avoir fait de sa ville un «laboratoire de l’islamophobie». Le 17 décembre, il a en…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/france/241226/chalon-sur-saone-la-popularite-tranquille-d-un-maire-en-campagne-contre-l-islam"
     }
   ]
 }
