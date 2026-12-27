@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-27T03:48:32+00:00",
+  "generated_at": "2026-12-27T11:32:03+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T09:56:13+00:00",
+      "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+      "dek": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T09:52:08+00:00",
+      "titre": "Big Tech: le danger démocratique et les moyens d’y résister",
+      "dek": "Comment contourner la prégnance des géants du numérique dans nos vies quotidiennes? Échange entre la chercheuse Anne Bellon et les chercheurs Olivier Alexandre et Dominique Cardon.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/271226/big-tech-le-danger-democratique-et-les-moyens-d-y-resister"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T09:25:58+00:00",
+      "titre": "Des milliers de manifestants à Tel-Aviv contre le gouvernement, violents heurts avec la police",
+      "dek": "Pour la deuxième semaine d’affilée, un rassemblement contre le nouveau premier ministre, Gadi Eisenkot, a dégénéré samedi 26 décembre. La police annonce 31 blessés dans ses rangs et une centaine d’arrestations. Des slogans racistes contre les Arabes ont été scandés.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/271226/des-milliers-de-manifestants-tel-aviv-contre-le-gouvernement-violents-heurts-avec-la-police"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T07:43:47+00:00",
+      "titre": "Washington resserre son emprise sur l’économie cubaine, sur fond de menaces militaires",
+      "dek": "Donald Trump agite la perspective d’une intervention militaire et prive l’île de ses fournisseurs de pétrole. Dans le même temps, les États-Unis sont devenus son premier partenaire commercial, en misant sur un secteur privé en plein essor. Les inégalités, elles, se creusent.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/271226/washington-resserre-son-emprise-sur-l-economie-cubaine-sur-fond-de-menaces-militaires"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T07:40:11+00:00",
+      "titre": "«Je veux une France qui n’oublie aucun de ses territoires» : en Guadeloupe, Teddy Riner tient son premier meeting",
+      "dek": "Le champion de judo, à la peine dans les sondages, a cherché à balayer les critiques sur sa candidature depuis son archipel d’origine.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/je-veux-une-france-qui-noublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-tient-son-premier-meeting-20261227_MIC2RZ6V7FCOVPWBE7TW2IQGDY/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T05:55:29+00:00",
+      "titre": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+      "dek": "Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T04:45:08+00:00",
+      "titre": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "dek": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, devrait être remplacée dans trois ans par un logiciel d’intellig…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T04:30:12+00:00",
+      "titre": "Catherine Nay : « J’avais juste envie d’être journaliste pour partir seule et être libre »",
+      "dek": "« Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. L’éditorialiste et biographe revient sur l’origine de sa passion pour la politique.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/actualite-medias/article/2026/12/27/catherine-nay-j-avais-juste-envie-d-etre-journaliste-pour-partir-seule-et-etre-libre_6825592_3236.html"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
@@ -462,94 +550,6 @@
       "dek": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
       "avis": null,
       "lien": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T17:19:26+00:00",
-      "titre": "\"Ça peut créer un désaccord\" : allez-vous parler de politique au réveillon de Noël ?",
-      "dek": "À quelques heures du réveillon de Noël, la politique est un sujet qui continue de diviser les familles. Pour éviter les tensions, certains ont décidé de ne pas aborder l'élection présidentielle.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/ca-peut-creer-un-desaccord-allez-vous-parler-de-politique-au-reveillon-de-noel_8342972.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T17:12:56+00:00",
-      "titre": "«C’est nos vies dont il est question»: à Noël, les familles à l’épreuve des schismes politiques",
-      "dek": "Discussions douloureuses, sécessions familiales, effet de l’extrême-droitisation et des chaînes d’info sur la détérioration des liens… À l’orée de 2027, la politique bouleverse les familles. Loin d’être un sanctuaire protégé, elles sont au contraire l’un des fronts de la lutte.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/politique/241226/c-est-nos-vies-dont-il-est-question-noel-les-familles-l-epreuve-des-schismes-politiques"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T17:12:52+00:00",
-      "titre": "«Pour notre avenir, s’il te plaît»: ces jeunes qui veulent rallier leur famille à Mélenchon",
-      "dek": "«Boomers» et «gen Z» se retrouvent pour les fêtes de fin d’année, à moins de quatre mois d’une présidentielle où le vote générationnel pourrait peser lourd. Peu nombreux dans l’électorat, des jeunes acquis à La France insoumise s’entraînent à convaincre leurs proches, sans transf…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/politique/241226/pour-notre-avenir-s-il-te-plait-ces-jeunes-qui-veulent-rallier-leur-famille-melenchon"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T16:40:19+00:00",
-      "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
-      "dek": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T16:07:31+00:00",
-      "titre": "Présidentielle 2027 : après l’attaque raciste de Lisieux, la gauche pointe les dangers de l’extrême droite",
-      "dek": "Face à l’agression de trois enfants en raison de leur couleur de peau dans le Calvados, plusieurs responsables politiques s’inquiètent de la «recrudescence des violences racistes». Parmi eux, Ali Rabeh, maire de la ville récemment meurtrie de Trappes.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T15:00:01+00:00",
-      "titre": "Les nouveaux chiffres du complotisme en France",
-      "dek": "Dans ce 119e numéro de Complorama, Tristan Mendès France et Rudy Reichstadt décryptent les enseignements du baromètre réalisé par l’Ifop pour Conspiracy Watch et la Fondation Jean-Jaurès. Ils s'interrogent sur les conséquences du complotisme à l'approche de la présidentielle. Ils…",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/les-nouveaux-chiffres-du-complotisme-en-france_8342966.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T14:58:37+00:00",
-      "titre": "Alors que sort la nouvelle série «Harry Potter», la transphobie de J. K. Rowling de plus en plus exposée",
-      "dek": "Adaptée de l’œuvre de l’autrice J. K. Rowling, la série «Harry Potter», diffusée à partir du 25 décembre sur HBO, enrichit l’une des plus grandes mécènes de la lutte antitrans. Si les voix des personnes trans sont plus entendues qu’avant sur le sujet, le chemin du boycott est enc…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/france/241226/alors-que-sort-la-nouvelle-serie-harry-potter-la-transphobie-de-j-k-rowling-de-plus-en-plus-exposee"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T14:45:55+00:00",
-      "titre": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
-      "dek": "Paris avait attribué à une unité relevant des gardiens de la révolution la responsabilité de la cyberattaque ayant ciblé, dans la nuit du 11 au 12 octobre, des contrôleurs de réfrigération de supermarchés.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html"
     }
   ]
 }
