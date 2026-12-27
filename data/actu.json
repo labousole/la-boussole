@@ -1,6 +1,127 @@
 {
-  "generated_at": "2026-12-27T11:32:03+00:00",
+  "generated_at": "2026-12-27T19:21:28+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T18:58:10+00:00",
+      "titre": "Quoi qu’en dise le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
+      "dek": "Malgré les garde-fous et les discours rassuristes, la France enclencherait une dynamique catastrophique pour le projet et les idéaux européens en basculant à l’extrême droite.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T18:00:05+00:00",
+      "titre": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+      "dek": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales et n’a pas enrayé le …",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T16:59:02+00:00",
+      "titre": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
+      "dek": "\"Ceux qui font aujourd'hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre\", ajoute le candidat de Place publique.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T16:16:45+00:00",
+      "titre": "«Une opposition franche et idéologique» : comment l’Europe se prépare à l’éventuel «choc» de Marine Le Pen à l’Elysée",
+      "dek": "La candidate d’extrême droite a promis d’engager un «bras de fer» avec l’UE si elle était élue, notamment sur les questions budgétaires. Face à cette hostilité assumée et au flou sur les méthodes utilisées, les institutions européennes oscillent entre crainte et anticipation.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/une-opposition-franche-et-ideologique-comment-leurope-se-prepare-a-leventuel-choc-de-marine-le-pen-a-lelysee-20261227_M333EU5ST5DWZPYU372E4GL5DY/"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T14:01:39+00:00",
+      "titre": "Le Canon français «fait commerce du fantasme de la “vieille France”»",
+      "dek": "Banquets du Canon français, vin retiré des colis de Noël à La Courneuve, appel de Mathilde Panot à convaincre ses aînés à table: l’alimentation s’invite dans la campagne présidentielle. Les autrices Gaëlle Guillou et Émilie Laystary décryptent ce que ces controverses disent de l’…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/france/271226/le-canon-francais-fait-commerce-du-fantasme-de-la-vieille-france"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T14:00:57+00:00",
+      "titre": "Les dangers de la retraite par capitalisation à la lumière des expériences étrangères",
+      "dek": "Pour les candidats de droite et d’extrême droite, la retraite par capitalisation est la formule magique qui permet de résoudre tous les problèmes. De nombreux pays européens ont pourtant emprunté ce chemin auparavant, menant au même constat: ce système coûte plus cher, est plus i…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/271226/les-dangers-de-la-retraite-par-capitalisation-la-lumiere-des-experiences-etrangeres"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T14:00:00+00:00",
+      "titre": "Répression et censure en ligne : l’héritage de dix ans de macronisme – Avec RSF et la LDH",
+      "dek": "Quel est le véritable héritage de dix ans de macronisme en matière de libertés publiques ? Des Gilets jaunes aux mobilisations de la jeunesse, en passant par le contrôle de l'information en ligne, nos droits fondamentaux sont-ils menacés ? Avec Antoine Bernard (RSF) et Emmanuelle…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/associations/repression-et-censure-en-ligne-lheritage-de-dix-ans-de-macronisme-avec-rsf-et-la-ldh"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T13:21:29+00:00",
+      "titre": "Retailleau et « nos racines judéo-chrétiennes » : et la Grèce, Rome, les Celtes et les influences arabes ?",
+      "dek": "C’est la période. Le candidat LR à la présidentielle, Bruno Retailleau, veut inscrire « nos » racines judéo-chrétiennes dans la Constitution. On ne sait pas trop ce qu’il fait de la Grèce, de Rome, des Celtes, des influences arabes, qui se lisent encore dans les architectures du …",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/bruno-retailleau/retailleau-et-nos-racines-judeo-chretiennes-et-la-grece-rome-les-celtes-et-les-influences-arabes"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T12:04:39+00:00",
+      "titre": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
+      "dek": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T11:49:38+00:00",
+      "titre": "« Quand on veut, on peut » : en Guadeloupe, Teddy Riner tente de sauver une candidature à la dérive",
+      "dek": "À la peine dans les sondages, le judoka tente de relancer sa campagne présidentielle sur ses terres natales. Lors de son premier meeting, il est revenu sur ses nombreux faux pas et s'est présenté comme le candidat de tous les territoires.",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/election-presidentielle/quand-on-veut-on-peut-en-guadeloupe-teddy-riner-tente-de-sauver-une-candidature-a-la-derive"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T11:32:14+00:00",
+      "titre": "A Colombey-les-Deux-Eglises, la maison du général de Gaulle au cœur d’une querelle d’héritage : «Le but, c’est d’éviter qu’elle tombe entre de mauvaises mains»",
+      "dek": "Divisés depuis plusieurs mois sur une éventuelle vente de la Boisserie, trois petits-fils de l’ancien Président se sont accordés sur son classement au titre des monuments historiques, annoncé dimanche 27 décembre. Le sort de la demeure familiale de Haute-Marne préoccupe jusqu’à l…",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/a-colombey-les-deux-eglises-la-maison-du-general-de-gaulle-au-coeur-dune-querelle-dheritage-le-but-cest-deviter-quelle-tombe-entre-de-mauvaises-mains-20261225_VCZ2CTHQDZEUZA6JCE2MOHBH24/"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
@@ -58,6 +179,17 @@
     },
     {
       "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T07:11:09+00:00",
+      "titre": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+      "dek": "Le champion olympique de judo s'est exprimé samedi devant plus de 400 personnes à Bouliqui, aux Abymes.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
       "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "27 Dec 2026",
@@ -72,8 +204,8 @@
       "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "27 Dec 2026",
-      "date_iso": "2026-12-27T04:45:08+00:00",
-      "titre": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "date_iso": "2026-12-27T04:45:06+00:00",
+      "titre": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats laissera bientôt sa place à une IA",
       "dek": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, devrait être remplacée dans trois ans par un logiciel d’intellig…",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html"
@@ -283,7 +415,7 @@
       "date": "26 Dec 2026",
       "date_iso": "2026-12-26T04:30:04+00:00",
       "titre": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
-      "dek": "« Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses opérations de communica…",
+      "dek": "« Macron, histoire d’une révolution manquée » (5/6). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses opérations de communica…",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html"
     },
@@ -409,17 +541,6 @@
       "lien": "https://www.lemonde.fr/societe/article/2026/12/25/en-guadeloupe-un-homme-tue-par-des-gendarmes-lors-du-braquage-d-un-petit-supermarche-a-sainte-rose_6825267_3224.html"
     },
     {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T13:15:00+00:00",
-      "titre": "A Colombey-les-Deux-Eglises, la maison du général de Gaulle au cœur d’une querelle d’héritage : «Le but, c’est d’éviter qu’elle tombe entre de mauvaises mains»",
-      "dek": "Deux des petits-fils de l’ancien Président veulent se séparer de la Boisserie, fief familial en Haute-Marne, tandis qu’un troisième entend la conserver. Un casse-tête politico-mémoriel qui agite jusqu’à l’Elysée.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/a-colombey-les-deux-eglises-la-maison-du-general-de-gaulle-au-coeur-dune-querelle-dheritage-le-but-cest-deviter-quelle-tombe-entre-de-mauvaises-mains-20261225_VCZ2CTHQDZEUZA6JCE2MOHBH24/"
-    },
-    {
       "tag": "Gauche",
       "color": "#1F5C4A",
       "source": "Mediapart",
@@ -429,127 +550,6 @@
       "dek": "Alors que le président d’extrême droite relativise les crimes de la dernière dictature militaire du pays, une équipe d’anthropologues continue inlassablement de rechercher les corps des disparus. Cette année, elle a fait une découverte majeure sur le site de La Perla, où «Mediapa…",
       "avis": null,
       "lien": "https://www.mediapart.fr/journal/international/251226/cinquante-ans-apres-le-coup-d-etat-en-argentine-des-scientifiques-parviennent-identifier-des-dispar"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T11:27:51+00:00",
-      "titre": "50 ans après le coup d’État en Argentine, des scientifiques parviennent à identifier des disparus",
-      "dek": "Alors que le président d’extrême droite relativise les crimes de la dernière dictature militaire du pays, une équipe d’anthropologues continue inlassablement de rechercher les corps des disparus. Cette année, elle a fait une découverte majeure sur le site de La Perla, où «Mediapa…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/251226/50-ans-apres-le-coup-d-etat-en-argentine-des-scientifiques-parviennent-identifier-des-disparus"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T11:23:10+00:00",
-      "titre": "En RDC, au moins 115 morts après des pluies diluviennes à Kinshasa",
-      "dek": "Au moins 115 personnes sont mortes et 12 portées disparues après les pluies diluviennes qui ont frappé ces derniers jours Kinshasa, capitale de la République démocratique du Congo, à l’urbanisation anarchique et où les inondations sont souvent meurtrières.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/251226/en-rdc-au-moins-115-morts-apres-des-pluies-diluviennes-kinshasa"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T10:47:18+00:00",
-      "titre": "«Je n’ai pas à vous obéir comme ça» : à Saint-Denis, de vifs échanges entre Bally Bagayoko et des élues lors d’un conseil municipal",
-      "dek": "Le 17 décembre, l’édile à la tête d’une majorité LFI-PCF a notamment demandé à plusieurs reprises à l’élue Révolution permanente Elsa Marcel de couper son micro. «Je ne suis pas votre élève», a-t-elle rétorqué.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/je-nai-pas-a-vous-obeir-comme-ca-a-saint-denis-de-vifs-echanges-entre-bally-bagayoko-et-des-elues-lors-dun-conseil-municipal-20261225_IQLIEIOEYNGFNMKESXN4LEH47A/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T09:00:00+00:00",
-      "titre": "Halal, crèches et boycott des parents : les meilleures polémiques de Noël",
-      "dek": "Dans sa chronique pour l'Huma, Yérim Sar décrypte l'actu à coup de plume. Cette semaine, il s'attaque à un rituel annuel de la droite et de l'extrême droite : la fabrication des polémiques de Noël. Guerre des crèches dans les mairies, panique morale autour du « grand remplacement…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/creches/halal-creches-et-boycott-des-parents-les-meilleures-polemiques-de-noel"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T08:43:52+00:00",
-      "titre": "Colère des maires : plusieurs élus refusent la prime versée par l’État",
-      "dek": "À Sainte-Savine (Aude) le maire Arnaud Magloire (SE) a décidé de refuser la prime de 500 euros allouée aux maires pour protester contre les coupes budgétaires imposées aux communes. Cette démarche est soutenue par de nombreux élus à travers la France.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T08:05:12+00:00",
-      "titre": "Dans les usines à animaux: «J’ai vu des conditions d’élevage abominables»",
-      "dek": "Des fermes-usines à l’abattoir, les salariés agricoles sont les témoins et les chevilles ouvrières, parfois malgré eux, de la violence systémique exercée sur les animaux détenus en cages.\" \"Des ouvriers témoignent d’un système brutal et régi par des cadences infernales.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/ecologie/251226/dans-les-usines-animaux-j-ai-vu-des-conditions-d-elevage-abominables"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T06:48:00+00:00",
-      "titre": "Football : comment l’extrême droite gagne du terrain dans les tribunes françaises",
-      "dek": "Le racisme, la xénophobie et la violence d’extrême droite sont de retour dans le football hexagonal.&nbsp;Des groupes de supporters historiquement liés aux idéologies extrémistes s’expriment de plus en plus librement tandis qu’une trentaine de petits groupes violents liés aux act…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/extreme-droite/football-comment-lextreme-droite-gagne-du-terrain-dans-les-tribunes-francaises"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T19:41:16+00:00",
-      "titre": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
-      "dek": "Son cri de colère a ému la France entière : atteinte d'un cancer du pancréas, Valérie Paecht a lancé un appel lundi, dans le \"20 Heures\", pour avoir accès à un traitement révolutionnaire et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce jeudi…",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T18:29:28+00:00",
-      "titre": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
-      "dek": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T17:26:52+00:00",
-      "titre": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique",
-      "dek": "L’avocat de plusieurs familles parties civiles dans les deux écoles où a travaillé l’animateur a qualifié jeudi la décision de la cour d’appel de « gifle au pied du sapin ».",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "24 Dec 2026",
-      "date_iso": "2026-12-24T17:21:45+00:00",
-      "titre": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
-      "dek": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D"
     }
   ]
 }
