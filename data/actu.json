@@ -1,16 +1,192 @@
 {
-  "generated_at": "2026-12-28T04:12:57+00:00",
+  "generated_at": "2026-12-28T13:50:21+00:00",
   "articles": [
+    {
+      "tag": "Droite",
+      "color": "#3A5A8C",
+      "source": "Le Figaro – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T13:06:22+00:00",
+      "titre": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
+      "dek": "PORTRAIT - Ami de 15 ans du candidat Nouvelle Énergie, le truculent publicitaire se targue d’avoir levé une armée de 500 «créatifs» pour porter la «marque Lisnard». Un «coup» tel qu’il les a multipliés depuis les années 1990, au gré des campagnes présidentielles.",
+      "avis": null,
+      "lien": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "28 Dec 2026",
-      "date_iso": "2026-12-28T04:00:04+00:00",
+      "date_iso": "2026-12-28T12:30:02+00:00",
+      "titre": "« Les binationaux sont tissés dans l’histoire nationale, de Charles Aznavour à Gisèle Halimi, de Leïla Slimani à Zinedine Zidane »",
+      "dek": "Avec la campagne présidentielle ressurgit le thème de la déchéance de nationalité pour les binationaux qui ne se montreraient pas « loyaux » à la République, ce qui reviendrait à instituer deux catégories de Français : ceux dont la nationalité est irrévocable et ceux pour qui ell…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T12:14:40+00:00",
+      "titre": "Frappes américaines à Cuba : de Mélenchon à Le Pen en passant par Macron, une attaque unanimement condamnée",
+      "dek": "En France, l’opération des Etats-Unis, qui a ciblé le port de La Havane lundi 28 décembre, n’a reçu aucun soutien parmi les principaux prétendants à l’Elysée. Le président sortant appelle, lui, à la «retenue».",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/frappes-americaines-a-cuba-de-melenchon-a-le-pen-une-attaque-unanimement-condamnee-20261228_5DBQJ5YBHJBPZJYOR7EOWUHRWY/"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T11:54:12+00:00",
+      "titre": "À la prison des Baumettes, des femmes cassent les fenêtres pour un peu d’air",
+      "dek": "Matelas au sol, cellules à trois, fenêtres «antibruit» qui s’ouvrent à peine: à Marseille, la maison d’arrêt pour femmes est occupée à 149%. En visite surprise mi-décembre, le sénateur écologiste Guy Benarroche a constaté que ces fenêtres, dénoncées dès 2021, sont toujours en pla…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/france/281226/la-prison-des-baumettes-des-femmes-cassent-les-fenetres-pour-un-peu-d-air"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T11:51:42+00:00",
+      "titre": "De la Silicon Valley à Gaza, les géants de la tech et les armes",
+      "dek": "La forme la plus rentable de l’IA est celle qui équipe des armes mortelles en cours de déploiement partout dans le monde, et notamment sur deux terrains de guerre: l’Ukraine et Gaza. Interventions et échanges entre la chercheuse Laure de Roucy-Rochegonde et le vidéaste palestinie…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/281226/de-la-silicon-valley-gaza-les-geants-de-la-tech-et-les-armes"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T09:31:45+00:00",
+      "titre": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
+      "dek": "Si Marine Le Pen est élue présidente, la France soutiendra Kiev \"par d'autres voies qui existent : les voies diplomatiques, les voies de formation militaire, les voies de logistique\", assure le député RN des Vosges, lundi sur France Inter.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T09:05:36+00:00",
+      "titre": "Cuba attaquée par les États-Unis : la France doit condamner d’urgence",
+      "dek": "Comme d’habitude c’est sur son réseau social que le président Donald Trump a annoncé une «&#160;frappe de précision&#160;» contre un site militaire et le chantier naval du port de La&#160;Havane. «&#160;F… le droit international&#160;» et en fin de message, une menace&#160;: «&#1…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/cuba/cuba-attaque-par-les-etats-unis-la-france-doit-condamner-durgence"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T09:00:10+00:00",
+      "titre": "Matthias Brunn, psychiatre : « Il faudrait pouvoir mesurer les effets d’une politique du logement sur la santé mentale »",
+      "dek": "Les liens entre troubles dépressifs et difficultés de logement sont connus. Pourtant, trop peu de candidats à l’élection présidentielle abordent la santé mentale comme une question sociale, estime le médecin et chercheur en sciences politiques, dans une tribune au « Monde ».",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/28/matthias-brunn-psychiatre-il-faudrait-pouvoir-mesurer-les-effets-d-une-politique-du-logement-sur-la-sante-mentale_6826042_3232.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T08:45:55+00:00",
+      "titre": "Présidentielle 2027 : David Lisnard propose le retour du septennat, renouvelable une fois",
+      "dek": "Dans un entretien à la revue Le Grand Continent ce lundi 28 décembre, le candidat Nouvelle Energie a précisé sa feuille de route politique, qui prévoit également d’interdire le Syndicat de la magistrature et le port du voile pour les jeunes mineures.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU/"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T07:58:30+00:00",
+      "titre": "À Trappes, la marche contre le racisme s’achève par un hommage à Pengo Bossio Wangi",
+      "dek": "Pour sa dernière étape, la marche pour le vivre-ensemble partie de Marseille il y a plus d’un mois en réaction à l’attentat raciste dans les Yvelines a été accueillie à Trappes dimanche 27 décembre. L’occasion de rendre hommage à Pengo Bossio Wangi, le jeune homme de 26 ans tué p…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/france/281226/trappes-la-marche-contre-le-racisme-s-acheve-par-un-hommage-pengo-bossio-wangi"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T07:55:08+00:00",
+      "titre": "Présidentielle 2027 : la démocratie, ça se vit, et c’est maintenant qu’il faut la faire vivre ! par Marshall Ganz",
+      "dek": "Alors que la France est en pleine présidentielle, Marshall Ganz, qui a conçu l’organisation de terrain de la campagne d’Obama en 2008, partage avec ses amis français son expérience autour de deux manières distinctes de faire de la politique : le «marketing», basé sur les données,…",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/opinions/presidentielle-2027-la-democratie-ca-se-vit-et-cest-maintenant-quil-faut-la-faire-vivre-par-marshall-ganz-20261228_NJRAJKMV2NBLJNQVHVFHQYGRGM/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T07:39:37+00:00",
+      "titre": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+      "dek": "L’ancienne dirigeante de 79 ans, condamnée à mort par contumace pour crimes contre l’humanité dans son pays, affirme depuis plusieurs mois vouloir rentrer au Bangladesh. Elle est apparue publiquement à un poste-frontière pour la première fois depuis son exil, en 2024.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T05:30:08+00:00",
+      "titre": "Guillaume Letourneur, politiste : « Dans sa composition sociale, le RN ne reflète pas complètement la diversité de la France rurale »",
+      "dek": "Pour son livre « A la conquête de la “France des oubliés” », le chercheur a enquêté sur le fonctionnement interne du Rassemblement national dans le département de l’Yonne. Dans un entretien au « Monde », il révèle que les postes à responsabilité y sont rarement confiés à des mili…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T04:29:37+00:00",
+      "titre": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
+      "dek": "« La peur du déclassement français » (1/10). De la désindustrialisation au recul des performances en matière d’éducation, en passant par la dette record et l’instabilité gouvernementale, de nombreux indicateurs alimentent un profond pessimisme quant à la situation française. Un c…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T04:19:00+00:00",
+      "titre": "Transformer la Commission européenne en «secrétariat» : le RN prêt au bras de fer avec Bruxelles",
+      "dek": "En cas d’arrivée à l’Elysée, Marine Le Pen entend remodeler l’architecture européenne et réduire drastiquement le rôle de son organe exécutif. Une ambition qui pourrait se heurter à d’importants obstacles institutionnels et politiques.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/transformer-la-commission-europeenne-en-secretariat-le-rn-pret-au-bras-de-fer-avec-bruxelles-20261228_QZ3VOYYNGNE2DFAC5I7S4QJNCM/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T04:00:03+00:00",
       "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
       "dek": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution.",
       "avis": null,
       "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "27 Dec 2026",
+      "date_iso": "2026-12-27T18:58:10+00:00",
+      "titre": "Quoi qu’en disent le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
+      "dek": "Malgré les garde-fous et les discours rassuristes, la France enclencherait une dynamique catastrophique pour le projet et les idéaux européens en basculant à l’extrême droite.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/"
     },
     {
       "tag": "Politique",
@@ -374,182 +550,6 @@
       "dek": "Dans une lettre ouverte à ses camarades de l’Après, Debout, Génération·s, NPA, PCF, l’historien estime que la gauche ne peut se réunir à nouveau qu’en rompant avec l’antisémitisme que produit Jean-Luc Mélenchon. Redevenir la défenseuse de toutes celles et tous ceux qui subissent …",
       "avis": null,
       "lien": "https://www.liberation.fr/idees-et-debats/tribunes/la-gauche-de-la-gauche-a-laquelle-je-tiens-ne-doit-pas-succomber-tout-entiere-au-melenchonisme-par-robert-hirsch-20261226_GFVPALNURJGLJAFZN6UGHKB3JE/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T06:20:00+00:00",
-      "titre": "Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite",
-      "dek": "Mettre un signe égal entre LFI et l’extrême droite comme l’a fait Raphaël Glucksmann le 6 décembre dernier à la Villette, c’est contribuer à saper le front républicain : c’est prendre le risque de fracturer davantage un camp déjà divisé et de préparer, au nom de la conquête du ce…",
-      "avis": null,
-      "lien": "https://www.liberation.fr/idees-et-debats/tribunes/nous-socialistes-naccepterons-jamais-que-la-gauche-radicale-soit-mise-sur-le-meme-plan-que-lextreme-droite-20261226_F2G4X7SDWVBIZDDIRYZGBMCOA4/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T06:00:36+00:00",
-      "titre": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
-      "dek": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T05:30:00+00:00",
-      "titre": "Pourquoi Le Pen ne peut pas présider la République",
-      "dek": "Tout a été dit et écrit sur la profanation de l’hommage à Ginette Kolinka par la présence imposée du Rassemblement national. Le culot éhonté de la candidate du RN qui fait primer ses intérêts électoraux et la notabilisation de son parti en vue de la présidentielle sur le respect …",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/2e-guerre-mondiale/pourquoi-le-pen-ne-peut-pas-presider-la-republique"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T05:00:08+00:00",
-      "titre": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
-      "dek": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitionné dans l’enquête sur les fuites en provenance du ministère de l’intérieur.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T04:30:04+00:00",
-      "titre": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
-      "dek": "« Macron, histoire d’une révolution manquée » (5/6). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses opérations de communica…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T18:11:54+00:00",
-      "titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
-      "dek": "Les ministres des comptes publics et de l’économie espèrent ainsi mettre la question des finances publiques au centre des débats à l’approche du scrutin. Le sujet étant, selon Bercy, ignoré par la plupart des candidats.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T18:00:06+00:00",
-      "titre": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
-      "dek": "L’érosion du niveau de vie des Français nourrit une fracture sociale et territoriale qui mine la cohésion nationale, estime l’édile d’Eure-et-Loir dans une tribune au « Monde ». Pour l’enrayer, il propose des pistes de refondation de l’action publique.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T17:07:51+00:00",
-      "titre": "François Sureau, écrivain et avocat : «Nous vivons dans l’Ehpad des idées politiques»",
-      "dek": "A l’occasion de la sortie de son dernier polar, pris dans le désastre de 1940, l’académicien se prête pour «Libération» au jeu des ressemblances et dissemblances avec le climat politique «désespérant et ridicule» actuel.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/idees-et-debats/francois-sureau-ecrivain-et-avocat-nous-vivons-dans-lehpad-des-idees-politiques-20261225_WMSJYRF7FBHOXGB2JQVAZ5ZDOM/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T17:04:06+00:00",
-      "titre": "Plonge, service, manutention: les «jobs étudiants» à l’heure de l’ubérisation",
-      "dek": "Faute de trouver un contrat, des jeunes enchaînent les missions en autoentreprise sur des plateformes comme Extracadabra ou StaffMe. La première sera jugée en mars 2027: l’inspection du travail la soupçonne de travail dissimulé, ce que l’entreprise conteste.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/251226/plonge-service-manutention-les-jobs-etudiants-l-heure-de-l-uberisation"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T16:20:14+00:00",
-      "titre": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?",
-      "dek": "Selon la députée LFI Aurélie Trouvé, un Français sur cinq est mal ou non inscrit sur les listes électorales. Cette affirmation est vraie.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T15:00:00+00:00",
-      "titre": "Le succès des lotos de Noël dans le Nord, un « loisir à peu de frais » au cours duquel on espère gagner pour améliorer le quotidien",
-      "dek": "A Dunkerque et à Valenciennes, des centaines d’habitants se rassemblent pour ces moments populaires et festifs. Ces jeux de chance sont aussi l’occasion, dans un contexte de vie chère, de pouvoir gagner cartes cadeaux et lots divers.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/25/le-succes-des-lotos-de-noel-dans-le-nord-un-loisir-a-peu-de-frais-au-cours-duquel-on-espere-gagner-pour-ameliorer-le-quotidien_6825278_823448.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T14:48:32+00:00",
-      "titre": "Ukraine et Russie dénoncent des violations à l’approche de la fin de la trêve de Noël",
-      "dek": "La trêve de Noël de 48 heures entre l’Ukraine et la Russie touche à sa fin le 25 décembre, sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/251226/ukraine-et-russie-denoncent-des-violations-l-approche-de-la-fin-de-la-treve-de-noel"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T14:31:53+00:00",
-      "titre": "En Espagne, les gauches territoriales en ordre dispersé face à la droite et à l’extrême droite",
-      "dek": "Dans le nouveau Parlement espagnol, les partis de gauche à ancrage régional pèsent plus lourd que le Front large, présent à l’échelle nationale. Portés par le rejet du pouvoir sortant et le regain des identités locales, ils doivent encore trouver comment agir ensemble.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/251226/en-espagne-les-gauches-territoriales-en-ordre-disperse-face-la-droite-et-l-extreme-droite"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T14:15:38+00:00",
-      "titre": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
-      "dek": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\".",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T14:14:52+00:00",
-      "titre": "Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne",
-      "dek": "Dans un court métrage généré par IA et partagé ce vendredi 25 décembre sur les réseaux sociaux par l’ancien président socialiste, il se met en scène dans une mission de sauvetage de la France.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/presidentielle-2027-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-20261225_E3NSIVMDC5HOVAQ5VEEKOYGC54/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T13:28:42+00:00",
-      "titre": "En Guadeloupe, un homme tué par des gendarmes lors du braquage d’un petit supermarché à Sainte-Rose",
-      "dek": "L’homme, armé, est entré, jeudi en fin de journée, dans le petit supermarché pour braquer le commerçant. En sortant, il est tombé nez à nez avec une patrouille de gendarmes. Il aurait ouvert le feu sur ces derniers, qui ont alors fait usage de leur arme.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/25/en-guadeloupe-un-homme-tue-par-des-gendarmes-lors-du-braquage-d-un-petit-supermarche-a-sainte-rose_6825267_3224.html"
     }
   ]
 }
