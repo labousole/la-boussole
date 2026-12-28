@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-27T23:25:23+00:00",
+  "generated_at": "2026-12-28T04:12:57+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T04:00:04+00:00",
+      "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+      "dek": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
@@ -539,17 +550,6 @@
       "dek": "L’homme, armé, est entré, jeudi en fin de journée, dans le petit supermarché pour braquer le commerçant. En sortant, il est tombé nez à nez avec une patrouille de gendarmes. Il aurait ouvert le feu sur ces derniers, qui ont alors fait usage de leur arme.",
       "avis": null,
       "lien": "https://www.lemonde.fr/societe/article/2026/12/25/en-guadeloupe-un-homme-tue-par-des-gendarmes-lors-du-braquage-d-un-petit-supermarche-a-sainte-rose_6825267_3224.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "25 Dec 2026",
-      "date_iso": "2026-12-25T11:27:51+00:00",
-      "titre": "Cinquante ans après le coup d’État en Argentine, des scientifiques parviennent à identifier des disparus",
-      "dek": "Alors que le président d’extrême droite relativise les crimes de la dernière dictature militaire du pays, une équipe d’anthropologues continue inlassablement de rechercher les corps des disparus. Cette année, elle a fait une découverte majeure sur le site de La Perla, où «Mediapa…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/251226/cinquante-ans-apres-le-coup-d-etat-en-argentine-des-scientifiques-parviennent-identifier-des-dispar"
     }
   ]
 }
