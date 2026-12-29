@@ -1,12 +1,100 @@
 {
-  "generated_at": "2026-12-28T13:50:21+00:00",
+  "generated_at": "2026-12-29T00:01:29+00:00",
   "articles": [
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T19:12:33+00:00",
+      "titre": "« Parlez autour de vous de Cuba » : à Paris, la gauche mobilisée contre l’agression des etats-unies",
+      "dek": "À&nbsp;l’initiative des partis et organisations de gauche, plusieurs centaines de personnes se sont rassemblées, lundi 28&nbsp;décembre, place de la République à Paris, en solidarité avec le peuple cubain. Les communistes, qui recensent déjà plus de cent mobilisations dans 69 dép…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/monde/blocus-de-cuba/parlez-autour-de-vous-de-cuba-a-paris-la-gauche-mobilisee-contre-lagression-des-etats-unies"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T18:29:27+00:00",
+      "titre": "Présidentielle : sur les institutions, David Lisnard dit tout et son contraire, et plutôt deux fois qu’une",
+      "dek": "Dans une interview au «Grand Continent» publiée ce lundi 28 décembre, le candidat Nouvelle Energie présente une vision de l’exercice du pouvoir bien floue… mais qui dessine, déjà, un pouvoir exécutif puissant flanqué de pouvoirs législatif et judiciaire affaiblis.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/presidentielle-sur-les-institutions-david-lisnard-dit-tout-et-son-contraire-et-plutot-deux-fois-quune-20261228_H7X2YVFZ7RBWPNJPTP5RQUG2QE/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T17:30:18+00:00",
+      "titre": "Ultradroite : deux hommes condamnés à un an de prison avec sursis pour « violences volontaires » dans un bar du Gard proche du PCF",
+      "dek": "L’agression, en mai 2025, de bénévoles et de clients du bar associatif « Le Prolé » avait fait l’objet d’une « organisation préalable » des membres d’ultradroite, d’après le tribunal judiciaire d’Alès.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/28/ultradroite-deux-hommes-condamnes-a-un-an-de-prison-avec-sursis-pour-violences-volontaires-dans-un-bar-du-gard-proche-du-pcf_6826078_3224.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T17:27:29+00:00",
+      "titre": "Parité : le président du conseil départemental de l’Eure, mis à l’amende pour avoir nommé trop de femmes, dénonce une décision contraire à « l’esprit de la loi »",
+      "dek": "Une loi de 2012, remaniée en 2019, pose des conditions de parité entre hommes et femmes dans les nominations aux postes d’encadrement et de direction. Alexandre Rassaërt espère obtenir l’exonération de la pénalité financière de 90 000 euros.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T16:54:51+00:00",
+      "titre": "Les créations d’emploi, une fable macroniste qui a fait pschitt",
+      "dek": "Le bilan d’Emmanuel Macron en matière d’emploi est bien plus fragile qu’il veut le faire croire. Le chômage a certes un peu baissé, mais le nombre d’emplois précaires a explosé. Avec notamment une forte hausse du nombre d’autoentrepreneurs et d’autoentrepreneuses. Un choix politi…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/281226/les-creations-d-emploi-une-fable-macroniste-qui-fait-pschitt"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T16:48:14+00:00",
+      "titre": "Agression états-unienne à Cuba : en France, la gauche condamne, Macron déplore",
+      "dek": "Alors que Washington a lancé une attaque militaire contre Cuba ce 28 décembre, les réactions françaises oscillent entre condamnations fermes, prudence diplomatique et silence. Si la gauche défend le respect du droit international et la souveraineté des peuples, la droite se divis…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/cuba/agression-etats-unienne-a-cuba-en-france-la-gauche-condamne-macron-deplore"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T16:41:51+00:00",
+      "titre": "La course à la présidentielle des petits candidats",
+      "dek": "L’élection présidentielle approche à grands pas, et avec elle la course aux parrainages des petits candidats. Teddy Riner, Bruno Retailleau, Natacha Polony… Pour chacun d’entre eux, il faut être crédible, installer sa candidature dans le paysage avant qu’il ne soit trop tard.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/elections/la-course-a-la-presidentielle-des-petits-candidats_8347433.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T16:19:38+00:00",
+      "titre": "De Caracas à La Havane, une année de menaces contre Cuba",
+      "dek": "Un an après l’enlèvement de Nicolás Maduro, la Maison-Blanche a fait bombarder le port de la capitale cubaine. À la veille d’une prise de contrôle du Congrès par le Parti démocrate, c’est la suite logique de l’opération menée contre le Venezuela.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/281226/de-caracas-la-havane-une-annee-de-menaces-contre-cuba"
+    },
     {
       "tag": "Droite",
       "color": "#3A5A8C",
       "source": "Le Figaro – Politique",
       "date": "28 Dec 2026",
-      "date_iso": "2026-12-28T13:06:22+00:00",
+      "date_iso": "2026-12-28T16:13:58+00:00",
       "titre": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
       "dek": "PORTRAIT - Ami de 15 ans du candidat Nouvelle Énergie, le truculent publicitaire se targue d’avoir levé une armée de 500 «créatifs» pour porter la «marque Lisnard». Un «coup» tel qu’il les a multipliés depuis les années 1990, au gré des campagnes présidentielles.",
       "avis": null,
@@ -15,11 +103,77 @@
     {
       "tag": "Politique",
       "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T16:00:39+00:00",
+      "titre": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
+      "dek": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T15:25:30+00:00",
+      "titre": "Tout le monde déteste les sondages | GASLIGHT ✨ (Climarx)",
+      "dek": "Depuis quelques semaines, les sondages sont unanimes, David Lisnard est la nouvelle force de cette présidentielle. Mais se passe-t-il réellement quelque chose ? Qui fait ces sondages, et pourquoi ? Que nous apprennent vraiment les sondages sur notre société ? Sur le même thème Da…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/david-lisnard/tout-le-monde-deteste-les-sondages-gaslight-%e2%9c%a8-climarx"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T14:39:49+00:00",
+      "titre": "La lutte inégale de Bruno Retailleau face au RN dans le monde rural",
+      "dek": "Le candidat Les Républicains arpente petites villes et villages en porte-parole d’une France rurale «mise au ban par les bobos» et poussée «dans les bras du Rassemblement national». Mais sa rhétorique est proche de celle du parti d’extrême droite, qui a une longueur d’avance.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/politique/281226/la-lutte-inegale-de-bruno-retailleau-face-au-rn-dans-le-monde-rural"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T14:38:06+00:00",
+      "titre": "«Les campagnes ne sont pas des communautés homogènes naturellement conservatrices»",
+      "dek": "À la faveur du scrutin présidentiel à venir, l’idée simpliste de «France périphérique» refait surface, favorisant une lecture réactionnaire des territoires ruraux. Le sociologue Julian Mischi tord le cou à cet imaginaire dominant et invite la gauche à réintroduire les rapports de…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/politique/281226/les-campagnes-ne-sont-pas-des-communautes-homogenes-naturellement-conservatrices"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "28 Dec 2026",
-      "date_iso": "2026-12-28T12:30:02+00:00",
+      "date_iso": "2026-12-28T14:27:14+00:00",
+      "titre": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+      "dek": "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle forme prendra » son engagement dans la présidentielle.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T13:18:00+00:00",
+      "titre": "Présidentielle 2027 : David Lisnard veut en finir avec les contre-pouvoirs",
+      "dek": "Gouverner par ordonnances, contourner le Parlement, s’affranchir des décisions des juges… Dans un entretien accordé au constitutionnaliste Benjamin Morel, dans le «&nbsp;Grand Continent&nbsp;», lundi 28 décembre, le candidat de Nouvelle Énergie détaille sa conception très personn…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/constitution/presidentielle-2027-david-lisnard-veut-en-finir-avec-les-contre-pouvoirs"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T12:30:01+00:00",
       "titre": "« Les binationaux sont tissés dans l’histoire nationale, de Charles Aznavour à Gisèle Halimi, de Leïla Slimani à Zinedine Zidane »",
-      "dek": "Avec la campagne présidentielle ressurgit le thème de la déchéance de nationalité pour les binationaux qui ne se montreraient pas « loyaux » à la République, ce qui reviendrait à instituer deux catégories de Français : ceux dont la nationalité est irrévocable et ceux pour qui ell…",
+      "dek": "Avec la campagne présidentielle resurgit le thème de la déchéance de nationalité pour les binationaux qui ne se montreraient pas « loyaux » à la République, ce qui reviendrait à instituer deux catégories de Français : ceux dont la nationalité est irrévocable et ceux pour qui elle…",
       "avis": null,
       "lien": "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html"
     },
@@ -57,6 +211,17 @@
       "lien": "https://www.mediapart.fr/journal/culture-et-idees/281226/de-la-silicon-valley-gaza-les-geants-de-la-tech-et-les-armes"
     },
     {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "28 Dec 2026",
+      "date_iso": "2026-12-28T10:00:00+00:00",
+      "titre": "« En 1983, on n’avait pas cette détermination » : À Trappes, la marche contre le racisme accueillie le poing levé",
+      "dek": "Deux mois après l’attentat raciste qui a tué Pengo Bossio Wangi, la solidarité ne faiblit pas à Trappes. le 27 décembre 2026, l'inauguration d'une stèle à sa mémoire et l'accueil de la marche contre le racisme, partie de Marseille il y a un mois, ont rassemblé un cortège dense, d…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/attentat-raciste-de-trappes/en-1983-on-navait-pas-cette-determination-a-trappes-la-marche-contre-le-racisme-accueillie-le-poing-leve"
+    },
+    {
       "tag": "Politique",
       "color": "#8C1327",
       "source": "franceinfo – Politique",
@@ -74,7 +239,7 @@
       "date": "28 Dec 2026",
       "date_iso": "2026-12-28T09:05:36+00:00",
       "titre": "Cuba attaquée par les États-Unis : la France doit condamner d’urgence",
-      "dek": "Comme d’habitude c’est sur son réseau social que le président Donald Trump a annoncé une «&#160;frappe de précision&#160;» contre un site militaire et le chantier naval du port de La&#160;Havane. «&#160;F… le droit international&#160;» et en fin de message, une menace&#160;: «&#1…",
+      "dek": "Comme d’habitude, c’est sur son réseau social que le président Donald Trump a annoncé une «&#160;frappe de précision&#160;» contre un site militaire et le chantier naval du port de La&#160;Havane. «&#160;F… le droit international&#160;» et, en fin de message, une menace&#160;: «&…",
       "avis": null,
       "lien": "https://www.humanite.fr/politique/cuba/cuba-attaque-par-les-etats-unis-la-france-doit-condamner-durgence"
     },
@@ -385,171 +550,6 @@
       "dek": "Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.",
       "avis": null,
       "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "27 Dec 2026",
-      "date_iso": "2026-12-27T04:45:06+00:00",
-      "titre": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats laissera bientôt sa place à une IA",
-      "dek": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, devrait être remplacée dans trois ans par un logiciel d’intellig…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "27 Dec 2026",
-      "date_iso": "2026-12-27T04:30:12+00:00",
-      "titre": "Catherine Nay : « J’avais juste envie d’être journaliste pour partir seule et être libre »",
-      "dek": "« Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. L’éditorialiste et biographe revient sur l’origine de sa passion pour la politique.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/actualite-medias/article/2026/12/27/catherine-nay-j-avais-juste-envie-d-etre-journaliste-pour-partir-seule-et-etre-libre_6825592_3236.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T18:00:01+00:00",
-      "titre": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
-      "dek": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T17:17:57+00:00",
-      "titre": "La RN88, nouvelle route de discorde en Occitanie",
-      "dek": "Fin décembre s’achève la concertation préalable sur un projet de 2 × 2 voies dans le nord de l’Aveyron. Le département invoque son ancienneté et son supposé potentiel économique. Dénonçant son coût social et écologique, un collectif d’opposants prône le réaménagement de l’existan…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/ecologie/261226/la-rn88-nouvelle-route-de-discorde-en-occitanie"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T17:17:48+00:00",
-      "titre": "Après dix ans de macronisme, l’échec macroéconomique d’une politique néolibérale assumée",
-      "dek": "Arrivé au pouvoir en 2017 avec un plan précis pour l’économie française, Emmanuel Macron n’est pas parvenu à inverser l’affaiblissement de la croissance. Bien au contraire, il l’a davantage fragilisée en raison des coûts sociaux et budgétaires de sa politique.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/261226/apres-dix-ans-de-macronisme-l-echec-macroeconomique-d-une-politique-neoliberale-assumee"
-    },
-    {
-      "tag": "Droite",
-      "color": "#3A5A8C",
-      "source": "Le Figaro – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T13:14:36+00:00",
-      "titre": "Christophe Guilluy : « Macronie et mélenchonie, deux bourgeoisies voisines de palier »",
-      "dek": "GRAND ENTRETIEN DU FIGARO TV - Le théoricien de « La France périphérique » revient sur l’année écoulée qui aura, selon lui, démontré l’autonomisation des classes moyennes et populaires du récit imposé jusqu’alors par des « élites métropolitaines en pleine sécession ».",
-      "avis": null,
-      "lien": "https://www.lefigaro.fr/actualite-france/christophe-guilluy-macronie-et-melenchonie-deux-bourgeoisies-voisines-de-palier-20261223"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T13:01:31+00:00",
-      "titre": "Les luttes sociales et écologiques des ouvriers de la donnée",
-      "dek": "Comment se battre contre l’exploitation des travailleurs et des terres par les géants du numérique? Discussion entre des activistes kényan et chilien et le sociologue Antonio Casilli.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/261226/les-luttes-sociales-et-ecologiques-des-ouvriers-de-la-donnee"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T13:00:00+00:00",
-      "titre": "Réseaux sociaux et présidentielle 2027 : comment les algorithmes fabriquent l’élection",
-      "dek": "Du web collaboratif des débuts à la dictature actuelle des algorithmes de volume : comment les réseaux sociaux fragmentent-ils l'électorat ? Quels rôles jouent la « sociabilisation inversée » autour des repas de famille, les messageries cryptées ou encore les ingérences étrangère…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/election-presidentielle/reseaux-sociaux-et-presidentielle-2027-comment-les-algorithmes-fabriquent-lelection"
-    },
-    {
-      "tag": "Droite",
-      "color": "#3A5A8C",
-      "source": "Le Figaro – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T10:36:43+00:00",
-      "titre": "LFI run VS Lisnard run : qui gagne le match des joggings politiques du dimanche matin ?",
-      "dek": "REPORTAGE - Les partisans de Jean-Luc Mélenchon et de David Lisnard font campagne en baskets. Nous avons suivi les deux camps et avons tenté de les départager.",
-      "avis": null,
-      "lien": "https://www.lefigaro.fr/politique/lfi-run-vs-lisnard-run-qui-gagne-le-match-des-joggings-politiques-du-dimanche-matin-20261226"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T10:00:08+00:00",
-      "titre": "Après l’attentat de Trappes, le poison du racisme à Lisieux",
-      "dek": "L’agression de trois enfants noirs qui a eu lieu le 15 décembre dans une commune du Calvados est inquiétante. Ce racisme d’atmosphère devrait être dénoncé sans relâche. Il est pourtant entretenu par l’extrême droite au nom d’une lutte contre l’immigration agitée à tort et à trave…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/apres-l-attentat-de-trappes-le-poison-du-racisme-a-lisieux_6825487_3232.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T09:40:16+00:00",
-      "titre": "Kyiv frappée par des missiles russes dès la fin de la trêve de Noël",
-      "dek": "Une heure après l’expiration du cessez-le-feu, dans la nuit du 25 au 26 décembre, des missiles balistiques ont fait au moins un mort et 13 blessés, et privé d’eau une partie de la capitale ukrainienne. Moscou a refusé de prolonger la trêve négociée par Washington.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/261226/kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T09:00:10+00:00",
-      "titre": "« Qu’y a-t-il de plus sain que les controverses politiques de réveillon à l’heure des bulles algorithmiques ? »",
-      "dek": "Les discussions agitées et les débats enflammés lors des repas Noël et de la Saint-Sylvestre ne sont absolument pas une nouveauté, raconte Philippe Bernard, chroniqueur au « Monde ».",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/qu-y-a-t-il-de-plus-sain-que-les-controverses-politiques-de-reveillon-a-l-heure-des-bulles-algorithmiques_6825481_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T09:00:02+00:00",
-      "titre": "C'est Benjamin... en boîte de nuit à Kirrwiller",
-      "dek": "C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeurs.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T08:12:54+00:00",
-      "titre": "En Birmanie, l’empire des cyberarnaques prospère sur la misère humaine",
-      "dek": "Aux frontières du pays, une industrie criminelle s’est développée en pleine guerre civile. Dans des complexes clandestins, des dizaines de milliers d’hommes et de femmes, recrutés sous de fausses promesses, sont contraints d’escroquer des victimes en ligne. Une économie tentacula…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/261226/en-birmanie-l-empire-des-cyberarnaques-prospere-sur-la-misere-humaine"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "26 Dec 2026",
-      "date_iso": "2026-12-26T06:20:00+00:00",
-      "titre": "La gauche de la gauche, à laquelle je tiens, ne doit pas succomber tout entière au mélenchonisme, par Robert Hirsch",
-      "dek": "Dans une lettre ouverte à ses camarades de l’Après, Debout, Génération·s, NPA, PCF, l’historien estime que la gauche ne peut se réunir à nouveau qu’en rompant avec l’antisémitisme que produit Jean-Luc Mélenchon. Redevenir la défenseuse de toutes celles et tous ceux qui subissent …",
-      "avis": null,
-      "lien": "https://www.liberation.fr/idees-et-debats/tribunes/la-gauche-de-la-gauche-a-laquelle-je-tiens-ne-doit-pas-succomber-tout-entiere-au-melenchonisme-par-robert-hirsch-20261226_GFVPALNURJGLJAFZN6UGHKB3JE/"
     }
   ]
 }
