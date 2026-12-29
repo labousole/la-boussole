@@ -1,6 +1,116 @@
 {
-  "generated_at": "2026-12-29T13:14:10+00:00",
+  "generated_at": "2026-12-29T21:41:26+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T19:00:02+00:00",
+      "titre": "C'est Benjamin... au Royal Palace à Kirwiller",
+      "dek": "C'est Benjamin, de franceinfo ! Notre reporter Benjamin Illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, pour les fêtes, il est au cabaret Royal Palace de Kirwiller (Bas-Rhin).",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/elections/c-est-benjamin-au-royal-palace-a-kirwiller_8343272.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T18:18:07+00:00",
+      "titre": "«Tu es indésirable»: en Alsace, un père de famille visé par plusieurs menaces racistes",
+      "dek": "Un habitant d’Erstein a reçu une lettre anonyme à caractère raciste, dans laquelle il est sommé de quitter la commune, marquée d’une croix gammée. Des inscriptions racistes avaient déjà été découvertes sur sa porte. La ministre chargée de la lutte contre les discriminations a sai…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/france/291226/tu-es-indesirable-en-alsace-un-pere-de-famille-vise-par-plusieurs-menaces-racistes"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T17:15:49+00:00",
+      "titre": "Alessandro Pignocchi : «En cas de victoire de la gauche, nous devons tout faire pour que 2027 ressemble plus à 1936 qu’à 1981»",
+      "dek": "Pour l’ex-chercheur devenu auteur de BD, la gauche doit dès à présent penser au-delà de l’élection présidentielle. Dans l’essai graphique «Manifeste pour une écologie politique», il estime qu’une écologie ancrée dans les territoires peut être la clé pour créer une synergie entre …",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/alessandro-pignocchi-en-cas-de-victoire-de-la-gauche-nous-devons-tout-faire-pour-que-2027-ressemble-plus-a-1936-qua-1981-20261230_LPAKASIZJ5AUTEGLFILKWHAWEQ/"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T15:26:13+00:00",
+      "titre": "Keziah Nuissier, militant anti-chlordécone: «Nos territoires dits d’outre-mer sont des laboratoires»",
+      "dek": "Accusé de violences sur des membres des forces de l’ordre lors d’un rassemblement militant, le musicien Keziah Nuissier est devenu l’incarnation des luttes qui traversent la Martinique: celle face à l’empoisonnement au chlordécone, mais aussi contre les violences policières et le…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/ecologie/291226/keziah-nuissier-militant-anti-chlordecone-nos-territoires-dits-d-outre-mer-sont-des-laboratoires"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T15:08:10+00:00",
+      "titre": "Vladimir Poutine et «le général Hiver», par Serge July",
+      "dek": "Au-delà de sa surenchère meurtrière, le chef de l’Etat russe a mis en place une nouvelle tactique : multiplier les provocations de manière à tester la réactivité de l’Otan. Dernier exemple en date avec des intrusions aériennes en Finlande et en Pologne.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/opinions/vladimir-poutine-et-le-general-hiver-par-serge-july-20261229_4MQCGZWLRJCY3H3W7TQMJHGXN4/"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T15:06:35+00:00",
+      "titre": "Les fonds de pension, obstacle majeur à la transition écologique",
+      "dek": "Loin de défendre une «finance responsable», les fonds de retraite font de la résistance face à la transition écologique, vue comme une menace pour leur puissance financière. Car tirer un trait sur les activités polluantes risque de transformer leurs investissements en actifs sans…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/291226/les-fonds-de-pension-obstacle-majeur-la-transition-ecologique"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T15:00:14+00:00",
+      "titre": "Les réactions politiques françaises aux frappes américaines à Cuba",
+      "dek": "En appelant à la retenue et au respect du droit international après l’attaque contre Cuba, Emmanuel Macron s’est attiré les foudres de Donald Trump. En France, ses opposants lui reprochent au contraire son manque de fermeté.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/les-reactions-politiques-francaises-aux-frappes-americaines-a-cuba_8348708.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T15:00:13+00:00",
+      "titre": "A Clermont-Ferrand, la politique socioculturelle menée par la droite inquiète l’opposition et le milieu associatif",
+      "dek": "Alors que Le Lieu-Dit s’apprête à fermer ses portes le 31 décembre, de nombreuses structures associatives dénoncent des suppressions de subventions jugées arbitraires et des contrôles préalables opérés par le nouveau maire Les Républicains, Julien Bony.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T14:37:23+00:00",
+      "titre": "Menaces racistes dans un courrier reçu par un habitant en Alsace : la justice saisie par Aurore Bergé",
+      "dek": "Suite à des articles de Rue 89-Strasbourg et France 3 Alsace, la ministre chargée de la Lutte contre les discriminations a annoncé mardi 29 décembre saisir la justice au sujet d’un courrier raciste adressé à un père de famille habitant d’une commune alsacienne.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/menaces-racistes-dans-un-courrier-recu-par-un-habitant-en-alsace-la-justice-saisie-par-aurore-berge-20261229_7K67OBJJOFBIDGLYTEVAMSQR64/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T14:27:41+00:00",
+      "titre": "Crise Bardella-Le Pen, disques antisémites et «brebis galeuses» : retour sur les révélations de Frontal qui ont marqué 2026",
+      "dek": "Ces dernières années, «Libération» a fait du traitement de l’extrême droite une priorité éditoriale. En 2026, à nouveau, cet engagement a donné lieu à de nombreuses révélations exclusives.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/crise-bardella-le-pen-disques-antisemites-et-brebis-galeuses-retour-sur-les-revelations-de-frontal-qui-ont-marque-2026-20261229_4AGWWGZOVBAIRKDVUEBAOIQR6Q/"
+    },
     {
       "tag": "Gauche",
       "color": "#1F5C4A",
@@ -11,6 +121,17 @@
       "dek": "Le 3 janvier 2026, Caracas se réveillait bombardée et des soldats états-uniens enlevaient Nicolás Maduro, sans que les forces armées fassent feu. Un an plus tard, le pays est sous tutelle et collabore avec Washington. Au grand dam des soutiens historiques du chavisme.",
       "avis": null,
       "lien": "https://www.mediapart.fr/journal/international/291226/au-venezuela-le-desespoir-des-anciens-partisans-d-hugo-chavez"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "29 Dec 2026",
+      "date_iso": "2026-12-29T11:07:34+00:00",
+      "titre": "Vigipirate : le niveau d’alerte, actuellement intermédiaire « vigilance renforcée », restera inchangé jusqu’à l’élection présidentielle de 2027, annonce Sébastien Lecornu",
+      "dek": "Le niveau d’alerte du plan Vigipirate, qui concerne la sécurité du quotidien et la protection du public, reste à son niveau intermédiaire « vigilance renforcée » pour la période hiver-printemps 2027.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html"
     },
     {
       "tag": "Politique",
@@ -429,127 +550,6 @@
       "dek": "Alors que la France est en pleine présidentielle, Marshall Ganz, qui a conçu l’organisation de terrain de la campagne d’Obama en 2008, partage avec ses amis français son expérience autour de deux manières distinctes de faire de la politique : le «marketing», basé sur les données,…",
       "avis": null,
       "lien": "https://www.liberation.fr/idees-et-debats/opinions/presidentielle-2027-la-democratie-ca-se-vit-et-cest-maintenant-quil-faut-la-faire-vivre-par-marshall-ganz-20261228_NJRAJKMV2NBLJNQVHVFHQYGRGM/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "28 Dec 2026",
-      "date_iso": "2026-12-28T07:39:37+00:00",
-      "titre": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
-      "dek": "L’ancienne dirigeante de 79 ans, condamnée à mort par contumace pour crimes contre l’humanité dans son pays, affirme depuis plusieurs mois vouloir rentrer au Bangladesh. Elle est apparue publiquement à un poste-frontière pour la première fois depuis son exil, en 2024.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "28 Dec 2026",
-      "date_iso": "2026-12-28T05:30:08+00:00",
-      "titre": "Guillaume Letourneur, politiste : « Dans sa composition sociale, le RN ne reflète pas complètement la diversité de la France rurale »",
-      "dek": "Pour son livre « A la conquête de la “France des oubliés” », le chercheur a enquêté sur le fonctionnement interne du Rassemblement national dans le département de l’Yonne. Dans un entretien au « Monde », il révèle que les postes à responsabilité y sont rarement confiés à des mili…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "28 Dec 2026",
-      "date_iso": "2026-12-28T04:29:37+00:00",
-      "titre": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
-      "dek": "« La peur du déclassement français » (1/10). De la désindustrialisation au recul des performances en matière d’éducation, en passant par la dette record et l’instabilité gouvernementale, de nombreux indicateurs alimentent un profond pessimisme quant à la situation française. Un c…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "28 Dec 2026",
-      "date_iso": "2026-12-28T04:19:00+00:00",
-      "titre": "Transformer la Commission européenne en «secrétariat» : le RN prêt au bras de fer avec Bruxelles",
-      "dek": "En cas d’arrivée à l’Elysée, Marine Le Pen entend remodeler l’architecture européenne et réduire drastiquement le rôle de son organe exécutif. Une ambition qui pourrait se heurter à d’importants obstacles institutionnels et politiques.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/transformer-la-commission-europeenne-en-secretariat-le-rn-pret-au-bras-de-fer-avec-bruxelles-20261228_QZ3VOYYNGNE2DFAC5I7S4QJNCM/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "28 Dec 2026",
-      "date_iso": "2026-12-28T04:00:03+00:00",
-      "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
-      "dek": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "27 Dec 2026",
-      "date_iso": "2026-12-27T18:58:10+00:00",
-      "titre": "Quoi qu’en disent le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
-      "dek": "Malgré les garde-fous et les discours rassuristes, la France enclencherait une dynamique catastrophique pour le projet et les idéaux européens en basculant à l’extrême droite.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "27 Dec 2026",
-      "date_iso": "2026-12-27T18:58:10+00:00",
-      "titre": "Quoi qu’en dise le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
-      "dek": "Malgré les garde-fous et les discours rassuristes, la France enclencherait une dynamique catastrophique pour le projet et les idéaux européens en basculant à l’extrême droite.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "27 Dec 2026",
-      "date_iso": "2026-12-27T18:00:05+00:00",
-      "titre": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
-      "dek": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales et n’a pas enrayé le …",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "27 Dec 2026",
-      "date_iso": "2026-12-27T16:59:02+00:00",
-      "titre": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
-      "dek": "\"Ceux qui font aujourd'hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre\", ajoute le candidat de Place publique.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "27 Dec 2026",
-      "date_iso": "2026-12-27T16:16:45+00:00",
-      "titre": "«Une opposition franche et idéologique» : comment l’Europe se prépare à l’éventuel «choc» de Marine Le Pen à l’Elysée",
-      "dek": "La candidate d’extrême droite a promis d’engager un «bras de fer» avec l’UE si elle était élue, notamment sur les questions budgétaires. Face à cette hostilité assumée et au flou sur les méthodes utilisées, les institutions européennes oscillent entre crainte et anticipation.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/une-opposition-franche-et-ideologique-comment-leurope-se-prepare-a-leventuel-choc-de-marine-le-pen-a-lelysee-20261227_M333EU5ST5DWZPYU372E4GL5DY/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "27 Dec 2026",
-      "date_iso": "2026-12-27T14:01:39+00:00",
-      "titre": "Le Canon français «fait commerce du fantasme de la “vieille France”»",
-      "dek": "Banquets du Canon français, vin retiré des colis de Noël à La Courneuve, appel de Mathilde Panot à convaincre ses aînés à table: l’alimentation s’invite dans la campagne présidentielle. Les autrices Gaëlle Guillou et Émilie Laystary décryptent ce que ces controverses disent de l’…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/france/271226/le-canon-francais-fait-commerce-du-fantasme-de-la-vieille-france"
     }
   ]
 }
