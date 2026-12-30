@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-29T21:41:26+00:00",
+  "generated_at": "2026-12-30T04:31:09+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "30 Dec 2026",
+      "date_iso": "2026-12-30T01:14:45+00:00",
+      "titre": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis Sassou Nguesso",
+      "dek": "Les deux hommes, ex-chef d’Etat-major et ancien ministre, tous deux candidats à l’élection présidentielle de 2016, avaient été condamnés en 2018 et 2019 à vingt ans de prison.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html"
+    },
     {
       "tag": "Politique",
       "color": "#8C1327",
@@ -539,17 +550,6 @@
       "dek": "Pour sa dernière étape, la marche pour le vivre-ensemble partie de Marseille il y a plus d’un mois en réaction à l’attentat raciste dans les Yvelines a été accueillie à Trappes dimanche 27 décembre. L’occasion de rendre hommage à Pengo Bossio Wangi, le jeune homme de 26 ans tué p…",
       "avis": null,
       "lien": "https://www.mediapart.fr/journal/france/281226/trappes-la-marche-contre-le-racisme-s-acheve-par-un-hommage-pengo-bossio-wangi"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "28 Dec 2026",
-      "date_iso": "2026-12-28T07:55:08+00:00",
-      "titre": "Présidentielle 2027 : la démocratie, ça se vit, et c’est maintenant qu’il faut la faire vivre ! par Marshall Ganz",
-      "dek": "Alors que la France est en pleine présidentielle, Marshall Ganz, qui a conçu l’organisation de terrain de la campagne d’Obama en 2008, partage avec ses amis français son expérience autour de deux manières distinctes de faire de la politique : le «marketing», basé sur les données,…",
-      "avis": null,
-      "lien": "https://www.liberation.fr/idees-et-debats/opinions/presidentielle-2027-la-democratie-ca-se-vit-et-cest-maintenant-quil-faut-la-faire-vivre-par-marshall-ganz-20261228_NJRAJKMV2NBLJNQVHVFHQYGRGM/"
     }
   ]
 }
