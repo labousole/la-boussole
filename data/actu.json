@@ -1,6 +1,182 @@
 {
-  "generated_at": "2026-12-31T12:50:38+00:00",
+  "generated_at": "2026-12-31T21:09:17+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T21:02:24+00:00",
+      "titre": "REPLAY. \"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron",
+      "dek": "Après avoir rappelé les différentes crises traversées par ses gouvernements, le chef de l'Etat a déclaré : \"Nous avons tenu ensemble, vous avez tenu.\"",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T20:45:39+00:00",
+      "titre": "VIDÉO | Vœux d’Emmanuel Macron : les principaux extraits de son allocution",
+      "dek": "Lors de son allocution, le chef de l’Etat a notamment évoqué les grandes crises que la France a traversées depuis son arrivée au pouvoir.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/video/2026/12/31/video-v-ux-d-emmanuel-macron-les-principaux-extraits-de-son-allocution_6827017_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T20:30:22+00:00",
+      "titre": "Pour ses ultimes vœux, Macron voit une France «plus forte», mais admet n’avoir «pas tout réussi»",
+      "dek": "Le chef de l’Etat a formulé ce jeudi à 20 heures ses vœux aux Français pour l’année 2027, ses dixièmes et derniers à l’issue de ses deux mandats à l’Elysée, à moins de cinq mois de l’élection présidentielle.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/en-dix-ans-nous-avons-change-de-monde-souligne-emmanuel-macron-pour-ses-ultimes-voeux-de-president-20261231_5BWUNDSFQNABHFH6ZSHCYXBYUQ/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T20:07:54+00:00",
+      "titre": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+      "dek": "Lors de ses traditionnels vœux du Nouvel An, Emmanuel Macron a admis n'avoir \"pas tout réussi\" en dix ans à l'Elysée. Avant de quitter le pouvoir, il a lancé un appel à l'unité, à la paix et à \"l'esprit de résistance\".",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T20:07:09+00:00",
+      "titre": "Ce qu’il faut retenir des vœux d’Emmanuel Macron, les derniers de ses deux quinquennats",
+      "dek": "Le président a reconnu qu’il n’avait « pas tout réussi », évoquant la réforme des retraites, le redressement des comptes publics et l’indépendance de la France. « Le temps passera, l’histoire jugera » son bilan, a-t-il déclaré.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T19:59:41+00:00",
+      "titre": "« Dix ans, c’est une époque » : pour ses derniers vœux aux Français, Emmanuel Macron repeint son bilan en rose",
+      "dek": "À l'occasion de ses derniers voeux, ce jeudi 31 décembre, au terme de son deuxième mandat, le président de la République, Emmanuel Macron, a tenu à enjoliver son action en guise d'au revoir tout en jurant « fidélité » aux Français.",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/emmanuel-macron/dix-ans-cest-une-epoque-pour-ses-derniers-voeux-aux-francais-emmanuel-macron-repeint-son-bilan-en-rose"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T18:53:44+00:00",
+      "titre": "VIDEO. \"Le moment des choix arrive\" : Marine Le Pen forme des vœux \"d'espérance\" à cent jours de la présidentielle",
+      "dek": "La candidate du RN estime que l'élection présidentielle doit permettre à la France \"de sortir du déni coupable et de l'inertie exaspérante dans lesquels le pays est plongé\".\"",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/marine-le-pen/video-le-moment-des-choix-arrive-marine-le-pen-forme-des-v-ux-d-esperance-a-cent-jours-de-la-presidentielle_8351768.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T18:01:20+00:00",
+      "titre": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+      "dek": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du budget 2027, a annoncé Matignon, jeudi 31 décembre.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T17:50:22+00:00",
+      "titre": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
+      "dek": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être à nouveau accessible « dans les plus brefs délais », selon l’institution.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T15:45:20+00:00",
+      "titre": "\"Ma mission est terminée\" : pourquoi la ministre Sabrina Roubache a rendu sa démission ?",
+      "dek": "Alors qu'un remaniement se profile pour janvier, la ministre déléguée chargée de l'Enseignement professionnel, Sabrina Roubache a décidé de quitter le gouvernement jeudi. Une démission symbolique pour les derniers vœux d'Emmanuel Macron.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/ma-mission-est-terminee-pourquoi-la-ministre-sabrina-roubache-a-rendu-sa-demission_8351411.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Droite",
+      "color": "#3A5A8C",
+      "source": "Le Figaro – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T15:22:45+00:00",
+      "titre": "Pourquoi Sabrina Roubache, macroniste de la première heure, a démissionné du gouvernement",
+      "dek": "Fidèle historique du président, la ministre déléguée à l’Enseignement professionnel et à l’Apprentissage a annoncé son départ, officiellement pour retrouver son activité professionnelle.",
+      "avis": null,
+      "lien": "https://www.lefigaro.fr/marseille/pourquoi-sabrina-roubache-macroniste-de-la-premiere-heure-a-demissionne-du-gouvernement-20261231"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T14:53:32+00:00",
+      "titre": "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
+      "dek": "Le président de la République prononce, jeudi, ses ultimes vœux alors que son second quinquennat s'achève en 2027.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/entre-petites-phrases-et-polemiques-retour-sur-les-neuf-derniers-v-ux-aux-francais-d-emmanuel-macron_8351069.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T14:37:05+00:00",
+      "titre": "Dans l’Eure, des enfants handicapés privés d’école à la rentrée",
+      "dek": "À quelques jours de Noël, cinq familles ont appris que leur enfant n’irait pas en classe pendant trois semaines en janvier. Le rectorat invoque la détresse des élèves ou des violences graves. Il dément que 150 enfants soient concernés à terme, comme le craignent des associations.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/france/311226/dans-l-eure-des-enfants-handicapes-prives-d-ecole-la-rentree"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T14:36:38+00:00",
+      "titre": "Guerre en Ukraine: Alexeï Sakhnine, le très contesté opposant russe adoubé par LFI",
+      "dek": "Pour démontrer son absence de complaisance avec Vladimir Poutine, La France insoumise met en avant Alexeï Sakhnine, opposant russe réfugié en France, qu’elle aide matériellement. Mais ses positions sur l’Ukraine, jugées proches de celles du Kremlin, lui valent la défiance de mili…",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/311226/guerre-en-ukraine-alexei-sakhnine-le-tres-conteste-opposant-russe-adoube-par-lfi"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T14:19:44+00:00",
+      "titre": "Emmanuel Macron, des premiers adieux à l'heure des derniers vœux",
+      "dek": "Alors qu’il souhaitait placer ses derniers vœux aux Français sous le signe du bilan, Emmanuel Macron doit composer avec le départ surprise de Sabrina Roubache, une fidèle de longue date, alors que circulaient des rumeurs de remaniement. Une démission symbolique à l’heure où la ca…",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T13:00:02+00:00",
+      "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+      "dek": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
@@ -30,6 +206,17 @@
       "date": "31 Dec 2026",
       "date_iso": "2026-12-31T11:30:11+00:00",
       "titre": "Mouvement étudiant : « Le gouvernement opère pour que les universités recourent de manière systématique à la police »",
+      "dek": "Un collectif d’universitaires, de représentants syndicaux et d’associations dénonce, dans une tribune au « Monde », la remise en question des franchises universitaires par l’exécutif et met en garde contre ses effets sur la liberté académique.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T11:30:08+00:00",
+      "titre": "Mouvement étudiant : « Le gouvernement veut contraindre les universités à un recours systématique à la police »",
       "dek": "Un collectif d’universitaires, de représentants syndicaux et d’associations dénonce, dans une tribune au « Monde », la remise en question des franchises universitaires par l’exécutif et met en garde contre ses effets sur la liberté académique.",
       "avis": null,
       "lien": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html"
@@ -140,7 +327,7 @@
       "date": "31 Dec 2026",
       "date_iso": "2026-12-31T08:53:53+00:00",
       "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
-      "dek": "« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué jeudi le ministre de l’intérieur.",
+      "dek": "« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué le ministre de l’intérieur, jeudi.",
       "avis": null,
       "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html"
     },
@@ -363,193 +550,6 @@
       "dek": "Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman ».",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T21:52:46+00:00",
-      "titre": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission à Emmanuel Macron",
-      "dek": "La démission sera effective jeudi, annonce l'entourage d'Emmanuel Macron, confirmant une information du \"Parisien\".",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T20:02:13+00:00",
-      "titre": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
-      "dek": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines zones et à certaines p…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T19:55:56+00:00",
-      "titre": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
-      "dek": "Indemnités de licenciement, contrats solaires, arrêts de travail, donations, taxe lapins, prêt à taux zéro… Après le passage du projet de loi de finances et du projet de loi de financement de la Sécurité sociale par le Conseil constitutionnel, Les Décodeurs vous résument les prin…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T19:39:41+00:00",
-      "titre": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans",
-      "dek": "Dans ses décisions, rendues mercredi, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée d’anciens contrats de rachat d’électricité photovoltaïques a…",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T18:20:48+00:00",
-      "titre": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
-      "dek": "L’institution de la rue de Montpensier, saisie par le premier ministre et plusieurs parlementaires après l’adoption de ces textes par 49.3, à la fin de décembre, a retoqué plusieurs mesures sans toucher au cœur des deux textes.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T18:03:57+00:00",
-      "titre": "Féminicides: l’indifférence mortifère de la macronie",
-      "dek": "L’année 2026 s’achève sur un nouveau bilan désastreux en matière de violences envers les femmes. Les féminicides se succèdent et l’exécutif ne réagit que si on l’interroge, même quand les défaillances de la justice sont manifestes, comme dans le cas de Christine Hamel, tuée par s…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/france/301226/feminicides-l-indifference-mortifere-de-la-macronie"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T18:01:12+00:00",
-      "titre": "«Trop facile»: l’Assemblée nationale piratée en quelques minutes",
-      "dek": "Un même hacker a revendiqué le piratage, dans la nuit de mardi à mercredi, des sites de l’Assemblée nationale et d’elections-legislatives.fr, après celui du cadastre, confirmé lundi par Bercy. Sébastien Lecornu promet que le gouvernement va «accélérer» sur la cybersécurité.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/politique/301226/trop-facile-l-assemblee-nationale-piratee-en-quelques-minutes"
-    },
-    {
-      "tag": "Droite",
-      "color": "#3A5A8C",
-      "source": "Le Figaro – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T18:00:00+00:00",
-      "titre": "Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique",
-      "dek": "RÉCIT - Le chef de l’État prononce ce jeudi la dixième et dernière allocution du Nouvel An de sa présidence. Un rituel dans lequel il s’est fondu sans chercher à le renouveler, et qui lui a servi à justifier d’année en année son action alors qu’elle était de moins en moins compri…",
-      "avis": null,
-      "lien": "https://www.lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T17:15:59+00:00",
-      "titre": "Didier Lallement à la commission de la qualification des émeutes : quand un responsable de la violence d’État en vient à juger celle des autres",
-      "dek": "Artisan d’un maintien de l’ordre d’une rare brutalité sous le premier quinquennat d’Emmanuel Macron, l’ancien préfet de police de Paris vient d’être nommé « expert en matière de sécurité publique » au sein de la commission de qualification des émeutes pour une durée de 3 ans à pa…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/didier-lallement/didier-lallement-a-la-commission-de-la-qualification-des-emeutes-quand-un-responsable-de-la-violence-detat-en-vient-a-juger-celle-des-autres"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T17:12:34+00:00",
-      "titre": "Les escrocs de la crypto et moi",
-      "dek": "Le journaliste spécialiste des cryptomonnaies Zeke Faux nous embarque dans son voyage halluciné à la rencontre des drôles de types et des criminels qui peuplent cet univers.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/culture-et-idees/301226/les-escrocs-de-la-crypto-et-moi"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T16:00:09+00:00",
-      "titre": "La France à l’heure du déclassement : comment le modèle de l’« exception culturelle » a été sapé au fil des coupes budgétaires",
-      "dek": "« La peur du déclassement français » (5/10). La France a longtemps fait de la création artistique une priorité et un symbole de son identité. Mais les récents gels et coupes des budgets de l’Etat et des collectivités locales ont provoqué une crise profonde dans les lieux et chez …",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/la-france-a-l-heure-du-declassement-comment-le-modele-de-l-exception-culturelle-a-ete-sape-au-fil-des-coupes-budgetaires_6826610_823448.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T14:52:54+00:00",
-      "titre": "« Je ferai tout pour éviter l’arrivée de l’extrême droite au pouvoir » : procès Michel Zecler, attentat de Trappes… L’avocat Seydi Ba se livre sur ses multiples combats",
-      "dek": "Au procès des policiers agresseurs de Michel Zecler ou en défense des victimes de l’attentat de Trappes, l’avocat Seydi Ba ferraille sans ménagement contre le racisme ou ceux qui en font la promotion. Une tâche d’autant plus essentielle à mesure que l’échéance présidentielle de 2…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/attentat-raciste-de-trappes/je-ferai-tout-pour-eviter-larrivee-de-lextreme-droite-au-pouvoir-proces-michel-zecler-attentat-de-trappes-lavocat-seydi-ba-se-livre-sur-se"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T14:37:50+00:00",
-      "titre": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
-      "dek": "Le candidat insoumis à la présidentielle, Jean-Luc Mélenchon, très actif après les bombardements américains sur La Havane, lundi 28 décembre, s’expose aux critiques et aux comparaisons avec sa position sur l’invasion russe de l’Ukraine.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T14:13:03+00:00",
-      "titre": "Bombardement de Cuba : des mairies hissent le drapeau de l’île en soutien",
-      "dek": "Face à la nouvelle offensive Etats-Unienne qui frappe Cuba, le silence des chancelleries contraste avec l'engagement de plusieurs communes françaises qui choisissent de faire de leur hôtel de ville un bastion de résistance et de solidarité internationale.",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/cuba/bombardement-de-cuba-des-mairies-hissent-le-drapeau-de-lile-en-soutien"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T13:53:14+00:00",
-      "titre": "\"Ça nous préoccupe\", \"il ne faut pas relâcher l'effort\" sur la détection des cyberattaques, reconnaît la ministre déléguée aux Armées",
-      "dek": "Près de 450 cyberattaques ont été détectées depuis le mois de décembre. Alice Rufo promet mercredi sur France Inter que l'État va améliorer sa capacité de défense \"face aux attaques\".",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/ca-nous-preoccupe-il-ne-faut-pas-relacher-l-effort-sur-la-detection-des-cyberattaques-reconnait-la-ministre-deleguee-aux-armees_8350028.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T13:18:13+00:00",
-      "titre": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
-      "dek": "Le premier ministre, Sébastien Lecornu, a demandé à l’Anssi de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T12:59:30+00:00",
-      "titre": "À bord de sa voiture volante, François Hollande a une mémoire bien sélective",
-      "dek": "C’est rarement une bonne idée pour un homme âgé de vouloir faire le jeune homme. Au mieux, ça donne un vieux beau et c’est de toute manière pathétique. On peut se demander quelle mouche hallucinogène a piqué les petits génies de la communication qui ont réalisé avec le déjà septu…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/francois-hollande/a-bord-de-sa-voiture-volante-francois-hollande-a-une-memoire-bien-selective"
     }
   ]
 }
