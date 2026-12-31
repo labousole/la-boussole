@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-30T20:59:37+00:00",
+  "generated_at": "2026-12-31T04:39:24+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T04:00:00+00:00",
+      "titre": "Vœux 2027 : les dernières volontés d’Emmanuel Macron",
+      "dek": "Ce jeudi soir, le Président va «assumer le caractère particulier» de sa dernière allocution de la Saint-Sylvestre et y défendre le bilan de sa décennie au pouvoir. Un exercice difficile à l’issue d’un quinquennat au goût d’échec.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/voeux-2027-les-dernieres-volontes-demmanuel-macron-20261231_MUE3SYZU4RFWTJWAW5H4QPVKQ4/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "30 Dec 2026",
+      "date_iso": "2026-12-30T22:36:51+00:00",
+      "titre": "La loi anti-fraude concernant les allocations chômage entre en vigueur",
+      "dek": "La loi adoptée en juin interdit le cumul de revenus issus d'activités illicites avec des allocations de chômage. Le montant des prestations peut être réduit à hauteur des revenus illicites perçus.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "30 Dec 2026",
+      "date_iso": "2026-12-30T22:15:19+00:00",
+      "titre": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission",
+      "dek": "Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman ».",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "30 Dec 2026",
+      "date_iso": "2026-12-30T21:52:46+00:00",
+      "titre": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission à Emmanuel Macron",
+      "dek": "La démission sera effective jeudi, annonce l'entourage d'Emmanuel Macron, confirmant une information du \"Parisien\".",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
@@ -30,7 +74,7 @@
       "date": "30 Dec 2026",
       "date_iso": "2026-12-30T19:39:41+00:00",
       "titre": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans",
-      "dek": "Dans ses décisions, rendues mercredi 30 décembre, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée d’anciens contrats de rachat d’électricité photo…",
+      "dek": "Dans ses décisions, rendues mercredi, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée d’anciens contrats de rachat d’électricité photovoltaïques a…",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html"
     },
@@ -506,50 +550,6 @@
       "dek": "Le niveau d’alerte du plan Vigipirate, qui concerne la sécurité du quotidien et la protection du public, reste à son niveau intermédiaire « vigilance renforcée » pour la période hiver-printemps 2027.",
       "avis": null,
       "lien": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "29 Dec 2026",
-      "date_iso": "2026-12-29T11:07:34+00:00",
-      "titre": "Vigipirate : Sébastien Lecornu annonce le maintien des niveaux d’alerte actuels : « Cette posture marque l’effort sur la sécurisation des grandes fêtes religieuses et des échéances électorales nationales du printemps »",
-      "dek": "Le niveau d’alerte du plan Vigipirate, qui concerne la sécurité du quotidien et la protection du public, reste à son niveau intermédiaire « vigilance renforcée » pour la période hiver-printemps 2027.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "29 Dec 2026",
-      "date_iso": "2026-12-29T09:47:32+00:00",
-      "titre": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
-      "dek": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "29 Dec 2026",
-      "date_iso": "2026-12-29T08:21:56+00:00",
-      "titre": "Frappes américaines à Cuba, présidentielle 2027... Le 8h30 franceinfo d'Aleksandar Nikolic",
-      "dek": "Aleksandar Nikolic, député européen et porte-parole du Rassemblement national est l'invité du \"8h30 franceinfo\" mardi 29 décembre.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-presidentielle-2027-le-8h30-franceinfo-d-aleksandar-nikolic_8314809.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "29 Dec 2026",
-      "date_iso": "2026-12-29T07:46:06+00:00",
-      "titre": "REPORTAGE. \"Un des axes majeurs dans les prochains mois\" : après les frappes à Cuba, ces militants de gauche craignent la \"soumission\" de la France face aux Etats-Unis avant la présidentielle",
-      "dek": "Plus de 5 000 personnes étaient présentes sur la place de la République, à Paris, d'après le Parti communiste français, à l'initiative d'une mobilisation, lundi, aux côtés de la France insoumise. Dans la foule, des Cubains, mais aussi beaucoup de Français qui se sentaient directe…",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/parti-communiste-francais/la-question-de-la-soumission-face-aux-etats-unis-est-un-des-axes-majeurs-dans-les-prochains-mois-apres-les-frappes-a-cuba-ces-militants-de-gauche-s-interrogent-avant-la-presidentielle-en-france_8348168.html#xtor=RSS-3-%5Bpolitique%5D"
     }
   ]
 }
