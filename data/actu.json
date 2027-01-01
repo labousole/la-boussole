@@ -1,6 +1,94 @@
 {
-  "generated_at": "2027-01-01T13:21:22+00:00",
+  "generated_at": "2027-01-01T21:32:13+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T20:00:02+00:00",
+      "titre": "Les derniers vœux d’Emmanuel Macron font réagir la classe politique",
+      "dek": "Emmanuel Macron a présenté ses dixièmes et derniers vœux en tant que président de la République, jeudi 31 décembre. Cette allocution, lors de laquelle il fait le bilan de ses deux mandats, a fait réagir ses détracteurs politiques.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/les-derniers-v-ux-d-emmanuel-macron-font-reagir-la-classe-politique_8352734.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T19:02:05+00:00",
+      "titre": "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
+      "dek": "Emmanuel Macron a publié mercredi sur les réseaux sociaux sa rétrospective de l'année 2026 avec un extrait de cette chanson.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T18:15:42+00:00",
+      "titre": "«Je ne soutiens absolument pas l’année 2026 de ce président» : la veuve de Michel Delpech remontée contre Macron après l’utilisation d’une chanson",
+      "dek": "Le président de la République a publié mercredi un clip avec en fond sonore un titre du chanteur décédé en 2016. Sur Instagram, Geneviève Delpech dit ne pas avoir été consultée.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/je-ne-soutiens-absolument-pas-lannee-2026-de-ce-president-la-veuve-de-michel-delpech-remontee-contre-macron-apres-lutilisation-dune-chanson-20270101_5NCZPU66ABHGLFXZ23OPFWX5KI/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T18:00:01+00:00",
+      "titre": "Dans les coulisses des derniers vœux d'Emmanuel Macron : \"On/Off, épisode 15\"",
+      "dek": "Dans le podcast \"On/Off\", Neila Latrous (France Télévisions), Jean-Rémi Baudot (franceinfo) et Maxence Lambrecq (France Inter) reviennent sur la semaine politique.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/elections/dans-les-coulisses-des-derniers-v-ux-d-emmanuel-macron-on-off-episode-15_8352635.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T16:31:14+00:00",
+      "titre": "Les échecs du double quinquennat d’Emmanuel Macron",
+      "dek": "Lors de ses derniers vœux depuis l’Elysée, jeudi, le chef de l’Etat a défendu son bilan. Mais ses réponses volontaristes à la pandémie de Covid-19 et à la guerre en Ukraine ne sauraient masquer ses nombreuses défaites, telles que la dégradation des comptes publics, son renoncemen…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T15:01:00+00:00",
+      "titre": "« Un punk de droite » : Rémi Lefebvre décrypte la stratégie et le programme de David Lisnard",
+      "dek": "De son positionnement entre ultralibéralisme conservateur et idées d'extrême droite à sa stratégie numérique virale, comment expliquer la percée soudaine du maire de Cannes dans les sondages ?Rémi Lefebvre, professeur de science politique à l'université de Lille, analyse le phéno…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/david-lisnard/un-punk-de-droite-remi-lefebvre-decrypte-la-strategie-et-le-programme-de-david-lisnard"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T15:00:08+00:00",
+      "titre": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+      "dek": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défa…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T13:24:05+00:00",
+      "titre": "Pour les derniers vœux de Macron, une audience moyenne et des héritiers mutiques",
+      "dek": "Si cet ultime rendez-vous du 31 décembre a suscité des critiques attendues à gauche, elle a laissé de glace bon nombre de figures du macronisme, à commencer par les anciens Premier ministres et candidats à la présidentielle, Edouard Philippe et Gabriel Attal.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/pour-les-derniers-voeux-de-macron-une-audience-moyenne-et-des-heritiers-mutiques-20270101_QJI5WM5SZBGHXKUPW64G57HCVQ/"
+    },
     {
       "tag": "Gauche",
       "color": "#1F5C4A",
@@ -462,94 +550,6 @@
       "dek": "« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué le ministre de l’intérieur, jeudi.",
       "avis": null,
       "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T08:37:27+00:00",
-      "titre": "\"Il y aura bien un bulletin de vote Fabien Roussel au premier tour\" de la présidentielle, assure Ian Brossat, directeur de campagne du communiste",
-      "dek": "\"Sur un certain nombre de sujets, nous ne pensons pas la même chose que Jean-Luc Mélenchon\", justifie le sénateur PCF de Paris, jeudi sur franceinfo.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/il-y-aura-bien-un-bulletin-de-vote-fabien-roussel-au-premier-tour-assure-ian-brossat-directeur-de-campagne-du-communiste_8351018.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T08:31:12+00:00",
-      "titre": "Bilan d'Emmanuel Macron : \"Ce décennat, c'est plutôt un septennat, plus trois années\" : analyse le politologue Mathieu Hocque",
-      "dek": "Mathieu Hocque, politologue et secrétaire général du think tank gaulliste Le Millénaire, était l'invité actu de franceinfo, jeudi 31 décembre. Il est notamment revenu sur le bilan d'Emmanuel Macron, après deux mandats et dix ans passés à la tête de l'État.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/bilan-d-emmanuel-macron-ce-decennat-c-est-plutot-un-septennat-plus-trois-annees-analyse-le-politologue-mathieu-hocque_8351009.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T08:27:37+00:00",
-      "titre": "Ian Brossat se dit \"favorable à la réquisition provisoire\" du bâtiment du BHV \"par le préfet pour y faire de l'hébergement d'urgence\"",
-      "dek": "\"On ne peut pas avoir autant de gens qui dorment dehors, y compris des familles, et ne pas utiliser des bâtiments vides\", justifie le sénateur communiste, jeudi sur franceinfo. Le mythique magasin parisien a définitivement fermé dimanche.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/economie/commerce/ian-brossat-se-dit-favorable-a-la-requisition-provisoire-du-batiment-du-bhv-par-le-prefet-pour-y-faire-de-l-hebergement-d-urgence_8351033.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T08:22:32+00:00",
-      "titre": "Le budget 2027 promulgué au «Journal officiel» ce jeudi",
-      "dek": "Au lendemain de l’avis du Conseil constitutionnel, la France se dote d’un budget pour le 1er janvier, une première depuis la dissolution d’Emmanuel Macron en 2024.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/economie/le-budget-2027-promulgue-au-journal-officiel-ce-jeudi-20261231_G424DH7TBNBWNNIZE6T2LVBAPI/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T08:18:49+00:00",
-      "titre": "Réveillon du Nouvel An : 93 000 membres des forces de sécurité mobilisés, annonce Laurent Nuñez",
-      "dek": "Le ministre de l’intérieur a mis en garde, sur BFM-TV, les éventuels fauteurs de troubles : « Le dispositif policier est très opérationnel et sera très réactif. »",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/31/reveillon-du-nouvel-an-93-000-membres-des-forces-de-securite-mobilises-annonce-laurent-nunez_6826956_823448.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T08:10:50+00:00",
-      "titre": "Vrai ou faux. Le baromètre Ifop des personnalités préférées des Français est-il \"très orienté à l'extrême droite\", comme l'affirme LFI ?",
-      "dek": "Antoine Léaument, député insoumis de l'Essonne, met en cause la constitution de l'échantillon de ce sondage, alors que Jean-Luc Mélenchon arrive à la 54e place sur 60.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-barometre-ifop-des-personnalites-preferees-des-francais-est-il-tres-oriente-a-l-extreme-droite-comme-l-affirme-lfi_8314845.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T08:02:16+00:00",
-      "titre": "Tempête Eric, derniers vœux de Macron, démission surprise d’une ministre, trêve en Ukraine… L’actu de ce jeudi 31 décembre au matin",
-      "dek": "La rédaction de «Libération» compile les principales infos du jour.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/tempete-eric-derniers-voeux-de-macron-demission-surprise-dune-ministre-treve-en-ukraine-lactu-de-ce-jeudi-31-decembre-au-matin-20261231_DD3SECX4XZESRGORTQB2VKOXYI/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T07:00:00+00:00",
-      "titre": "« Paroles, paroles… » : pour Emmanuel Macron, dix ans de vœux de fin d’année et de rendez-vous manqués",
-      "dek": "Depuis son entrée en fonction, en 2017, Emmanuel Macron se saisit de l’exercice des vœux du 31 décembre pour annoncer un avenir radieux, prospère, fraternel et démocratique. Un jour qui n’est jamais venu.",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/emmanuel-macron/paroles-paroles-pour-emmanuel-macron-dix-ans-de-voeux-de-fin-dannee-et-de-rendez-vous-manques"
     }
   ]
 }
