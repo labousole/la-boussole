@@ -1,6 +1,105 @@
 {
-  "generated_at": "2027-01-01T04:54:38+00:00",
+  "generated_at": "2027-01-01T13:21:22+00:00",
   "articles": [
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T13:08:49+00:00",
+      "titre": "La frontière avec l’Éthiopie, nouveau front de la guerre au Soudan",
+      "dek": "Les Forces de soutien rapide, opposées à l’armée régulière, ont ouvert un troisième front au Soudan, en pénétrant dans l’est du pays depuis l’Éthiopie. Cette nouvelle offensive terrorise les civils des deux côtés de la frontière, poussant des milliers de personnes à partir.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/010127/la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T13:07:56+00:00",
+      "titre": "Christian Ingrao: «Nous sommes collectivement face au défi de tout reconstruire»",
+      "dek": "Dans «Le Temps des promesses, 1905-1990», l’historien relit le XXe siècle à travers les promesses d’abondance, de concorde et d’émancipation nées des après-guerres. Et raconte comment, à partir des années 1970, cette espérance dans l’avenir s’est glacée.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/culture-et-idees/010127/christian-ingrao-nous-sommes-collectivement-face-au-defi-de-tout-reconstruire"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T12:01:27+00:00",
+      "titre": "2027 : entre turbulences et surprises, une campagne présidentielle plus que jamais indécise",
+      "dek": "L’irruption de David Lisnard dans le paysage démontre une fois de plus que les scénarios trop écrits à l’avance se produisent rarement. Alors que la vraie campagne va démarrer, revue des troupes et des enjeux majeurs de la bataille pour l’Elysée, cruciale pour l’avenir du pays.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/2027-entre-turbulences-et-surprises-une-campagne-presidentielle-plus-que-jamais-indecise-20270101_MANZ4Z3HGFGBJLXC23ETQSR5MU/"
+    },
+    {
+      "tag": "Droite",
+      "color": "#3A5A8C",
+      "source": "Le Figaro – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T11:08:09+00:00",
+      "titre": "«On sait ce que l’on perd, pas ce que l’on gagne»: en Guyane, Sébastien Lecornu défend son action",
+      "dek": "Le Premier ministre a effectué une visite éclair en Guyane, où il a passé le réveillon du Nouvel An auprès des forces armées engagées dans la lutte contre l’orpaillage illégal.",
+      "avis": null,
+      "lien": "https://www.lefigaro.fr/politique/on-sait-ce-que-l-on-perd-pas-ce-que-l-on-gagne-en-guyane-sebastien-lecornu-defend-son-action-20270101"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T10:57:17+00:00",
+      "titre": "Dix ans de macronisme ont profondément affaibli les syndicats",
+      "dek": "À peine arrivé au pouvoir, Emmanuel Macron entérine une transformation profonde du dialogue social en entreprise avec les ordonnances travail. Le début de dix années de politiques qui ont affaibli les syndicats, et par conséquent celui des salariés, dans les entreprises comme au …",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/010127/dix-ans-de-macronisme-ont-profondement-affaibli-les-syndicats"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T09:50:07+00:00",
+      "titre": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+      "dek": "Le Premier ministre a également annoncé jeudi avoir demandé à l'Agence nationale de la sécurité des systèmes d'information de réévaluer \"dans les meilleurs délais (…) son appréciation\" sur la sécurité du vote électronique avant la présidentielle et les législatives.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T09:00:01+00:00",
+      "titre": "PODCAST. Pour ou contre le vote des enfants, attaque contre Cuba et des cartes Pokémon chez le dentiste",
+      "dek": "Un débat entre élèves sur le droit de vote des enfants, l’armée américaine qui attaque Cuba et un dentiste qui adore les cartes Pokémon : c’est le menu du nouvel épisode de Salut l’info !, le podcast d’actualités des 7-11 ans.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/replay-radio/salut-l-info/podcast-pour-ou-contre-le-vote-des-enfants-attaque-contre-cuba-et-des-cartes-pokemon-chez-le-dentiste_8344697.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T06:49:02+00:00",
+      "titre": "Emmanuel Macron : ses derniers vœux aux Français",
+      "dek": "Emmanuel Macron a présenté ses dixième et derniers vœux ce jeudi 31 décembre 2026 dans un contexte particulier : le président ne sera plus au pouvoir dans quelques mois. Que retenir de cette allocution ?",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/emmanuel-macron-ses-derniers-v-ux-aux-francais_8352221.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T06:04:13+00:00",
+      "titre": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+      "dek": "Politique, justice, sport, culture... Franceinfo a listé les rendez-vous incontournables de l'année à venir, en France et dans le reste du monde.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
@@ -17,7 +116,7 @@
       "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T23:41:17+00:00",
+      "date_iso": "2026-12-31T23:41:13+00:00",
       "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
       "dek": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
       "avis": null,
@@ -451,105 +550,6 @@
       "dek": "Depuis son entrée en fonction, en 2017, Emmanuel Macron se saisit de l’exercice des vœux du 31 décembre pour annoncer un avenir radieux, prospère, fraternel et démocratique. Un jour qui n’est jamais venu.",
       "avis": null,
       "lien": "https://www.humanite.fr/politique/emmanuel-macron/paroles-paroles-pour-emmanuel-macron-dix-ans-de-voeux-de-fin-dannee-et-de-rendez-vous-manques"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T07:00:00+00:00",
-      "titre": "En 2027, tourner au plus vite la page de la Macronie",
-      "dek": "Qui s'en souvient ? En 2016, l'ambitieux Emmanuel Macron publiait un livre-programme baptisé Révolution. Le jeune ministre de l'Économie, plein de certitudes, y dissertait sur le «&#160;divorce&#160;» entre le peuple et ses gouvernants, la perte de confiance dans les institutions…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/editorial/en-2027-tourner-au-plus-vite-la-page-de-la-macronie"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T06:42:46+00:00",
-      "titre": "À Cuba, une opposition plurielle mais affaiblie",
-      "dek": "Pris en étau entre l’escalade guerrière états-unienne et un régime verrouillé, les opposants restés sur l’île défendent des lignes diverses, de la gauche critique au centre-droit. Minés par la prison et l’exil, ils peinent à se faire entendre face aux voix pro-Washington de Miami…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/311226/cuba-une-opposition-plurielle-mais-affaiblie"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T06:31:01+00:00",
-      "titre": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
-      "dek": "En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d’année une loi spéciale, et les lois de finances n’avaient été promulguées qu’en février 2025 et 2026.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T06:22:09+00:00",
-      "titre": "Après l’attaque contre Cuba, la gauche communiste et insoumise tente de rallumer la flamme révolutionnaire",
-      "dek": "Le PCF et LFI appellent à se mobiliser contre l’impérialisme des États-Unis. L’invocation des figures de Che Guevara et de Fidel Castro rappelle le lien particulier qu’entretient une partie de la gauche avec l’île, malgré les atteintes aux droits humains commises par le régime ca…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/politique/311226/apres-l-attaque-contre-cuba-la-gauche-communiste-et-insoumise-tente-de-rallumer-la-flamme-revolutionnai"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T06:21:40+00:00",
-      "titre": "Retraite par capitalisation: le grand retour de l’aléa moral",
-      "dek": "Les fonds de pension ont largement alimenté la bulle de l’IA. Aujourd’hui, ils prennent peur, et la finance est prête à invoquer la défense des retraités pour obtenir l’aide de la puissance publique. Gouvernements et autorités monétaires risquent d’être, une nouvelle fois, pris a…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/311226/retraite-par-capitalisation-le-grand-retour-de-l-alea-moral"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T06:04:48+00:00",
-      "titre": "\"Dix ans après, on se pose toujours la question de la doctrine\" : le macronisme pourra-t-il survivre au départ d'Emmanuel Macron de l'Elysée ?",
-      "dek": "Emmanuel Macron présente pour la dernière fois ses vœux aux Français, jeudi. Dans quelques mois, il devra céder sa place après dix années au pouvoir. Son héritage doctrinal perdurera-t-il ? Sera-t-il incarné par d'autres que lui après son départ ? Rien n'est moins sûr.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T06:00:06+00:00",
-      "titre": "« Le personnel politique qui s’oppose à la loi solidarité et renouvellement urbain réclame un droit à faire sécession, un droit à l’entre-soi »",
-      "dek": "En refusant de sanctionner les communes qui ne respectent pas leurs objectifs de construction de logements sociaux, l’actuel ministre du logement bafoue le logement social, alors que 70 % des ménages français y sont éligibles, rappelle, dans une tribune au « Monde », l’urbaniste …",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/31/le-personnel-politique-qui-s-oppose-a-la-loi-solidarite-et-renouvellement-urbain-reclame-un-droit-a-faire-secession-un-droit-a-l-entre-soi_6826949_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T05:23:53+00:00",
-      "titre": "\"Qu'il parte vite\" : le Rassemblement national souhaite réduire le délai entre le second tour de la présidentielle et la passation de pouvoir",
-      "dek": "En 2027, 18 jours sépareront le second tour de la présidentielle de la passation de pouvoir. Une période de transition jugée trop longue par le Rassemblement national, qui demande à Emmanuel Macron de quitter l'Élysée dès l'élection de son successeur.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/elections/qu-il-parte-vite-le-rassemblement-national-souhaite-reduire-le-delai-entre-le-second-tour-de-la-presidentielle-et-la-passation-de-pouvoir_8350523.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T05:09:20+00:00",
-      "titre": "La France à l’heure du déclassement : les scientifiques à la recherche d’un nouveau souffle",
-      "dek": "« La peur du déclassement français » (6/10). En nombre d’articles publiés, la France a chuté de la sixième à la treizième place entre 2005 et 2024. Pour améliorer la situation, les spécialistes hésitent entre un approfondissement des réformes ou une augmentation des budgets.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html"
     }
   ]
 }
