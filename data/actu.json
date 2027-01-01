@@ -1,16 +1,49 @@
 {
-  "generated_at": "2026-12-31T21:09:17+00:00",
+  "generated_at": "2027-01-01T04:54:38+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "01 Jan 2027",
+      "date_iso": "2027-01-01T04:00:08+00:00",
+      "titre": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+      "dek": "A partir du 1ᵉʳ janvier, un dispositif exceptionnel va permettre aux contribuables en situation irrégulière de déclarer leurs actifs cachés, notamment en cryptomonnaie. Le gouvernement espère récupérer 1 milliard d’euros en un an.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T23:41:17+00:00",
+      "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+      "dek": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
+    },
     {
       "tag": "Politique",
       "color": "#8C1327",
       "source": "franceinfo – Politique",
       "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T21:02:24+00:00",
+      "date_iso": "2026-12-31T22:04:50+00:00",
       "titre": "REPLAY. \"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron",
       "dek": "Après avoir rappelé les différentes crises traversées par ses gouvernements, le chef de l'Etat a déclaré : \"Nous avons tenu ensemble, vous avez tenu.\"",
       "avis": null,
       "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "31 Dec 2026",
+      "date_iso": "2026-12-31T21:52:01+00:00",
+      "titre": "Les derniers vœux d’Emmanuel Macron: l’illusion d’un bilan",
+      "dek": "Révolte profonde de la jeunesse, perte de boussole diplomatique, fiasco économique et montée de l’extrême droite: les ultimes vœux du président de la République ont dénié le vrai bilan de son double mandat.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan"
     },
     {
       "tag": "Politique",
@@ -30,7 +63,7 @@
       "date": "31 Dec 2026",
       "date_iso": "2026-12-31T20:30:22+00:00",
       "titre": "Pour ses ultimes vœux, Macron voit une France «plus forte», mais admet n’avoir «pas tout réussi»",
-      "dek": "Le chef de l’Etat a formulé ce jeudi à 20 heures ses vœux aux Français pour l’année 2027, ses dixièmes et derniers à l’issue de ses deux mandats à l’Elysée, à moins de cinq mois de l’élection présidentielle.",
+      "dek": "Entre souvenirs et perspectives, le chef de l’Etat s’est prévalu de plusieurs réformes, a mis en garde contre le racisme et a déclaré sa «fidélité» aux Français.",
       "avis": null,
       "lien": "https://www.liberation.fr/politique/elections/en-dix-ans-nous-avons-change-de-monde-souligne-emmanuel-macron-pour-ses-ultimes-voeux-de-president-20261231_5BWUNDSFQNABHFH6ZSHCYXBYUQ/"
     },
@@ -517,39 +550,6 @@
       "dek": "« La peur du déclassement français » (6/10). En nombre d’articles publiés, la France a chuté de la sixième à la treizième place entre 2005 et 2024. Pour améliorer la situation, les spécialistes hésitent entre un approfondissement des réformes ou une augmentation des budgets.",
       "avis": null,
       "lien": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T04:00:00+00:00",
-      "titre": "Vœux 2027 : les dernières volontés d’Emmanuel Macron",
-      "dek": "Ce jeudi soir, le Président va «assumer le caractère particulier» de sa dernière allocution de la Saint-Sylvestre et y défendre le bilan de sa décennie au pouvoir. Un exercice difficile à l’issue d’un quinquennat au goût d’échec.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/voeux-2027-les-dernieres-volontes-demmanuel-macron-20261231_MUE3SYZU4RFWTJWAW5H4QPVKQ4/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T22:36:51+00:00",
-      "titre": "La loi anti-fraude concernant les allocations chômage entre en vigueur",
-      "dek": "La loi adoptée en juin interdit le cumul de revenus issus d'activités illicites avec des allocations de chômage. Le montant des prestations peut être réduit à hauteur des revenus illicites perçus.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "30 Dec 2026",
-      "date_iso": "2026-12-30T22:15:19+00:00",
-      "titre": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission",
-      "dek": "Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman ».",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
     }
   ]
 }
