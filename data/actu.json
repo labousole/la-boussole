@@ -1,6 +1,127 @@
 {
-  "generated_at": "2027-01-02T04:25:43+00:00",
+  "generated_at": "2027-01-02T11:53:17+00:00",
   "articles": [
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T11:01:00+00:00",
+      "titre": "Masculinisme, provocations et violences : comment Golden Boy monétise la violence dans les manifs",
+      "dek": "Derrière le pseudonyme Golden Boy se cache Quentin Yves, un vidéaste habitué aux provocations antiféministes, homophobes et antisémites, admirateur revendiqué d'Alain Soral et de Vladimir Poutine. Le samedi 28 novembre dernier, lors de la marche contre les violences sexistes et s…",
+      "avis": null,
+      "lien": "https://www.humanite.fr/feminisme/antisemitisme/masculinisme-provocations-et-violences-comment-golden-boy-monetise-la-violence-dans-les-manifs"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T09:01:17+00:00",
+      "titre": "Jordan Bardella piégé par ses propres partages sur X",
+      "dek": "Une plongée dans le compte officiel du président du RN sur le réseau social confirme l’environnement idéologique dans lequel il baignait lorsqu’il militait au Front national en 2013. Au moment même où il alimentait des conversations antisémites dont il nie toujours être l’auteur.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/france/020127/jordan-bardella-piege-par-ses-propres-partages-sur-x"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "L'Humanité – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T09:01:00+00:00",
+      "titre": "2017-2027 : les pires phrases de Macron en 10 ans à l’Élysée",
+      "dek": "Une époque s'achève en 2027. Pour dresser le bilan du double quinquennat d'Emmanuel Macron, Cyprien Caddeo et Émilio Meslet reviennent sur 10 ans de prises de parole présidentielles à travers une tier list des pires phrases du 25ᵉ président de la République française.",
+      "avis": null,
+      "lien": "https://www.humanite.fr/politique/bilan-macron/2017-2027-les-pires-phrases-de-macron-en-10-ans-a-lelysee"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T08:30:00+00:00",
+      "titre": "Annulations de victoires LFI aux municipales : dans le Rhône, l’intrigant cas de la ville de Saint-Fons",
+      "dek": "Dans plusieurs communes près de Lyon, les insoumis ont vu leurs élections annulées par la justice administrative. Dans l’une d’elles, des éléments auxquels «Libération» a eu accès appuient l’hypothèse d’une «manœuvre électorale» de la mairie en place au moment du scrutin.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/annulations-de-victoires-lfi-aux-municipales-dans-le-rhone-lintrigant-cas-de-la-ville-de-saint-fons-20270102_H577EP27IZEWTHIMM6DC3VSOVA/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T08:00:00+00:00",
+      "titre": "François Hollande : son ennemi, c’est la gauche ?",
+      "dek": "L’ancien président mesure son soutien à son camp. Mais son camp aussi lui mesure son soutien.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/opinions/francois-hollande-son-ennemi-cest-la-gauche-20270102_2ECOWJZ4QFB47AWXLV2BRFPLPM/"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T07:51:46+00:00",
+      "titre": "Rénovation énergétique: une politique publique méticuleusement sabotée",
+      "dek": "La canicule de l’été dernier n’y aura rien fait. Le macronisme finissant a méthodiquement détruit la politique de soutien à la rénovation thermique des logements et des bâtiments publics, qu’il avait pourtant commencé à édifier.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/ecologie/020127/renovation-energetique-une-politique-publique-meticuleusement-sabotee"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T07:47:26+00:00",
+      "titre": "Rénovation énergétique: un plan social invisible",
+      "dek": "L’abandon de la politique de soutien à la rénovation énergétique des bâtiments est en train de faire disparaître des milliers d’emplois, souvent créés ces dernières années dans cette «filière d’avenir», victime du retour en arrière sur l’écologie.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/020127/renovation-energetique-un-plan-social-invisible"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T07:17:43+00:00",
+      "titre": "Les États-Unis et Israël lancent de nouveaux bombardements massifs contre l’Iran",
+      "dek": "Quelques jours après avoir frappé Cuba, les États-Unis de Donald Trump ont lancé samedi une nouvelle série de bombardements d’envergure contre l’Iran. Une opération menée de concert avec Israël et son nouveau premier ministre Gadi Eisenkot.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/020127/les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran"
+    },
+    {
+      "tag": "Politique",
+      "color": "#8C1327",
+      "source": "franceinfo – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T07:16:44+00:00",
+      "titre": "Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février",
+      "dek": "La démission de la ministre Sabrina Agresti-Roubache ne va pas entraîner d'autres départs dans l'immédiat.",
+      "avis": null,
+      "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T06:14:00+00:00",
+      "titre": "Comment les votes des députés démontrent qu’il existe bien, depuis 2024, une majorité à l’Assemblée",
+      "dek": "Si la vie de la Chambre basse est bien chaotique depuis la dissolution, la distribution des votes de ses membres, analysée par «Libération», montre une polarisation considérable entre d’un côté la gauche, et de l’autre, bien plus loin à droite, le bloc central et le RN.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/comment-les-votes-des-deputes-demontrent-quil-existe-bien-depuis-2024-une-majorite-a-lassemblee-20270102_6PM6PXOCI5EITLSGI7PLX3ZZSQ/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T04:30:10+00:00",
+      "titre": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+      "dek": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html"
+    },
     {
       "tag": "Politique",
       "color": "#C81E3A",
@@ -216,8 +337,8 @@
       "source": "Le Monde – Politique",
       "date": "31 Dec 2026",
       "date_iso": "2026-12-31T23:41:13+00:00",
-      "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
-      "dek": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
+      "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue l’« esprit de résistance »",
+      "dek": "Le chef de l’Etat a prononcé, jeudi soir, ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
       "avis": null,
       "lien": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
     },
@@ -429,127 +550,6 @@
       "dek": "Iran, Ukraine, visite du pape… Postée sur ses réseaux sociaux, cette vidéo est une opération de communication de l'Elysée en musique.",
       "avis": null,
       "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-est-toujours-plus-forte-lorsqu-elle-croit-en-elle-meme-emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux_8351234.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T11:30:11+00:00",
-      "titre": "Mouvement étudiant : « Le gouvernement opère pour que les universités recourent de manière systématique à la police »",
-      "dek": "Un collectif d’universitaires, de représentants syndicaux et d’associations dénonce, dans une tribune au « Monde », la remise en question des franchises universitaires par l’exécutif et met en garde contre ses effets sur la liberté académique.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T11:30:08+00:00",
-      "titre": "Mouvement étudiant : « Le gouvernement veut contraindre les universités à un recours systématique à la police »",
-      "dek": "Un collectif d’universitaires, de représentants syndicaux et d’associations dénonce, dans une tribune au « Monde », la remise en question des franchises universitaires par l’exécutif et met en garde contre ses effets sur la liberté académique.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T11:00:05+00:00",
-      "titre": "Les connexions russes de Teddy Riner",
-      "dek": "Le judoka, candidat à la présidentielle, a remis en cause l’aide française à l’Ukraine. Il entretient ou a entretenu des relations avec trois hommes qui ont été en contact avec le pouvoir russe. L’un d’eux, son mentor Marius Vizer, est un ami déclaré de Vladimir Poutine.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/311226/les-connexions-russes-de-teddy-riner"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T10:30:00+00:00",
-      "titre": "L’indemnisation des victimes d’essais nucléaires validée par le Conseil constitutionnel",
-      "dek": "L'exécutif n'en voulait pas mais la loi élargissant l’indemnisation des victimes des essais nucléaires (en Algérie et en Polynésie française) votée le 1er décembre a bien été validée par le Conseil constitutionnel. Le texte permet aux malades, victimes et ayants droit d'obtenir r…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/algerie/lindemnisation-des-victimes-dessais-nucleaires-validee-par-le-conseil-constitutionnel"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T10:29:51+00:00",
-      "titre": "«Je suis révoltée» : Marie-Claude Char, veuve de René, s’indigne de l’usage du poète par le député RN Julien Odoul",
-      "dek": "La dernière compagne du célèbre écrivain, résistant et proche des communistes, envisage de poursuivre l’élu d’extrême droite, qui cite l’auteur des «Feuillets d’Hypnos» sur une carte de vœux.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/elections/je-suis-revoltee-marie-claude-char-veuve-de-rene-sindigne-de-lusage-du-poete-par-le-depute-rn-julien-odoul-20261231_6ZFJMUCHJRD7NIG5RET47556IU/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T10:09:10+00:00",
-      "titre": "Derniers vœux d'Emmanuel Macron : un discours à l'heure du bilan pour le président de la République",
-      "dek": "Le président de la République Emmanuel Macron doit présenter ses vœux de fin d'année au soir du réveillon du Nouvel An 2027. Ce seront les derniers après deux quinquennats et l'occasion pour lui de défendre son bilan après dix ans au pouvoir.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/derniers-v-ux-d-emmanuel-macron-un-discours-a-l-heure-du-bilan-pour-le-president-de-la-republique_8351150.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T10:07:26+00:00",
-      "titre": "Démission de Sabrina Roubache : dix mois au gouvernement et un départ sur fond de mouvement lycéen",
-      "dek": "La ministre déléguée chargée de l'Enseignement professionnel a quitté le gouvernement Lecornu le 30 décembre, invoquant le souhait de retrouver la vie civile après dix ans d'engagement politique. Un retrait qui devance un remaniement attendu et intervient alors que la ministre s'…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/apprentissage/demission-de-sabrina-roubache-dix-mois-au-gouvernement-et-un-depart-sur-fond-de-mouvement-lyceen"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T10:01:00+00:00",
-      "titre": "Police et extrême droite : comment le RN a conquis les forces de l’ordre",
-      "dek": "La proposition de loi accordant un “permis de tuer” aux policiers doit être examinée par le Sénat jeudi 19 novembre. Le texte, inspiré d’une proposition historique du Rassemblement national, a déjà été adopté en juillet à l’Assemblée nationale avec la seule opposition des groupes…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/enquete/police-et-extreme-droite-comment-le-rn-a-conquis-les-forces-de-lordre"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T09:51:43+00:00",
-      "titre": "Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement",
-      "dek": "La démission de cette Marseillaise fidèle d’Emmanuel Macron, qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens, est «effective» à partir de ce jeudi 31 décembre.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "L'Humanité – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T09:40:07+00:00",
-      "titre": "Après l’aval du Conseil constitutionnel, le budget 2027 publié au Journal officiel",
-      "dek": "Les budgets de l’Etat et de la Sécurité sociale pour 2027 entreront en vigueur ce vendredi 1er janvier, après leur publication au Journal officiel ce jeudi. La veille, le Conseil constitutionnel avait validé la quasi-totalité des deux textes, critiqués pour l'austérité qu'ils imp…",
-      "avis": null,
-      "lien": "https://www.humanite.fr/politique/assemblee-nationale/apres-laval-du-conseil-constitutionnel-le-budget-2027-publie-au-journal-officiel"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T09:07:31+00:00",
-      "titre": "Frappes américaines à Cuba, relations avec Jean-Luc Mélenchon, avenir du BHV... Le \"8h30 franceinfo\" de Ian Brossat",
-      "dek": "Ian Brossat, sénateur de Paris et porte-parole du parti communiste français, est l'invité du \"8h30 franceinfo\" jeudi 31 décembre 2026.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-relations-avec-jean-luc-melenchon-avenir-du-bhv-le-8h30-franceinfo-de-ian-brossat_8314803.html#xtor=RSS-3-%5Bpolitique%5D"
     }
   ]
 }
