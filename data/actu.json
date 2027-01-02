@@ -1,6 +1,72 @@
 {
-  "generated_at": "2027-01-02T11:53:17+00:00",
+  "generated_at": "2027-01-02T19:48:36+00:00",
   "articles": [
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T17:56:36+00:00",
+      "titre": "Israël: autre premier ministre, même stratégie",
+      "dek": "Il n’aura pas fallu trois semaines au nouveau ministre israélien pour lancer une nouvelle guerre contre l’Iran aux côtés de son allié états-unien. Au risque d’obtenir les mêmes résultats que son prédécesseur: un Moyen-Orient encore plus instable et meurtri.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/020127/israel-autre-premier-ministre-meme-strategie"
+    },
+    {
+      "tag": "Gauche",
+      "color": "#1F5C4A",
+      "source": "Mediapart",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T17:25:47+00:00",
+      "titre": "Aux États-Unis, la gauche démocrate rêve à nouveau d’une assurance-maladie universelle",
+      "dek": "Avec le nouveau Congrès démocrate, qui s’installe le 3 janvier, la gauche espère faire avancer Medicare for All, une assurance-maladie publique et universelle. Mais le parti est divisé, il lui manque des voix au Sénat et Donald Trump peut poser son veto.",
+      "avis": null,
+      "lien": "https://www.mediapart.fr/journal/international/020127/aux-etats-unis-la-gauche-democrate-reve-nouveau-d-une-assurance-maladie-universelle"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T17:25:06+00:00",
+      "titre": "Présidentielle 2027 : Daniel Fasquelle, trésorier de campagne de Bruno Retailleau, quitte le candidat de LR et rejoint David Lisnard",
+      "dek": "« Mon devoir d’homme de droite est d’aider David Lisnard à gagner. Je prends mes responsabilités », a assuré samedi le maire du Touquet dans une interview au « Figaro ».",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2027/01/02/presidentielle-2027-daniel-fasquelle-tresorier-de-campagne-de-bruno-retailleau-quitte-le-candidat-lr-et-rejoint-david-lisnard_6827501_823448.html"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T15:17:36+00:00",
+      "titre": "Frappes en Iran : en France, gauches et extrême droite condamnent Trump",
+      "dek": "Du RN à LFI, en passant par Dominique de Villepin et Marine Tondelier, les responsables politiques français ont fustigé ce samedi 2 janvier la reprise des bombardements américains au Moyen-Orient.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/frappes-en-iran-en-france-gauches-et-extreme-droite-condamnent-trump-20270102_MIBPNFS2WFCIJP326UY7NG66HI/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T14:12:36+00:00",
+      "titre": "Présidentielle 2027 : le trésorier de Retailleau se fait la malle chez Lisnard",
+      "dek": "Le maire du Touquet-Paris-Plage, Daniel Fasquelle, a annoncé sur X ce samedi 2 janvier lâcher un Bruno Retailleau à la peine dans les sondages pour rejoindre David Lisnard.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/politique/elections/presidentielle-2027-le-tresorier-de-retailleau-se-fait-la-malle-chez-lisnard-20270102_4NXIYEC6INBDVGBI22IAW3T7BM/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T13:00:10+00:00",
+      "titre": "Les derniers chantiers de Sébastien Lecornu avant un remaniement repoussé à février",
+      "dek": "Le gouvernement entend faire aboutir quelques derniers textes, comme l’interdiction des réseaux sociaux aux moins de 15 ans et la proposition de loi intégrale contre les violences sexuelles, avant de remanier une ultime fois son équipe après la fin de la session parlementaire.",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/politique/article/2027/01/02/les-derniers-chantiers-de-sebastien-lecornu-avant-un-remaniement-repousse-a-fevrier_6827482_823448.html"
+    },
     {
       "tag": "Gauche",
       "color": "#1F5C4A",
@@ -44,6 +110,17 @@
       "dek": "Dans plusieurs communes près de Lyon, les insoumis ont vu leurs élections annulées par la justice administrative. Dans l’une d’elles, des éléments auxquels «Libération» a eu accès appuient l’hypothèse d’une «manœuvre électorale» de la mairie en place au moment du scrutin.",
       "avis": null,
       "lien": "https://www.liberation.fr/politique/elections/annulations-de-victoires-lfi-aux-municipales-dans-le-rhone-lintrigant-cas-de-la-ville-de-saint-fons-20270102_H577EP27IZEWTHIMM6DC3VSOVA/"
+    },
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Libération – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T08:00:00+00:00",
+      "titre": "François Hollande : son ennemi, c’est la gauche ? par Mathieu Lindon",
+      "dek": "L’ancien président mesure son soutien à son camp. Mais son camp aussi lui mesure son soutien.",
+      "avis": null,
+      "lien": "https://www.liberation.fr/idees-et-debats/opinions/francois-hollande-son-ennemi-cest-la-gauche-20270102_2ECOWJZ4QFB47AWXLV2BRFPLPM/"
     },
     {
       "tag": "Politique",
@@ -473,83 +550,6 @@
       "dek": "Fidèle historique du président, la ministre déléguée à l’Enseignement professionnel et à l’Apprentissage a annoncé son départ, officiellement pour retrouver son activité professionnelle.",
       "avis": null,
       "lien": "https://www.lefigaro.fr/marseille/pourquoi-sabrina-roubache-macroniste-de-la-premiere-heure-a-demissionne-du-gouvernement-20261231"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T14:53:32+00:00",
-      "titre": "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
-      "dek": "Le président de la République prononce, jeudi, ses ultimes vœux alors que son second quinquennat s'achève en 2027.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/entre-petites-phrases-et-polemiques-retour-sur-les-neuf-derniers-v-ux-aux-francais-d-emmanuel-macron_8351069.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T14:37:05+00:00",
-      "titre": "Dans l’Eure, des enfants handicapés privés d’école à la rentrée",
-      "dek": "À quelques jours de Noël, cinq familles ont appris que leur enfant n’irait pas en classe pendant trois semaines en janvier. Le rectorat invoque la détresse des élèves ou des violences graves. Il dément que 150 enfants soient concernés à terme, comme le craignent des associations.",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/france/311226/dans-l-eure-des-enfants-handicapes-prives-d-ecole-la-rentree"
-    },
-    {
-      "tag": "Gauche",
-      "color": "#1F5C4A",
-      "source": "Mediapart",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T14:36:38+00:00",
-      "titre": "Guerre en Ukraine: Alexeï Sakhnine, le très contesté opposant russe adoubé par LFI",
-      "dek": "Pour démontrer son absence de complaisance avec Vladimir Poutine, La France insoumise met en avant Alexeï Sakhnine, opposant russe réfugié en France, qu’elle aide matériellement. Mais ses positions sur l’Ukraine, jugées proches de celles du Kremlin, lui valent la défiance de mili…",
-      "avis": null,
-      "lien": "https://www.mediapart.fr/journal/international/311226/guerre-en-ukraine-alexei-sakhnine-le-tres-conteste-opposant-russe-adoube-par-lfi"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T14:19:44+00:00",
-      "titre": "Emmanuel Macron, des premiers adieux à l'heure des derniers vœux",
-      "dek": "Alors qu’il souhaitait placer ses derniers vœux aux Français sous le signe du bilan, Emmanuel Macron doit composer avec le départ surprise de Sabrina Roubache, une fidèle de longue date, alors que circulaient des rumeurs de remaniement. Une démission symbolique à l’heure où la ca…",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T13:00:02+00:00",
-      "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
-      "dek": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Libération – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T12:03:12+00:00",
-      "titre": "Fermeture du BHV : Ian Brossat demande «la réquisition provisoire» du bâtiment «pour y faire de l’hébergement d’urgence»",
-      "dek": "Après la fermeture du grand magasin parisien dimanche, le sénateur et conseiller municipal communiste a estimé ce jeudi 31 décembre sur France Info que la préfecture devrait prendre cette mesure, en attendant la réouverture d’un nouveau commerce.",
-      "avis": null,
-      "lien": "https://www.liberation.fr/societe/logement/fermeture-du-bhv-ian-brossat-demande-la-requisition-provisoire-du-batiment-pour-y-faire-de-lhebergement-durgence-20261231_NL2YWVIVORBAVHMYVDZ2SXJ2PY/"
-    },
-    {
-      "tag": "Politique",
-      "color": "#8C1327",
-      "source": "franceinfo – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T11:41:51+00:00",
-      "titre": "\"La France est toujours plus forte lorsqu'elle croit en elle-même\" : Emmanuel Macron publie une vidéo rétrospective de l'année 2026",
-      "dek": "Iran, Ukraine, visite du pape… Postée sur ses réseaux sociaux, cette vidéo est une opération de communication de l'Elysée en musique.",
-      "avis": null,
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-est-toujours-plus-forte-lorsqu-elle-croit-en-elle-meme-emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux_8351234.html#xtor=RSS-3-%5Bpolitique%5D"
     }
   ]
 }
