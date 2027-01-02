@@ -1,6 +1,17 @@
 {
-  "generated_at": "2027-01-01T21:32:13+00:00",
+  "generated_at": "2027-01-02T04:25:43+00:00",
   "articles": [
+    {
+      "tag": "Politique",
+      "color": "#C81E3A",
+      "source": "Le Monde – Politique",
+      "date": "02 Jan 2027",
+      "date_iso": "2027-01-02T04:00:20+00:00",
+      "titre": "Présidentielle 2027 : les sondages prennent-ils trop de place ?",
+      "dek": "A quatre mois de l’élection présidentielle, les études d’intentions de vote scandent chaque jour la campagne. Ont-elles déjà occupé une telle place ? Eléments de réponse dans ce podcast vidéo avec Julie Carriat, journaliste au « Monde », et Mathieu Gallard, directeur d’études che…",
+      "avis": null,
+      "lien": "https://www.lemonde.fr/podcasts/article/2027/01/02/presidentielle-2027-les-sondages-prennent-ils-trop-de-place_6827443_5463015.html"
+    },
     {
       "tag": "Politique",
       "color": "#8C1327",
@@ -72,7 +83,7 @@
       "color": "#C81E3A",
       "source": "Le Monde – Politique",
       "date": "01 Jan 2027",
-      "date_iso": "2027-01-01T15:00:08+00:00",
+      "date_iso": "2027-01-01T15:00:07+00:00",
       "titre": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
       "dek": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défa…",
       "avis": null,
@@ -539,17 +550,6 @@
       "dek": "Ian Brossat, sénateur de Paris et porte-parole du parti communiste français, est l'invité du \"8h30 franceinfo\" jeudi 31 décembre 2026.",
       "avis": null,
       "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-relations-avec-jean-luc-melenchon-avenir-du-bhv-le-8h30-franceinfo-de-ian-brossat_8314803.html#xtor=RSS-3-%5Bpolitique%5D"
-    },
-    {
-      "tag": "Politique",
-      "color": "#C81E3A",
-      "source": "Le Monde – Politique",
-      "date": "31 Dec 2026",
-      "date_iso": "2026-12-31T08:53:53+00:00",
-      "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
-      "dek": "« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué le ministre de l’intérieur, jeudi.",
-      "avis": null,
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html"
     }
   ]
 }
